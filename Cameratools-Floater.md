@@ -92,9 +92,3 @@ This tab provides extensive settings for configuring 3D mice (like 3Dconnexion d
     *   **Use the 3D Mouse to move the avatar Checkbox:** **(Tool Tip: Use the 3D Mouse to move the avatar)** -  Enables 3D mouse control for avatar movement instead of camera movement.
     *   **Use the 3D Mouse to move objects (building) Checkbox:** **(Tool Tip: Uses the 3D mouse to move objects when building and editing.)** - Enables 3D mouse control for object manipulation during building and editing.
 
----
-
-**[Continue to Phototools Guide - Lighting and Shadow Settings >](LINK_TO_PHOTOTOOLS_LIGHTING_WIKI_PAGE_HERE)**
-**[<< Back to Phototools Guide - Creating and Editing Environment Presets](LINK_TO_PHOTOTOOLS_PRESETS_WIKI_PAGE_HERE)**
-**[<< Back to Phototools Guide Table of Contents](LINK_TO_PHOTOTOOLS_MAIN_PAGE_HERE)**
-**[<< Back to Home Page](YOUR_WIKI_HOME_PAGE_URL_HERE)**
