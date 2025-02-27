@@ -1,5 +1,3 @@
-## Phototools - Aids Tab: Interface and Debugging Tools
-
 The **Aids (Interface Aids)** tab in Phototools provides a collection of visual debugging and analysis tools, as well as interface enhancements for Second Life.
 
 ---
