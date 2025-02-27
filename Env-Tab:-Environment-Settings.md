@@ -1,5 +1,3 @@
-## Phototools - Env Tab: Shaping Your World's Atmosphere
-
 The **Env (Environment)** tab in Phototools is your control center for shaping the entire atmosphere and visual mood of your Second Life experience.
 
 ---
