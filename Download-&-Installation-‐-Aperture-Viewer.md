@@ -1,5 +1,3 @@
-## Download Aperture Viewer Alpha Releases
-
 Aperture Viewer is currently in **Alpha development**.  Releases at this stage are for **testing and early access** and may be unstable. Please use them with caution and for evaluation purposes.
 
 **Current Alpha Release (Windows AVX):**
