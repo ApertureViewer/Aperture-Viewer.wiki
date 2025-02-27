@@ -22,7 +22,7 @@
 
 *   [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features)
 *   [Phototools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide)
-    *   [Env Tab: Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Env-Tab-%E2%80%90-Environment-Settings)
+    *   [Env Tab: Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Env-Tab:-Environment-Settings)
     *   [Shdw Tab: Shadows Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Shdw-Tab-Shadows-Settings)
     *   [VFX Tab: Visual Effects](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---VFX-Tab-Visual-Effects)
     *   [Gen Tab: General Rendering](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Gen-Tab-General-Rendering)
