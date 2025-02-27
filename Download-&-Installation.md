@@ -2,12 +2,12 @@ Aperture Viewer is currently in **Alpha development**.  Releases at this stage a
 
 **Download Latest Alpha Release (Windows AVX):**
 
-[**[Download Latest Aperture Viewer Alpha for Windows (AVX) - ZIP Archive (Extract and Run or Full Install)](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)**](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)
+**[Download Latest Aperture Viewer Alpha for Windows (AVX) - Full Install](https://github.com/williamweaver/Aperture-Viewer/releases)**
 
 *   **Platform:** Windows 64-bit
 *   **Instruction Set:** AVX Required (See "System Requirements" below)
 *   **Audio Support:** FMOD Audio Included
-*   **Download Type:** ZIP Archive (Contains files for both "Extract and Run" and optional "Full Install" methods)
+*   **Download Type:** ZIP Archive
 
 **[Link to all Releases on GitHub](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)** (For older versions or to see release notes)
 
@@ -17,7 +17,6 @@ Aperture Viewer is currently in **Alpha development**.  Releases at this stage a
 *   **For Testing:**  These releases are primarily intended for users who want to test and provide feedback.
 *   **Limited Support:**  Support is community-based and focused on Aperture Viewer-specific issues (see the [Support & Help](LINK_TO_YOUR_SUPPORT_WIKI_PAGE_HERE) page).
 *   **AVX Requirement:** The current Windows releases require a processor with **AVX (Advanced Vector Extensions) instruction set support.**  Please check your system compatibility (see "System Requirements" below).
-*   **Two Installation Options:** You can choose between "Extract and Run" for quick testing or perform a more traditional "Full Installation" (both are described below).
 
 ---
 
@@ -63,77 +62,34 @@ Aperture Viewer is currently in **Alpha development**.  Releases at this stage a
 
 ## Installation Instructions
 
-You can choose between two methods to run Aperture Viewer:
+These instructions describe how to install and run Aperture Viewer using the executable installer.
 
-### Option 1: Extract and Run (Quick Start - Recommended for Alpha Testing)
+1.  **Download the Installer:** Click the download link for the latest Windows AVX Alpha release from the [Releases page](https://github.com/williamweaver/Aperture-Viewer/releases). Save the `.exe` installer file to your computer (e.g., your Downloads folder).
 
-This is the easiest and quickest way to try Aperture Viewer, especially for alpha testing. No formal installation is performed.
+2.  **Run the Installer:**
+    *   Locate the downloaded `.exe` installer file (e.g., `ApertureViewerInstaller.exe`).
+    *   **Double-click the installer file to run it.**
 
-1.  **Download the ZIP File:** Click the download link for the latest Windows AVX Alpha release from the [Releases page](YOUR_GITHUB_RELEASES_PAGE_URL_HERE). Save the ZIP file to your computer (e.g., your Downloads folder).
-
-2.  **Extract the ZIP Archive:**
-    *   **Right-click** on the downloaded ZIP file.
-    *   Select "Extract All..." (or a similar option depending on your ZIP software).
-    *   Choose a location to extract the files.  It's recommended to extract to a new folder, for example, in your Documents folder or on your Desktop.  **Important: Do *not* extract directly into the Program Files or Program Files (x86) folders as this may cause permission issues.**
-
-3.  **Run Aperture Viewer:**
-    *   Open the folder where you extracted the ZIP archive.
-    *   Locate the **`ApertureViewer.exe`** executable file.
-    *   **Double-click `ApertureViewer.exe` to launch the viewer.**
-
-**Benefits of "Extract and Run":**
-
-*   **Fast and Easy:**  Quickest way to get started and test the viewer.
-*   **No Installation Required:**  Avoids any formal installation process and system changes.
-*   **Portable:**  The extracted folder can be moved easily.
-*   **Easy Removal:**  Uninstall by simply deleting the extracted folder.
-*   **Ideal for Alpha Testing:**  Perfect for trying out alpha releases without a full commitment.
-
-### Option 2: Full Installation (Optional)
-
-You can also perform a more traditional "Full Installation" of Aperture Viewer. This will place the viewer files in a designated program directory.
-
-**(Note:  If you don't have a *specific* installer program, and "Full Install" just means running the EXE from anywhere after extraction, then adjust these steps to reflect that.  If you *do* have a separate installer, describe its steps here.)**
-
-1.  **Download the ZIP File:** Click the download link for the latest Windows AVX Alpha release from the [Releases page](YOUR_GITHUB_RELEASES_PAGE_URL_HERE). Save the ZIP file to your computer (e.g., your Downloads folder).
-
-2.  **Extract the ZIP Archive:**
-    *   **Right-click** on the downloaded ZIP file.
-    *   Select "Extract All..." (or a similar option depending on your ZIP software).
-    *   Choose a location to extract the files **temporarily**. For example, you can extract to your Downloads folder or Desktop.
-
-3.  **Run the Installer (If Applicable):**
-    *   **If you have a separate installer executable** (e.g., `ApertureViewerInstaller.exe` within the extracted ZIP), locate and run this installer.
-    *   **Follow the on-screen prompts** to choose an installation location and complete the installation process.
-    *   **If you *don't* have a separate installer, and "Full Install" just means running from anywhere after extraction, then adjust these steps to say something like:** "After extracting the ZIP archive (step 2), you can move the *entire* extracted `Aperture Viewer` folder to a location of your choice on your hard drive, such as `C:\Program Files\ApertureViewer\` (you may need administrator privileges for Program Files). You can then run `ApertureViewer.exe` from that location."
+3.  **Follow On-Screen Instructions:**
+    *   The Aperture Viewer Installer will guide you through the installation process.
+    *   **Follow the on-screen prompts** to choose an installation location, agree to any license terms, and complete the installation.
 
 4.  **Run Aperture Viewer:**
-    *   After the installation (or moving the folder), locate the `ApertureViewer.exe` executable in your chosen installation directory.
-    *   **Double-click `ApertureViewer.exe` to launch the viewer.**
-
-**Benefits of Full Installation (Potentially):**
-
-*   **Traditional Installation:**  More closely resembles typical software installation processes.
-*   **Program Files Location (Potentially):**  May place files in standard program directories (like Program Files), which some users prefer for organization.
-*   **(If you have a separate installer):**  Installer might handle some setup tasks automatically (shortcuts, registry entries - though for a viewer, these are often not needed).
-
-**Which Option to Choose?**
-
-*   **For most Alpha testers, "Extract and Run" (Option 1) is recommended** for its simplicity and ease of use during the alpha testing phase.
-*   **"Full Installation" (Option 2) is available as an alternative if you prefer a more traditional software setup.**  However, for alpha releases, the benefits of full installation are minimal.
+    *   After the installer completes, you can usually launch Aperture Viewer from the Start Menu (Windows) or the installation directory you chose.
+    *   **Locate and run the `ApertureViewer.exe` executable to launch the viewer.**
 
 ---
 
 ## First Launch
 
-After launching `ApertureViewer.exe` for the first time (regardless of installation method):
+After launching `ApertureViewer.exe` for the first time:
 
 1.  **Accept the Terms of Service:** You will be presented with the Second Life Terms of Service. You **must read and accept** these terms to use Aperture Viewer and connect to Second Life.
 2.  **Login Screen:** You will see the Aperture Viewer login screen.
 3.  **Enter your Second Life or OpenSim Credentials:**  Enter your Second Life username and password, or your OpenSim grid credentials.
 4.  **Click "Login":** Connect to the virtual world and begin exploring Aperture Viewer!
 
-For basic usage instructions, please see the [Getting Started](LINK_TO_YOUR_GETTING_STARTED_WIKI_PAGE_HERE) guide.
+For basic usage instructions, please see the [Getting Started](https://github.com/williamweaver/Aperture-Viewer/wiki/Getting-Started) guide.
 
 ---
 
@@ -143,7 +99,3 @@ For basic usage instructions, please see the [Getting Started](LINK_TO_YOUR_GETT
 *   **Update Graphics Drivers:**  Outdated graphics drivers are a common cause of viewer issues. Make sure you have the latest drivers from NVIDIA or AMD for your graphics card.
 *   **See the [Troubleshooting & FAQ](LINK_TO_YOUR_TROUBLESHOOTING_WIKI_PAGE_HERE) page** for common problems and solutions.
 *   **Report Issues:** If you encounter bugs or have problems, please report them on [GitHub Issues](YOUR_GITHUB_ISSUES_PAGE_URL_HERE).
-
----
-
-**[<< Back to Home Page](YOUR_WIKI_HOME_PAGE_URL_HERE)**
