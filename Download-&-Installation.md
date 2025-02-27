@@ -9,7 +9,7 @@ Aperture Viewer is currently in **Alpha development**.  Releases at this stage a
 *   **Audio Support:** FMOD Audio Included
 *   **Download Type:** ZIP Archive
 
-**[Link to all Releases on GitHub](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)** (For older versions or to see release notes)
+**[Link to all Releases on GitHub](https://github.com/williamweaver/Aperture-Viewer/releases)** (For older versions or to see release notes)
 
 **Important Notes about Alpha Releases:**
 
