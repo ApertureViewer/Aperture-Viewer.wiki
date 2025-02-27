@@ -1,5 +1,3 @@
-# Terms of Service - Aperture Viewer
-
 **Important: Agreement to Second Life Terms of Service Required**
 
 By using Aperture Viewer to access Second Life or OpenSim virtual worlds, you agree to be bound by and comply with the **Second Life Terms of Service** as set forth by Linden Research, Inc. (Linden Lab), the creators of Second Life.
