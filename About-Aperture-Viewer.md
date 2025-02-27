@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/williamweaver/Aperture-Viewer/refs/heads/master/doc/aperture_logo.png" alt="Aperture Viewer - Advanced Photography and Videomaking Viewer" width="150">
 </p>
 
-## About Aperture Viewer
-
 Aperture Viewer is a specialized third-party viewer for virtual worlds like Second Life and OpenSim, forked from the robust and popular [Firestorm Viewer](https://www.firestormviewer.org).  It is specifically designed and optimized for **virtual photographers and videomakers** who demand the highest visual quality and advanced creative control within virtual environments.
 
 Think of Aperture Viewer as a **"testbed" for cutting-edge visual enhancements**.  Our primary goal is to explore and implement innovative rendering techniques, advanced Phototools capabilities, and features that push the boundaries of image and video creation in Second Life and OpenSim.
