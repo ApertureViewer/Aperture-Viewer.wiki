@@ -13,7 +13,7 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 1. Introduction and Scope
+**1. Introduction and Scope**
 
 - **Purpose and Nature:**
   Aperture Viewer is a third‑party client application for accessing virtual worlds (e.g., Second Life) and is developed as a fork of the open‑source Firestorm Viewer project. This Policy outlines our data handling practices and, to the maximum extent permitted by applicable law, limits our liability with respect to the Software.
@@ -26,7 +26,7 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 2. Data Collection Practices
+**2. Data Collection Practices**
 
 - **No Intentional Data Collection:**
   During standard and intended operation, we do not intentionally collect, process, or transmit personal or usage data, including (but not limited to):
@@ -41,7 +41,7 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 3. Open Source Transparency
+**3. Open Source Transparency**
 
 - **Public Code Access:**
   The Software is based on open‑source code available for review at:
@@ -50,7 +50,7 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 4. Client‑Side Operation and Infrastructure
+**4. Client‑Side Operation and Infrastructure**
 
 - **Client‑Side Design:**
   The Software is designed to operate exclusively on the client side. We do not operate servers or maintain communication channels for collecting user data.
@@ -60,7 +60,7 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 5. External Services and User Responsibility
+**5. External Services and User Responsibility**
 
 - **Access to Virtual Worlds:**
   The Software facilitates access to external virtual worlds (e.g., Second Life) governed by their own privacy policies and terms of service. We do not control, and are not responsible for, the data practices or security measures of these external entities.
@@ -70,7 +70,7 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 6. Data Security and Limitation of Liability
+**6. Data Security and Limitation of Liability**
 
 - **Security Efforts:**
   We implement "reasonable security measures"—including industry‑standard security practices, regular security assessments, and secure coding practices—to protect the Software and our development processes. While this language is intentionally flexible to adapt to evolving threats, it demonstrates our commitment to security without creating fixed obligations that may become outdated.
@@ -80,7 +80,7 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 7. Modifications and Redistribution
+**7. Modifications and Redistribution**
 
 - **Modifications:**
   This Policy applies to the Software in its original form. If you modify or redistribute the Software, you do so at your own risk. You are solely responsible for ensuring that any modified version complies with all applicable laws and for providing appropriate disclosures and privacy terms to your end users.
@@ -90,7 +90,7 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 8. Dispute Resolution
+**8. Dispute Resolution**
 
 - **Governing Law:**
   This Policy is governed by and construed in accordance with the laws of the State of Delaware, USA, without regard to conflict-of-law principles.
@@ -111,32 +111,32 @@ This Policy is for informational purposes only and does not constitute legal adv
 
 ---
 
-## 9. Consent and Acknowledgment
+**9. Consent and Acknowledgment**
 
 - **Assumption of Risk:**
   By using the Software, you acknowledge and accept the inherent risks associated with third‑party software and online services, and you assume full responsibility for your use of the Software and any consequences thereof.
 
 ---
 
-## 10. International Considerations
+**10. International Considerations**
 
 While this Policy is governed by Delaware law, international users should note that local laws may afford you additional rights or impose further obligations regarding data protection and privacy. This Policy is not intended to imply that we assume responsibility for compliance with regulations such as the GDPR. Instead, international users are advised to review their local legal requirements to ensure that their use of the Software complies with all applicable laws.
 
 ---
 
-## 11. Policy Modifications and Updates
+**11. Policy Modifications and Updates**
 
 We reserve the right to modify or update this Policy at any time. Any changes will be effective immediately upon posting on our website or within the Software. Your continued use of the Software following the posting of changes constitutes your acceptance of the modified Policy. We encourage you to periodically review this Policy to remain informed about our practices.
 
 ---
 
-## 12. Contact Information
+**12. Contact Information**
 
 If you have any questions or concerns regarding this Policy, please contact us at:
 **Aperture.Viewer@gmail.com**
 
 ---
 
-## 13. Disclaimer
+**13. Disclaimer**
 
 This Privacy Policy is provided for informational purposes only and does not constitute legal advice. While we have made every effort to draft a balanced Policy that protects the Aperture Viewer Development Team and informs users of their rights and obligations, we make no guarantee that all provisions will be enforceable in every jurisdiction. Any reliance on this Policy is at your own risk. Please consult with a qualified legal professional for advice tailored to your specific circumstances.
