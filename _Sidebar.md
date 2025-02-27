@@ -21,8 +21,8 @@
 
 *   [Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Features)
 *   [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log)  *(If you have a Change Log page, replace with its actual URL)*
-*   **Phototools Guide**
-    *   [Phototools Interface & Environment](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Interface-and-Environment-Settings) *(Shortened title)*
+*   [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide)
+    *   [Env Tab](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Interface-and-Environment-Settings) *(Shortened title)*
     *   [Creating & Editing Environment Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide-%E2%80%90-Creating-and-Editing-Environment-Presets) *(Shortened title)*
     *   [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater) *(Renamed to "Camera Tools Guide")*
     *   [Environment Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Guide) *(Placeholder - create this page)*
