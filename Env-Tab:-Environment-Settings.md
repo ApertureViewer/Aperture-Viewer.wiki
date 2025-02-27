@@ -35,7 +35,7 @@ The **Env (Environment)** tab in Phototools is your control center for shaping t
 *   **Midnight**
     Switch to nighttime settings for low-light environments.
 
-*   **Shared Environment** (UI label: "Revert to Region Default")
+*   **Shared Environment** 
     Revert to the region's shared environment settings.
 
 ---
@@ -48,7 +48,7 @@ The **Env (Environment)** tab in Phototools is your control center for shaping t
 *   **New Water Preset**
     Create new environment preset based on the currently loaded water settings.
 
-*   **New Day Preset** (UI label: "New Day Cycle Preset")
+*   **New Day Cycle Preset**
     Create new environment preset based on the currently loaded day settings.
 
 ---
@@ -90,5 +90,5 @@ The **Env (Environment)** tab in Phototools is your control center for shaping t
 
 ### Reflection Distance
 
-*   **Reflect. Dist.** (UI label: "Reflect. Dist.")
+*   **Reflect. Dist.** (Reflection Distance)
     Controls the visibility range for reflections, affecting reflection detail and performance across reflection probes, mirrors, and screen space reflections. Higher values increase the distance at which reflections are visible, enhancing detail but increasing performance cost.
