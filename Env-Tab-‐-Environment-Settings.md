@@ -1,28 +1,4 @@
-Aperture Viewer's Phototools provide a centralized panel for advanced control over your visual environment, lighting, effects, and camera settings. This guide will walk you through the Phototools interface and explain how to use its features to enhance your virtual photography and videomaking.
 
-## Accessing Phototools
-
-To open the Phototools floater:
-
-1.  Go to the **"Tools" menu** in the main viewer menu bar.
-2.  Select **"Phototools"**.
-
-The Phototools floater will appear as a separate window, typically docked to the right side of your viewer window.
-
-## Phototools Interface Overview
-
-The Phototools floater is organized into a tabbed interface, allowing you to easily access different categories of visual controls. The main tabs are:
-
-*   **Env (Environment):**  Controls overall environment settings, sky, water, reflections, and environment presets.
-*   **Shdw (Shadows):**  Provides settings for lights, shadows, and ambient occlusion.
-*   **VFX (Visual Effects):**  Manages Depth of Field, Glow, and HDR Tone Mapping effects.
-*   **Gen (General):**  Contains general rendering settings like draw distance, avatar detail, and texture quality.
-*   **Aids (Interface Aids):**  Toggles visual aids for debugging and scene analysis, such as bounding boxes and statistics.
-*   **Cam (Camera):**  Settings for 3D mouse (joystick) camera control and viewer camera menu options.
-
-Each tab contains panels that group related settings together.  Let's explore the "Env" (Environment) tab in detail on this page.  The other tabs will be covered on separate pages (coming soon!).
-
-## Env Tab - Environment Settings
 
 The "Env" tab in Phototools is your central control panel for adjusting the overall environment and atmospheric conditions of your scene. It's divided into several key panels:
 
