@@ -1,4 +1,3 @@
-Welcome to the Aperture-Viewer wiki!
 # Welcome to the Aperture Viewer Wiki
 
 <p align="center">
