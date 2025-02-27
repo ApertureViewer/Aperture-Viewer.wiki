@@ -34,7 +34,7 @@ Your technical expertise, feedback, and dedication have been instrumental in sha
 
 ## Translation Team - Making Phototools Accessible Globally
 
-We extend our sincere appreciation to the dedicated **Translation Team** who have worked incredibly hard to provide translations for Aperture Viewer in a variety of languages.
+We extend our sincere appreciation to the dedicated **Translation Team** who have worked incredibly hard to provide translations for Phototools in a variety of languages.
 
 **Your tireless efforts in translating the viewer interface and documentation are crucial for making phototools accessible to a global audience.**  By providing localized versions of the viewer, you break down language barriers and enable users from diverse backgrounds to experience Aperture Viewer in their preferred language.
 
@@ -50,22 +50,12 @@ While the core development is currently being initiated by a small team, we reco
 
 *   **Reporting Bugs and Suggesting Features:**  Help us identify areas for improvement by submitting detailed bug reports and thoughtful feature requests via [GitHub Issues](https://github.com/williamweaver/Aperture-Viewer/issues).
 *   **Contributing Code (Pull Requests):**  If you are a developer and have skills in C++ or viewer development, we welcome code contributions that align with the project's focus on photography and videomaking. Please see the [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing) page for guidelines.
-*   **Improving Documentation (Wiki Edits or Suggestions):**  Help us make the Aperture Viewer Wiki even more helpful and user-friendly by suggesting improvements or contributing directly (if Wiki editing is enabled, or via GitHub Issues).
+*   **Improving Documentation (Wiki Edits or Suggestions):**  Help us make the Aperture Viewer Wiki even more helpful and user-friendly by suggesting improvements or contributing directly. Please see the [Documentation Contribution](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing#documentation-contributions) page for guidelines.
 *   **Testing Alpha Releases and Providing Feedback:**  Download and use alpha releases of Aperture Viewer and share your experiences, feedback, and bug reports. User testing is invaluable in the development process.
 
 **We believe that collaborative contributions from a passionate community will be key to the future success of Aperture Viewer.  We look forward to working with you!**
 
 ## Open Source Libraries and Dependencies
-
-Aperture Viewer relies on various open-source libraries and dependencies, in addition to the Firestorm codebase.  We acknowledge and appreciate the developers and maintainers of these libraries, which are essential components of Aperture Viewer:
-
-[**List any significant open-source libraries you use here, especially those with specific license attribution requirements. If you are primarily using the same libraries as Firestorm, you can mention "and numerous other open-source libraries as used in the Firestorm Viewer project."  If you have added new dependencies, list them specifically.**]
-
-[**Example - If you used "AwesomeLib" (made up name) under the MIT License:**]
-
-*   **AwesomeLib:**  [Link to AwesomeLib project/website if available] -  A helpful library used for [briefly describe its purpose in Aperture Viewer].  Distributed under the [MIT License]([Link to MIT License if available]).
-
-[**Example - If you are largely using Firestorm's dependencies:**]
 
 *   **Numerous Open Source Libraries:** Aperture Viewer, like Firestorm, relies on a wide range of excellent open-source libraries for various functionalities, including (but not limited to) networking, graphics rendering, user interface elements, and more.  A full list of these libraries and their licenses can be found in the Firestorm Viewer source code and related documentation. We thank the developers and maintainers of all these libraries for their valuable contributions to the open-source ecosystem.
 
