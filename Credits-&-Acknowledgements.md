@@ -48,8 +48,8 @@ While the core development is currently being initiated by a small team, we reco
 
 **We encourage you to get involved!  If you are interested in contributing to Aperture Viewer in any way, please consider:**
 
-*   **Reporting Bugs and Suggesting Features:**  Help us identify areas for improvement by submitting detailed bug reports and thoughtful feature requests via [GitHub Issues](YOUR_GITHUB_ISSUES_PAGE_URL_HERE).
-*   **Contributing Code (Pull Requests):**  If you are a developer and have skills in C++ or viewer development, we welcome code contributions that align with the project's focus on photography and videomaking. Please see the [Contributing](LINK_TO_YOUR_CONTRIBUTING_WIKI_PAGE_HERE) page for guidelines.
+*   **Reporting Bugs and Suggesting Features:**  Help us identify areas for improvement by submitting detailed bug reports and thoughtful feature requests via [GitHub Issues](https://github.com/williamweaver/Aperture-Viewer/issues).
+*   **Contributing Code (Pull Requests):**  If you are a developer and have skills in C++ or viewer development, we welcome code contributions that align with the project's focus on photography and videomaking. Please see the [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing) page for guidelines.
 *   **Improving Documentation (Wiki Edits or Suggestions):**  Help us make the Aperture Viewer Wiki even more helpful and user-friendly by suggesting improvements or contributing directly (if Wiki editing is enabled, or via GitHub Issues).
 *   **Testing Alpha Releases and Providing Feedback:**  Download and use alpha releases of Aperture Viewer and share your experiences, feedback, and bug reports. User testing is invaluable in the development process.
 
