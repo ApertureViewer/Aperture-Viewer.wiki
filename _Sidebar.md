@@ -20,7 +20,7 @@
 
 **Features & Guides**
 
-*   [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Features)
+*   [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features)
 *   [Phototools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide)
     *   [Env Tab: Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Env-Tab-Environment-Settings)
     *   [Shdw Tab: Shadows Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Shdw-Tab-Shadows-Settings)
