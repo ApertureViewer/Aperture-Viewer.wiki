@@ -4,13 +4,13 @@ The **VFX (Visual Effects)** tab in Phototools allows you to add cinematic post-
 
 ### Depth of Field Settings
 
-*   **Enable Depth of Field (DoF)** (UI label: "Enable Depth of Field (DoF)")
+*   **Enable Depth of Field (DoF)** 
     Enables Depth of Field (DoF), which simulates camera focus by blurring objects outside the focal plane, creating a realistic photographic effect. Turning this off can improve performance.
 
-*   **Depth of Field focus follows pointer** (UI label: "Depth of Field focus follows pointer")
+*   **Depth of Field focus follows pointer**
     Allows the DoF focus point to follow your mouse cursor, similar to flycam behavior. Useful when combined with DoF focus lock for dynamic focus adjustments.
 
-*   **Focus Point Render Toggle** (UI label:  (Icon Button with tooltip))
+*   **Focus Point Render Toggle**
     Toggle the focus point crosshair display. The crosshair is yellow when free and red when locked.
 
 *   **Show the Current FOV of Viewer Screen** (UI label: "Show the Current FOV of Viewer Screen")
@@ -20,7 +20,7 @@ The **VFX (Visual Effects)** tab in Phototools allows you to add cinematic post-
 
 ### Depth of Field Fine-Tuning (Zoom, FOV, Aperture, Focus)
 
-*   **View angle** (UI label: "View angle")
+*   **View angle**
     Adjusts the camera's view angle, effectively zooming in or out. Functions similarly to Ctrl + 0 (zoom in) and Ctrl + 8 (zoom out). This setting is disabled when flycam (3D SpaceNavigator) is active.
 
 *   **FOV**
@@ -29,10 +29,10 @@ The **VFX (Visual Effects)** tab in Phototools allows you to add cinematic post-
 *   **f-number**
     Represents the camera’s aperture setting. Lower values create a shallower depth of field (more blur), while higher values increase depth of field, making more of the scene appear in focus.
 
-*   **Foc Length** (UI label: "Foc Length")
+*   **Foc Length** (Focal Length)
     Simulates the focal length of a camera lens. Higher values produce a narrower depth of field and magnify distant objects, mimicking telephoto lenses.
 
-*   **Foc Time**
+*   **Foc Time** (Focal Time)
     Focal time controls how quickly the camera shifts focus between objects. A higher value results in a slower, smoother transition, enhancing cinematic effects.
 
 *   **CoC**
@@ -45,10 +45,10 @@ The **VFX (Visual Effects)** tab in Phototools allows you to add cinematic post-
 
 ### HDR Tone Mapping Settings
 
-*   **Enable HDR and Emissive** (UI label: "Enable HDR and Emissive")
+*   **Enable HDR and Emissive*
     Enables High Dynamic Range (HDR) and emissive effects, enhancing color vibrancy, dynamic lighting, and the glow from emissive materials. This setting improves the overall realism of lighting in scenes, especially with PBR (Physically Based Rendering) textured objects. Disabling this option reverts to a 'vintage' lighting mode with less contrast and glow, and it also removes emissive light from PBR-textured objects, making them appear flat or less illuminated.
 
-*   **HDR Tonemap Type** (UI label: "HDR Tonemap Type")
+*   **HDR Tonemap Type** 
     Controls the algorithm used for High Dynamic Range (HDR) tone mapping, which affects how bright and dark areas are balanced. Khronos Neutral provides a natural, neutral look with less contrast and minimal color manipulation, maintaining the original lighting as intended. ACES (Academy Color Encoding System) is designed to mimic film-like dynamic range, offering richer colors, higher contrast, and more cinematic highlights. Changing this setting may alter overall brightness and color balance, depending on the scene.
 
 *   **Tone Mix**
@@ -58,10 +58,10 @@ The **VFX (Visual Effects)** tab in Phototools allows you to add cinematic post-
 
 ### Glow Settings
 
-*   **Enable Glow Effect** (UI label: "Enable Glow Effect")
+*   **Enable Glow Effect** 
     Activates the glow effect, causing bright objects and light sources to emit a soft halo, simulating a bloom effect. This enhances the appearance of emissive materials, reflections, and highlights, adding a more dynamic and vibrant look to illuminated areas. Disabling this option can improve performance, especially in scenes with complex lighting.
 
-*   **Enable HDR for Glow Map** (UI label: "Enable HDR for Glow Map")
+*   **Enable HDR for Glow Map**
     Enables High Dynamic Range (HDR) processing for the glow effect, allowing for more intense, vibrant glows with realistic brightness transitions. This enhances glow quality, especially in high-contrast scenes, by improving how light spreads from very bright areas. Useful when working with emissive textures and strong lighting effects.
 
 *   **Quality**
