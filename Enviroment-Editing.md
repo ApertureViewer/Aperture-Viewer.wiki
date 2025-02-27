@@ -152,10 +152,3 @@ When creating your Environment Presets, you will be adjusting various settings a
     *   **Refract Above Scale (Above):** *[Tool Tip from XML]*
     *   **Refract Scale (Below):** *[Tool Tip from XML]*
     *   **Blur Multiplier:** *[Tool Tip from XML]*
-
----
-
-**[Continue to Phototools Guide - Lighting and Shadow Settings >](LINK_TO_PHOTOTOOLS_LIGHTING_WIKI_PAGE_HERE)**
-**[<< Back to Phototools Guide - Interface and Environment Settings](LINK_TO_PHOTOTOOLS_INTERFACE_PAGE_HERE)**
-**[<< Back to Phototools Guide Table of Contents](LINK_TO_PHOTOTOOLS_MAIN_PAGE_HERE)**
-**[<< Back to Home Page](YOUR_WIKI_HOME_PAGE_URL_HERE)**
