@@ -1,11 +1,13 @@
-# Welcome to the Aperture Viewer Wiki
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/williamweaver/Aperture-Viewer/refs/heads/master/doc/aperture_logo.png" alt="Aperture Viewer Logo" width="150">
+  <img src="https://raw.githubusercontent.com/williamweaver/Aperture-Viewer/refs/heads/master/doc/aperture_logo.png" alt="Aperture Viewer - Advanced Photography and Videomaking Viewer" width="150">
 </p>
 
 <h1 align="center">Aperture Viewer</h1>
 <p align="center"><b>Advanced Photography and Videomaking Viewer for Second Life & OpenSim</b></p>
+
+<br/>
+
+**Welcome to the Official Aperture Viewer Wiki!**
 
 <div align="center">
   [![Download Now](URL_TO_YOUR_RELEASES_PAGE_HERE)](URL_TO_YOUR_RELEASES_PAGE_HERE)
