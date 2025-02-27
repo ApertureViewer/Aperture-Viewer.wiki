@@ -25,6 +25,7 @@ Aperture Viewer is built upon the solid foundation of the [Firestorm Viewer](htt
 
 > **Important Disclaimer:**  **Aperture Viewer is not provided or supported by Linden Lab, the makers of Second Life, or the Firestorm Viewer Project.**  This is an independent, community-developed project based on the open-source Firestorm Viewer code.
 <br/>
+
 ---
 
 **Quick Navigation:**
