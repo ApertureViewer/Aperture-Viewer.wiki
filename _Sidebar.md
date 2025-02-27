@@ -13,9 +13,10 @@
 
 *   [Features Overview](Features)
 *   [Phototools Guide](Phototools-Guide---Interface-and-Environment-Settings)
-    *   [Interface & Environment](Phototools-Guide---Interface-and-Environment-Settings)
-    *   [Lighting & Shadow Settings](Phototools-Guide---Lighting-and-Shadow-Settings)
+    *   [Interface & Environment](Interface-and-Environment-Settings)
+    *   [Lighting & Shadow Settings](Lighting-and-Shadow-Settings)
     *   [More Phototools Sections...]
+*   [Cameratools Floater](Cameratools-Floater)
 
 ### Help & Support
 
