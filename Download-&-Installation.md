@@ -15,7 +15,7 @@ Aperture Viewer is currently in **Alpha development**.  Releases at this stage a
 
 *   **Alpha Quality:**  Expect instability, bugs, and incomplete features.
 *   **For Testing:**  These releases are primarily intended for users who want to test and provide feedback.
-*   **Limited Support:**  Support is community-based and focused on Aperture Viewer-specific issues (see the [Support & Help](https://github.com/williamweaver/Aperture-Viewer/releases) page).
+*   **Limited Support:**  Support is community-based and focused on Aperture Viewer-specific issues (see the [Support & Help](https://github.com/williamweaver/Aperture-Viewer/issues) page).
 *   **AVX Requirement:** The current Windows releases require a processor with **AVX (Advanced Vector Extensions) instruction set support.**  Please check your system compatibility (see "System Requirements" below).
 
 ---
