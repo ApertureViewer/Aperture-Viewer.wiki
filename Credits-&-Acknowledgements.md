@@ -32,11 +32,11 @@ Aperture Viewer is deeply rooted in the **Phototools** feature set, recognizing 
 
 Your technical expertise, feedback, and dedication have been instrumental in shaping Phototools into the powerful and versatile tool it is today.  **Thank you for your invaluable contributions!**
 
-## Translation Team - Making Aperture Viewer Accessible Globally
+## Translation Team - Making Phototools Accessible Globally
 
 We extend our sincere appreciation to the dedicated **Translation Team** who have worked incredibly hard to provide translations for Aperture Viewer in a variety of languages.
 
-**Your tireless efforts in translating the viewer interface and documentation are crucial for making Aperture Viewer accessible to a global audience.**  By providing localized versions of the viewer, you break down language barriers and enable users from diverse backgrounds to experience Aperture Viewer in their preferred language.
+**Your tireless efforts in translating the viewer interface and documentation are crucial for making phototools accessible to a global audience.**  By providing localized versions of the viewer, you break down language barriers and enable users from diverse backgrounds to experience Aperture Viewer in their preferred language.
 
 **Thank you to all the members of the Translation Team!** Your commitment to inclusivity and global accessibility is deeply valued.
 
