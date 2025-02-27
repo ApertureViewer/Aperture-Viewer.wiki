@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This page provides solutions to common problems you might encounter with Aperture Viewer and answers frequently asked questions. If you don't find a solution here, please see the "Reporting Bugs and Getting Help" section at the bottom of this page.
 
 ## Common Issues and Solutions
