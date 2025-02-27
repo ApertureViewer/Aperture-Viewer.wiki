@@ -97,5 +97,5 @@ For basic usage instructions, please see the [Getting Started](https://github.co
 
 *   **Check System Requirements:** Ensure your computer meets the minimum system requirements, especially the AVX processor requirement.
 *   **Update Graphics Drivers:**  Outdated graphics drivers are a common cause of viewer issues. Make sure you have the latest drivers from NVIDIA or AMD for your graphics card.
-*   **See the [Troubleshooting & FAQ](LINK_TO_YOUR_TROUBLESHOOTING_WIKI_PAGE_HERE) page** for common problems and solutions.
-*   **Report Issues:** If you encounter bugs or have problems, please report them on [GitHub Issues](YOUR_GITHUB_ISSUES_PAGE_URL_HERE).
+*   **See the [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting) page** for common problems and solutions.
+*   **Report Issues:** If you encounter bugs or have problems, please report them on [GitHub Issues](https://github.com/williamweaver/Aperture-Viewer/issues).
