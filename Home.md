@@ -2,29 +2,6 @@
   <img src="https://raw.githubusercontent.com/williamweaver/Aperture-Viewer/refs/heads/master/doc/aperture_logo.png" alt="Aperture Viewer - Advanced Photography and Videomaking Viewer" width="150">
 </p>
 
-<h1 align="center">Aperture Viewer</h1>
-<p align="center"><b>Advanced Photography and Videomaking Viewer for Second Life & OpenSim</b></p>
-
-<br/>
-
-**Welcome to the Official Aperture Viewer Wiki!**
-
-<div align="center">
-  [![Download Now](URL_TO_YOUR_RELEASES_PAGE_HERE)](URL_TO_YOUR_RELEASES_PAGE_HERE)
-  [![Explore Features](LINK_TO_YOUR_FEATURES_WIKI_PAGE_HERE)](LINK_TO_YOUR_FEATURES_WIKI_PAGE_HERE)
-  [![Getting Started Guide](LINK_TO_YOUR_GETTING_STARTED_WIKI_PAGE_HERE)](LINK_TO_YOUR_GETTING_STARTED_WIKI_PAGE_HERE)
-  [![Privacy Policy](LINK_TO_YOUR_PRIVACY_POLICY_WIKI_PAGE_HERE)](LINK_TO_YOUR_PRIVACY_POLICY_WIKI_PAGE_HERE)
-  [![Support & Help](LINK_TO_YOUR_SUPPORT_WIKI_PAGE_HERE)](LINK_TO_YOUR_SUPPORT_WIKI_PAGE_HERE)
-</div>
-
-<br/>
-
-**Important Disclaimer:**
-
-> **Aperture Viewer is not provided or supported by Linden Lab, the makers of Second Life, or the Firestorm Viewer Project.**  This is an independent, community-developed project based on the open-source Firestorm Viewer code.
-
-<br/>
-
 ## About Aperture Viewer
 
 Aperture Viewer is a specialized third-party viewer for virtual worlds like Second Life and OpenSim, forked from the robust and popular [Firestorm Viewer](https://www.firestormviewer.org).  It is specifically designed and optimized for **virtual photographers and videomakers** who demand the highest visual quality and advanced creative control within virtual environments.
@@ -42,6 +19,11 @@ Think of Aperture Viewer as a **"testbed" for cutting-edge visual enhancements**
 *   **Dynamic SSAO Sample Count Control:**  Achieve unparalleled control over Screen Space Ambient Occlusion quality and performance for stunning depth and realism.
 *   **Capture Ultra-High Resolution Snapshots:**  Supports snapshot resolutions up to 8096x8096 pixels, enabling incredibly detailed image captures for print or high-definition displays.
 *   **Expanded Phototools Suite:**  Access a comprehensive set of Phototools designed for precise adjustments to lighting, shadows, effects, and more, directly within the viewer.
+
+
+**Important Disclaimer:**
+
+> **Aperture Viewer is not provided or supported by Linden Lab, the makers of Second Life, or the Firestorm Viewer Project.**  This is an independent, community-developed project based on the open-source Firestorm Viewer code.
 
 <br/>
 
