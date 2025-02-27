@@ -11,7 +11,7 @@
 
 **About Aperture Viewer**
 
-*   [About Aperture Viewer](https://github.com/williamweaver/Aperture-Viewer/wiki/History-and-Development)
+*   [History and Development](https://github.com/williamweaver/Aperture-Viewer/wiki/History-and-Development)
 *   [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log)
 *   [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
 *   [Contact & Support](https://github.com/williamweaver/Aperture-Viewer/wiki/Contact-&-Support)
