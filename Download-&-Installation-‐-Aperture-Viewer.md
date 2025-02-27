@@ -1,16 +1,15 @@
 Aperture Viewer is currently in **Alpha development**.  Releases at this stage are for **testing and early access** and may be unstable. Please use them with caution and for evaluation purposes.
 
-**Current Alpha Release (Windows AVX):**
+**Download Latest Alpha Release (Windows AVX):**
 
-[**[Download Aperture Viewer Alpha vX.X.X for Windows (AVX) - ZIP Archive (Extract and Run or Full Install)](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)**](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)
+[**[Download Latest Aperture Viewer Alpha for Windows (AVX) - ZIP Archive (Extract and Run or Full Install)](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)**](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)
 
-*   **Version:** vX.X.X (Replace with the actual version number)
 *   **Platform:** Windows 64-bit
 *   **Instruction Set:** AVX Required (See "System Requirements" below)
 *   **Audio Support:** FMOD Audio Included
 *   **Download Type:** ZIP Archive (Contains files for both "Extract and Run" and optional "Full Install" methods)
 
-**[Link to all Releases on GitHub](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)** (For older versions or future releases)
+**[Link to all Releases on GitHub](YOUR_GITHUB_RELEASES_PAGE_URL_HERE)** (For older versions or to see release notes)
 
 **Important Notes about Alpha Releases:**
 
