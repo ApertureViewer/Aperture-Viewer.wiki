@@ -1,59 +1,142 @@
+# Privacy Policy for Aperture Viewer
+
 **Effective Date: March 1, 2025**
-
-1.  **Introduction**
-
-    Aperture Viewer is a third-party viewer for the Second Life virtual world, developed as a fork of the open-source Firestorm Viewer project. At Aperture Viewer Development Team, user privacy is of paramount importance. This Privacy Policy is designed to be clear, concise, and transparent, explaining our practices regarding your data when using Aperture Viewer.
-
-2.  **Core Principle: No Collection of User Data by Aperture Viewer**
-
-    Aperture Viewer is fundamentally designed and built with user privacy as a primary principle. We collect absolutely no personal data related to your use of the Aperture Viewer software in its standard operation.
-
-    This means that Aperture Viewer, in its typical usage, does not collect, transmit, store, or share any of the following types of data related to your interaction with the program:
-
-    *   **Usage Data:** We do not track how you use Aperture Viewer, which features you utilize, the duration of your sessions, your in-world activities, or any similar usage patterns.
-
-    *   **Personal Information:** We do not collect your Second Life username, password, email address, IP address, geographical location, or any other information that could personally identify you through the operation of the Aperture Viewer software.
-
-    *   **Chat Logs or Communications:** Aperture Viewer does not record, save, or transmit your text chat logs, voice communications, or any other in-world communications beyond what is strictly necessary for the basic function of connecting to Second Life. These communications are handled directly between your viewer and Linden Lab's Second Life servers.
-
-    *   **System Information:** We do not gather details about your computer hardware, software, or network configuration through the standard operation of Aperture Viewer.
-
-    *   **Crash Logs or Error Reports (No Automatic Transmission):** Aperture Viewer is configured to not automatically send crash logs or error reports. In the future, should we implement a feature allowing users to manually submit crash reports to aid in software improvement, this will be clearly opt-in, fully disclosed, and this Privacy Policy will be updated accordingly. As of the Effective Date of this policy, no such automatic or user-initiated crash reporting feature is active.
-
-    *   **Web Analytics Tracking Removed:** We have intentionally removed web analytics tracking technologies, such as Google Analytics and Cloudflare Web Analytics, from the Aperture Viewer splash page and other areas of the viewer code. Aperture Viewer does not utilize these or similar third-party analytics services to monitor user activity within the viewer itself.
-
-3.  **Transparency through Open Source**
-
-    We are committed to transparency and user empowerment. Aperture Viewer is based on open-source code, and all modifications we make to the original Firestorm Viewer code are publicly accessible and clearly documented in our source code repository hosted on GitHub at: [https://github.com/williamweaver/Aperture-Viewer.git](https://github.com/williamweaver/Aperture-Viewer.git).
-
-    This open-source approach allows anyone to review the code and verify our claims regarding data collection. We encourage users who are technically inclined to examine the source code to confirm that Aperture Viewer operates in accordance with this Privacy Policy.
-
-4.  **No Server Infrastructure for Data Collection**
-
-    Aperture Viewer is a client-side application. We do not operate any server infrastructure that is designed to collect, process, or store user data from Aperture Viewer. We lack the technical facilities and systems to engage in user data collection through the viewer software.
-
-5.  **Considerations Regarding Second Life (Linden Lab) and Firestorm Viewer (Base Code)**
-
-    It is essential for users of Aperture Viewer to be aware of the following regarding data handling by external entities:
-
-    *   **Second Life (Linden Lab):** Aperture Viewer is a tool to access the Second Life virtual world, which is operated by Linden Research, Inc. (Linden Lab). Your interactions within Second Life, even when using Aperture Viewer, are governed by Linden Lab's Terms of Service and Privacy Policy. Please carefully review Linden Lab's Privacy Policy on the Second Life website to understand how they collect, use, and protect your data within the Second Life platform. Aperture Viewer facilitates your connection to Second Life, but we have no control over Linden Lab's data practices.
-
-    *   **Firestorm Viewer (Base Code):** Aperture Viewer is derived from the open-source Firestorm Viewer project. While we have made modifications to enhance privacy (including removing web analytics tracking), Aperture Viewer is built upon the Firestorm codebase. You may wish to review the Firestorm Viewer project's own privacy documentation and community discussions to understand their original approach to data and privacy in the base code. However, please note that this Privacy Policy applies specifically to Aperture Viewer as developed by Aperture Viewer Development Team, and not to the Firestorm Viewer project itself.
-
-    *   **No Responsibility for External Data Practices:** While we are committed to the privacy practices outlined in this Privacy Policy for Aperture Viewer, we cannot be held responsible for data collection, storage, or usage practices employed by Linden Lab (Second Life platform) or the Firestorm Viewer project (base codebase). Users are encouraged to review the privacy policies of Linden Lab and Firestorm and to exercise their own judgment and take any personal privacy precautions they deem necessary when using Second Life and any third-party viewer.
-
-6.  **Data Security (General Statement)**
-
-    Although Aperture Viewer does not collect user data, we are committed to maintaining responsible security practices for the Aperture Viewer software itself and our development infrastructure, to the best of our ability. We strive to prevent unauthorized access, vulnerabilities, or security breaches in the software and our development processes.
-
-7.  **Changes to this Privacy Policy**
-
-    We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. Any changes will be posted on [**Replace with your actual Privacy Policy URL - e.g., our website at apertureviewer.example.com/privacy-policy or link to this Wiki page itself**] and will be effective immediately upon posting. We encourage you to review this Privacy Policy periodically for any updates.
-
-8.  **Contact Us**
-
-    If you have any questions or concerns about this Privacy Policy or the privacy practices of Aperture Viewer, please contact us at: Aperture.Viewer@gmail.com.
 
 ---
 
-**[<< Back to Home Page](YOUR_WIKI_HOME_PAGE_URL_HERE)**
+**IMPORTANT NOTICE – PLEASE READ CAREFULLY**
+
+This Privacy Policy ("Policy") governs your use of Aperture Viewer (the "Software") provided by the Aperture Viewer Development Team ("we," "us," or "our"). **By downloading, installing, or using the Software, you agree to be bound by the terms set forth herein.**
+**Interactive Consent:** When you access the Software via our official installer an interactive mechanism (for example, an "I Agree" checkbox) may be provided to allow you to explicitly indicate your acceptance of these terms. In cases where such a mechanism is not displayed for any reason your continued use of the Software will be deemed to signify your informed acceptance of these terms. If you do not agree with any part of this Policy, do not download, install, or use the Software.
+
+This Policy is for informational purposes only and does not constitute legal advice. We strongly recommend that you consult qualified legal counsel regarding your rights and obligations.
+
+---
+
+## 1. Introduction and Scope
+
+- **Purpose and Nature:**
+  Aperture Viewer is a third‑party client application for accessing virtual worlds (e.g., Second Life) and is developed as a fork of the open‑source Firestorm Viewer project. This Policy outlines our data handling practices and, to the maximum extent permitted by applicable law, limits our liability with respect to the Software.
+
+- **Acceptance of Terms:**
+  Your act of downloading, installing, or using the Software constitutes your agreement to be bound by this Policy. If you do not agree with any part of this Policy, you must not use the Software.
+
+- **Definition – “Standard and Intended Operation”:**
+  "Standard and intended operation" means using the Software solely to connect to and interact with virtual world grids via its documented features, without modifications that might trigger additional or unforeseen data collection.
+
+---
+
+## 2. Data Collection Practices
+
+- **No Intentional Data Collection:**
+  During standard and intended operation, we do not intentionally collect, process, or transmit personal or usage data, including (but not limited to):
+    - **Usage Data:** Activity patterns, feature utilization, or session durations.
+    - **Personal Information:** Usernames, passwords (entered only on external platforms), email addresses, IP addresses, geographic locations, or other personally identifiable information.
+    - **Communications:** Text chat, voice communications, or other in‑world communications.
+    - **System Information:** Details about hardware, software, or network configurations.
+    - **Crash Logs and Error Reports:** These are not automatically transmitted; any future crash reporting feature will require your explicit opt‑in via a clear consent mechanism.
+
+- **Unintentional Data Collection:**
+  Due to the inherent complexity of software systems, inadvertent data collection may occur. To the extent permitted by applicable law, we disclaim liability for such unintentional collection; however, nothing herein limits our liability for matters (such as gross negligence or willful misconduct) that cannot be waived under law.
+
+---
+
+## 3. Open Source Transparency
+
+- **Public Code Access:**
+  The Software is based on open‑source code available for review at:
+  [https://github.com/williamweaver/Aperture-Viewer.git](https://github.com/williamweaver/Aperture-Viewer.git)
+  This code is provided solely for transparency and does not constitute a warranty or guarantee regarding the absence of data collection. Any conclusions drawn from a review are solely your responsibility.
+
+---
+
+## 4. Client‑Side Operation and Infrastructure
+
+- **Client‑Side Design:**
+  The Software is designed to operate exclusively on the client side. We do not operate servers or maintain communication channels for collecting user data.
+
+- **Inadvertent Communications:**
+  Although the Software is engineered to avoid unintended data transmissions, any such occurrences are unintentional, and our liability for these, to the maximum extent permitted by law, is strictly limited.
+
+---
+
+## 5. External Services and User Responsibility
+
+- **Access to Virtual Worlds:**
+  The Software facilitates access to external virtual worlds (e.g., Second Life) governed by their own privacy policies and terms of service. We do not control, and are not responsible for, the data practices or security measures of these external entities.
+
+- **User Due Diligence:**
+  It is your responsibility to review and understand the privacy policies and data practices of any external services you access through the Software.
+
+---
+
+## 6. Data Security and Limitation of Liability
+
+- **Security Efforts:**
+  We implement "reasonable security measures"—including industry‑standard security practices, regular security assessments, and secure coding practices—to protect the Software and our development processes. While this language is intentionally flexible to adapt to evolving threats, it demonstrates our commitment to security without creating fixed obligations that may become outdated.
+
+- **Limitation of Liability:**
+  Subject to applicable law, our aggregate liability for any claims arising out of or relating to the Software—including claims related to security breaches or unauthorized access—is limited to the maximum extent permitted by law. Nothing in this Policy shall limit or waive any rights or obligations that are non‑waivable under applicable law, including any mandatory statutory rights you may have.
+
+---
+
+## 7. Modifications and Redistribution
+
+- **Modifications:**
+  This Policy applies to the Software in its original form. If you modify or redistribute the Software, you do so at your own risk. You are solely responsible for ensuring that any modified version complies with all applicable laws and for providing appropriate disclosures and privacy terms to your end users.
+
+- **Liability for Modified Versions:**
+  We expressly disclaim any liability arising from modifications or redistribution of the Software. Any harm resulting from such modifications is the sole responsibility of the modifying or redistributing party.
+
+---
+
+## 8. Dispute Resolution
+
+- **Governing Law:**
+  This Policy is governed by and construed in accordance with the laws of the State of Delaware, USA, without regard to conflict-of-law principles.
+
+- **Pre-Arbitration Negotiations:**
+  Before initiating arbitration, the parties must engage in good-faith negotiations to attempt resolution of any dispute.  Upon written notice of a dispute:
+
+    - Each party must designate a representative with decision-making authority.
+    - The recipient of the dispute notice must respond within 15 days.
+
+  These negotiations are intended as a non-binding, preliminary step and do not preclude either party from seeking interim relief if immediate action is required.
+
+- **Interim Measures:**
+  If immediate and irreparable harm is reasonably anticipated, either party may seek injunctive or equitable relief _only_ from a court of competent jurisdiction in Delaware. Any such court action is strictly limited to securing temporary relief pending the resolution of the dispute through arbitration.
+
+- **Arbitration:**
+  If a dispute is not resolved through negotiations, it must be resolved through binding arbitration administered by the American Arbitration Association (AAA) under its applicable Commercial Arbitration Rules. The arbitration will take place in Wilmington, Delaware, unless the parties mutually agree otherwise.
+
+---
+
+## 9. Consent and Acknowledgment
+
+- **Assumption of Risk:**
+  By using the Software, you acknowledge and accept the inherent risks associated with third‑party software and online services, and you assume full responsibility for your use of the Software and any consequences thereof.
+
+---
+
+## 10. International Considerations
+
+While this Policy is governed by Delaware law, international users should note that local laws may afford you additional rights or impose further obligations regarding data protection and privacy. This Policy is not intended to imply that we assume responsibility for compliance with regulations such as the GDPR. Instead, international users are advised to review their local legal requirements to ensure that their use of the Software complies with all applicable laws.
+
+---
+
+## 11. Policy Modifications and Updates
+
+We reserve the right to modify or update this Policy at any time. Any changes will be effective immediately upon posting on our website or within the Software. Your continued use of the Software following the posting of changes constitutes your acceptance of the modified Policy. We encourage you to periodically review this Policy to remain informed about our practices.
+
+---
+
+## 12. Contact Information
+
+If you have any questions or concerns regarding this Policy, please contact us at:
+**Aperture.Viewer@gmail.com**
+
+---
+
+## 13. Disclaimer
+
+This Privacy Policy is provided for informational purposes only and does not constitute legal advice. While we have made every effort to draft a balanced Policy that protects the Aperture Viewer Development Team and informs users of their rights and obligations, we make no guarantee that all provisions will be enforceable in every jurisdiction. Any reliance on this Policy is at your own risk. Please consult with a qualified legal professional for advice tailored to your specific circumstances.
