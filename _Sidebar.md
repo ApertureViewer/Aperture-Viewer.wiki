@@ -20,17 +20,13 @@
 **Features & Guides**
 
 *   [Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Features)
-*   [Phototools Guide - Interface and Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Interface-and-Environment-Settings)
-*   [Phototools Guide - Creating and Editing Environment Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide-%E2%80%90-Creating-and-Editing-Environment-Presets)
-*   [Cameratools Floater](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater)
-*   [Interface and Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Interface-and-Environment-Settings)
-
----
-
-**Contributing**
-
-*   [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing)
-*   [Building from Source ‐ (Windows)](https://github.com/williamweaver/Aperture-Viewer/wiki/Building-from-Source-%E2%80%90-(Windows))
+*   [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log)  *(If you have a Change Log page, replace with its actual URL)*
+*   **Phototools Guide**
+    *   [Phototools Interface & Environment](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Interface-and-Environment-Settings) *(Shortened title)*
+    *   [Creating & Editing Environment Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide-%E2%80%90-Creating-and-Editing-Environment-Presets) *(Shortened title)*
+    *   [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater) *(Renamed to "Camera Tools Guide")*
+    *   [Environment Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Guide) *(Placeholder - create this page)*
+*   [Interface and Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Interface-and-Environment-Settings) *(General Interface Guide)*
 
 ---
 
@@ -40,3 +36,8 @@
 *   [Terms of Service](https://github.com/williamweaver/Aperture-Viewer/wiki/Terms-of-Service)
 
 ---
+
+**Contributing**
+
+*   [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing)
+*   [Building from Source ‐ (Windows)](https://github.com/williamweaver/Aperture-Viewer/wiki/Building-from-Source-%E2%80%90-(Windows))
