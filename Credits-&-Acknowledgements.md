@@ -19,7 +19,7 @@ Aperture Viewer is proudly built upon the **Firestorm Viewer**, a comprehensive 
 
 ## Phototools Development - A Community Effort
 
-Aperture Viewer is deeply rooted in the **Phototools** feature set, recognizing its profound impact on virtual photography and machinima within Second Life. We acknowledge that the developer of Aperture Viewer is also the original creator of Phototools.
+Aperture Viewer is deeply rooted in the **Phototools** feature set, recognizing its profound impact on virtual photography and machinima within Second Life. We acknowledge that the developer current main developer of Aperture Viewer, William Weaver (paperwork.resident) is also the original creator of Phototools.
 
 **The decade-long history and success of Phototools is a testament to the collaborative spirit of the Second Life community.**  While initiated and primarily developed by a single individual, Phototools would not have reached its current level of sophistication and widespread adoption without the invaluable help and support of many developers and community members over the years.
 
