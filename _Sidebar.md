@@ -28,9 +28,9 @@
     *   [Gen Tab: General Rendering](https://github.com/williamweaver/Aperture-Viewer/wiki/Gen-Tab:-General-Rendering)
     *   [Aids Tab: Interface Aids](https://github.com/williamweaver/Aperture-Viewer/wiki/Aids-Tab:-Interface-Aids)
     *   [Cam Tab: Camera Controls](https://github.com/williamweaver/Aperture-Viewer/wiki/Cam-Tab:-Camera-Controls)
-*   [Environment Presets Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Environment-Presets-Guide)
-    *   [Creating Sky Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Creating-Sky-Presets)
-    *   [Creating Water Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide---Creating-Water-Presets)
+*   [Environment Presets Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Guide)
+    *   [Creating Sky Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Sky-Presets)
+    *   [Creating Water Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Water-Presets)
 *   [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater) 
 
 
