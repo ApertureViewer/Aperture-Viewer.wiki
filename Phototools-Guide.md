@@ -1,5 +1,3 @@
-# Phototools Guide - Advanced Visual Control Center
-
 Phototools in Aperture Viewer are a suite of powerful tools designed to give you unparalleled artistic control over the visual aspects of your Second Life and OpenSim experiences. Originally developed in 2012 by William Weaver, Phototools have become a cornerstone of advanced virtual world photography and machinima, empowering creators to shape stunning and precisely crafted visuals.
 
 This guide will introduce you to the Phototools system, explain how to access and navigate its interface, and provide detailed information on each of its features and controls.
@@ -89,6 +87,3 @@ These components work together to create the complete Phototools experience, off
 **Next Steps:**
 
 *   **[Continue to Phototools Guide - Environment Tab Settings >](LINK_TO_PHOTOTOOLS_ENV_TAB_PAGE_HERE)** to begin exploring the detailed settings within the "Env" tab.
-
-**[<< Back to Features Page](LINK_TO_FEATURES_PAGE_HERE)**
-**[<< Back to Home Page](YOUR_WIKI_HOME_PAGE_URL_HERE)**
