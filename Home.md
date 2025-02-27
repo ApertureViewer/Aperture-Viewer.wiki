@@ -36,7 +36,7 @@ Aperture Viewer is built upon the solid foundation of the [Firestorm Viewer](htt
 *   [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting): Find solutions to common issues and answers to frequently asked questions.
 *   [Privacy Policy](https://github.com/williamweaver/Aperture-Viewer/wiki/Privacy-Policy): Review our Privacy Policy regarding user data.
 *   [Terms of Service](https://github.com/williamweaver/Aperture-Viewer/wiki/Terms-of-Service):  View the Terms of Service you agree to when using Aperture Viewer.
-*   [About Aperture Viewer](https://github.com/williamweaver/Aperture-Viewer/wiki/History-and-Development):  Dive deeper into the background, motivations, and timeline of this project.
+*   [History and Development](https://github.com/williamweaver/Aperture-Viewer/wiki/History-and-Development):  Dive deeper into the background, motivations, and timeline of this project.
 *   [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements): See who contributed to the Aperture Viewer project.
 *   [Report Issues and Suggest Features](https://github.com/williamweaver/Aperture-Viewer/issues):  Use GitHub Issues to report bugs, suggest enhancements, or ask questions about Aperture Viewer development.
 *   [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing): Learn how you can contribute to the Aperture Viewer project.
