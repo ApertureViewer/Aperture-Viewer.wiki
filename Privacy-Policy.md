@@ -1,4 +1,4 @@
-# Privacy Policy for Aperture Viewer
+Privacy Policy for Aperture Viewer
 
 **Effective Date: March 1, 2025**
 
