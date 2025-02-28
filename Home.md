@@ -2,53 +2,62 @@
   <img align="left" width="150" height="150" src="https://raw.githubusercontent.com/williamweaver/Aperture-Viewer/refs/heads/master/doc/aperture_logo.png" alt="Aperture Viewer - Advanced Photography and Videomaking Viewer">
 </p>
 
-# Aperture Viewer: Development Fork for Advanced Visuals (Based on Firestorm)
+# Aperture Viewer: Development Fork for **Pioneering** Visual Experimentation (Based on Firestorm)
 
-**Not a Firestorm Competitor - Focused on Development & Experimentation**
+**Independent Development -  Test Releases for User Feedback**
 
-Aperture Viewer is a **development-focused fork of Firestorm**, not intended to compete with it.  Think of it as a **"testbed"** and **open source repository** for exploring and implementing **cutting-edge rendering and image-making features** for Second Life and OpenSim. Built upon Firestorm's stable foundation, Aperture Viewer serves as a **specialized "laboratory"** to:
+Aperture Viewer is an **independent development fork of Firestorm**, created by William Weaver for **exploring and experimenting with **novel** rendering and visual features** for Second Life and OpenSim.  It is **not an official Firestorm project, nor is it intended to compete with Firestorm.**  Think of Aperture Viewer as a **personal "testbed"** built upon the stable Firestorm codebase, where **exploratory** visual features are developed and made available for interested users to try and provide feedback.  Aperture Viewer serves as a platform to:
 
-*   **Push Visual Boundaries:** Experiment with advanced rendering techniques and graphics enhancements.
-*   **Develop Artistic Tools:** Refine and expand the Phototools suite for unparalleled visual control.
-*   **Contribute to the Community:** Investigate innovations that may benefit the wider Second Life and OpenSim ecosystem.
+*   **Investigate Advanced Visual Techniques:** Explore **innovative** rendering and graphics enhancements in a practical Second Life and OpenSim environment.
+*   **Develop and Refine Artistic Tools:**  Further develop the Phototools suite and other visual controls, pushing the boundaries of in-world image creation.
+*   **Gather User Feedback on **Evolving** Features:**  Provide a public platform for users to test and offer input on new and **developmental** visual capabilities.
 
-**Designed for Virtual Photography and Videomaking**
+**Focused on Visual Exploration and User Feedback**
 
-Tailored for virtual photographers and videomakers, Aperture Viewer provides advanced tools for capturing stunning images and videos. It's a platform to experiment with and showcase cutting-edge visual features, pushing rendering quality and artistic control beyond standard viewers. It incorporates the enhanced **Phototools** system, originally by William Weaver, for deep control over rendering, lighting, and effects, with a specific focus on virtual photography and machinima creation. Features developed here are experimental and may or may not be proposed for inclusion in the official Firestorm project.
+Aperture Viewer is tailored for virtual photographers and videomakers interested in exploring **next-generation** visual possibilities within Second Life and OpenSim.  It offers a platform for experimenting with **innovative** rendering techniques and the enhanced **Phototools** system (originally by William Weaver).  Features in Aperture Viewer are **developmental** and represent ongoing efforts within this independent fork.  There is **no guarantee or implication that features developed here will be integrated into the official Firestorm project.**
 
 <br/>
 
-> **Important Disclaimer:** **Aperture Viewer is not provided or supported by Linden Lab, the makers of Second Life, or the Firestorm Viewer Project.** This is an independent, community-developed project based on the open-source Firestorm Viewer code.
+> **Important Disclaimer:** **Aperture Viewer is not a substitute for Firestorm Viewer for general use and is not supported by Linden Lab or the Firestorm Viewer Project.** This is an independent, community-developed *test* project based on the open-source Firestorm Viewer code, intended for visual experimentation and user feedback on **trial** features.
 ---
 
-## Key Features for Photography and Videomaking
+## Key Features: **Novel** Visual Features for Testing and Feedback
 
-Aperture Viewer empowers virtual photographers and videomakers with cutting-edge tools to capture stunning visuals in Second Life and OpenSim.  It is a platform dedicated to showcasing and experimenting with advanced visual features, pushing rendering quality and artistic control to new heights.
+Aperture Viewer provides access to **new** visual features that are under development within this independent fork. It is a platform for users to experience and test these innovations, and to provide feedback that may help guide future visual development in this project.
 
-**Current Key Features:**
+**Current Focus Areas for Testing and Feedback:**
 
-*   **Dynamic Visual Control:**  Beyond basic UI tweaks, Aperture Viewer delivers meaningful feature enhancements focused on advanced visuals directly impacting image and video creation.
-*   **Exclusive, Fine-grained Rendering Innovations:** Experience groundbreaking rendering controls, created from the ground up and found exclusively in Aperture Viewer (and by extension, Firestorm). Features like Fluid Global Animation Speed control and Dynamic SSAO Sample Count Control offer unprecedented, granular control over visual elements, enabling greater photorealism and unique artistic expression previously unavailable.
-*   **Ultra-High Resolution Output:** Capture incredibly detailed snapshots at resolutions exceeding standard viewers, up to 8096x8096 pixels and beyond.
-*   **Enhanced and Integrated Phototools Suite:**  Unlock deep artistic control over every aspect of your scene's rendering, lighting, shadows, and visual effects with the built-in and expanded Phototools, based on original designs tailored for advanced users.
-*   **Optimized for Visual Quality:**  Experience a viewer meticulously tuned to maximize visual fidelity specifically for high-quality image and video output.
-*   **Advanced Camera Tools Floater:**  Utilize a specialized Camera Tools Floater, offering enhanced camera manipulation and cinematic precision for capturing the perfect shot.
-*   **Fixed and Improved Environment Editor Interface:** Benefit from a refined and more user-friendly Environment Editor, streamlining your workflow for creating custom environments.
-*   **Based on Firestorm Stability:** Built upon the robust Firestorm codebase, ensuring compatibility with Second Life and OpenSim and benefiting from Firestorm's ongoing stability and development.
+*   **Pre-Release Visual Enhancements:**  Test new rendering controls and visual improvements currently under development in Aperture Viewer.
+*   **Exclusive **Groundbreaking** Rendering Innovations:**  Experience **pioneering** rendering controls being explored in this fork, such as Fluid Global Animation Speed control and Dynamic SSAO Sample Count Control.
+*   **Ultra-High Resolution Output (Prototype):** Evaluate and test the **prototype** ultra-high resolution snapshot capabilities in practical use.
+*   **Enhanced and Integrated Phototools Suite:**  Utilize the expanded Phototools suite for advanced visual control and provide feedback on its features and usability.
+*   **Visual Quality Focus:**  Experience a viewer tuned for high visual fidelity, reflecting a focus on pushing visual boundaries.
+*   **Advanced Camera Tools Floater (Feedback Welcome):**  Test and provide feedback on the usability and effectiveness of the Advanced Camera Tools Floater.
+*   **Fixed and Improved Environment Editor Interface:** Benefit from a refined Environment Editor and provide feedback on its usability.
+*   **Based on Firestorm Stability:** Built upon the robust Firestorm codebase, ensuring a familiar and relatively stable base for experimentation.
 
-**Roadmap for Future Visual Enhancements:**
+**Roadmap for Visual Feature Exploration and Testing:**
 
-Aperture Viewer is under active development, with a strong roadmap focused on continuous visual feature enhancements specifically for photography and videography. Expect many more advanced tools and capabilities to be added, further solidifying Aperture Viewer as the premier platform for visual artists in Second Life and OpenSim.
+Aperture Viewer will continue to serve as a platform for exploring and testing visual feature enhancements within this independent fork.  User feedback is highly valuable in guiding the direction of visual development within Aperture Viewer.  We anticipate adding many more **advanced** tools and capabilities to be tested.
 
-[Learn more about the specific features implemented in Aperture Viewer on the Features page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Features)
+[Learn more about the specific **innovations** in Aperture Viewer on the Features page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Features)
 
 ---
 
+## Credits
+
+**Aperture Viewer is built upon the foundation of the Firestorm Viewer Project and utilizes code from Firestorm.**  This independent project would not be possible without the immense and ongoing work of the Firestorm team, who have created and maintain a robust and open-source viewer codebase.  We gratefully acknowledge their contributions to the Second Life and OpenSim communities.
+
+We also extend our sincere appreciation to **Linden Lab and their developers and staff** for their foundational commitment to open source and for creating the Second Life platform that enables independent projects like Aperture Viewer to exist.
+
+Aperture Viewer is maintained by William Weaver and is an independent project focused on visual experimentation. The Phototools system, a key area of focus, builds upon the original Phototools design by William Weaver.
+
+[For detailed credits and acknowledgements, please see the Wiki Credits & Acknowledgements page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
+
+---
 ## Open Source (Based on Firestorm)
 
 Like Firestorm, this viewer is derived from the official [Second Life](https://github.com/secondlife/viewer) client. The client codebase has been open source since 2007 and is available under the LGPL license. This project continues to be open and welcomes contributions within its focused scope.
-
----
 
 ---
 
@@ -58,11 +67,9 @@ Like Firestorm, this viewer is derived from the official [Second Life](https://g
 
 We also extend our sincere appreciation to **Linden Lab and their developers and staff** for their commitment to open source software and for creating and fostering the Second Life platform and community, upon which viewers like Firestorm and Aperture are built.
 
-Aperture Viewer is developed by William Weaver and incorporates code from Firestorm. The enhanced Phototools system featured in Aperture Viewer builds upon the original Phototools design by William.
+Aperture Viewer is developed by William Weaver.
 
 [For detailed credits and acknowledgements, please see the Wiki Credits & Acknowledgements page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
-
----
 
 ---
 
@@ -132,5 +139,8 @@ To understand the context and evolution of Aperture Viewer, explore the [History
 Unlock the full potential of Aperture Viewer with our detailed feature guides. Get a broad understanding of the viewer's capabilities on the [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features) page.  For in-depth control over visual aesthetics, the [Phototools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide) is your central resource.  Within the Phototools Guide, you can explore specific tabs like: [Env Tab: Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools---Env-Tab:-Shaping-Your-World's-Atmosphere) for shaping your world's atmosphere, [Shdw Tab: Shadows Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools---Shdw-Tab:-Mastering-Lights-and-Shadows) for mastering lights and shadows, [VFX Tab: Visual Effects](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools---VFX-Tab:-Cinematic-Visual-Effects) for cinematic visual effects, [Gen Tab: General Rendering](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools---Gen-Tab:-General-Render-Settings) for general render settings, [Aids Tab: Interface Aids](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools---Aids-Tab:-Interface-and-Debugging-Tools) for interface and debugging tools, and [Cam Tab: Camera Controls](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools---Cam-Tab:-Camera-&-3D-Mouse-Controls) for camera and 3D mouse controls.  Furthermore, enhance your environmental creations with the [Environment Presets Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Guide), including guides on [Creating Sky Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Sky-Presets) and [Creating Water Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Water-Presets).  Finally, refine your camera work with the [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater) to master cinematic shots.
 
 ---
+## Public Development and Policy Considerations**
+
+Aperture Viewer offers interested users direct access to experimental features as they are developed openly on GitHub.  Even as a development testbed, this project is committed to upholding the principles of responsible open-source development, including striving to adhere to Firestorm's "Good Neighbor" policies and respecting Linden Lab's policies and Terms of Service.  **Because of** this commitment to a transparent and respectful testing environment, we provide extensive documentation, clear privacy and terms of use policies, readily available support contact information, and opportunities for user contribution. By using Aperture Viewer, users agree to be bound by the Linden Lab Third Party Viewer Policy and Terms of Service.
 
 **We invite you to explore the Aperture Viewer repository, download the alpha releases (if you are interested in testing), and contribute to the future of visual innovation in Second Life and OpenSim!**
