@@ -15,6 +15,8 @@
 *   [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log)
 *   [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
 *   [Contact & Support](https://github.com/williamweaver/Aperture-Viewer/wiki/Contact-&-Support)
+*   [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing)
+*   [Building from Source ‐ (Windows)](https://github.com/williamweaver/Aperture-Viewer/wiki/Building-from-Source-%E2%80%90-(Windows))
 
 ---
 
@@ -33,17 +35,9 @@
     *   [Creating Water Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Water-Presets)
 *   [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater) 
 
-
 ---
 
-**Contributing**
-
-*   [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing)
-*   [Building from Source ‐ (Windows)](https://github.com/williamweaver/Aperture-Viewer/wiki/Building-from-Source-%E2%80%90-(Windows))
-
----
-
-**Legal**
+**Polices and Terms**
 
 *   [Privacy Policy](https://github.com/williamweaver/Aperture-Viewer/wiki/Privacy-Policy)
 *   [Terms of Service](https://github.com/williamweaver/Aperture-Viewer/wiki/Terms-of-Service)
