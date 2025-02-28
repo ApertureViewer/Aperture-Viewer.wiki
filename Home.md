@@ -26,6 +26,7 @@ For those unfamiliar with William Weaver's virtual photography and videomaking w
 
 > [!NOTE]
 >**Important Disclaimer:** **Aperture Viewer is not a substitute for Firestorm Viewer for general use and is not supported by Linden Lab or the Firestorm Viewer Project.** This is an independent, community-developed *test* project based on the open-source Firestorm Viewer code, intended for visual experimentation, user feedback, and as a learning resource.
+>*   **Open Source Based on Firestorm:** Like Firestorm, this viewer is derived from the official [Second Life](https://github.com/secondlife/viewer) client. The client codebase has been open source since 2007 and is available under the LGPL license. This project continues to be open and welcomes contributions within its focused scope.
 >*   **Alpha Software:** Aperture Viewer is currently in **Alpha development**. Expect instability, bugs, and incomplete features. It is provided for **testing and early access purposes only.**
 >*   **Hardware Demands:** Aperture Viewer may include experimental features that are **demanding on computer hardware.** Performance may vary, and you may need a powerful system to run it smoothly at higher settings.
 ---
@@ -48,7 +49,6 @@ Aperture Viewer is under **active development** and will continue to serve as a 
 
 [Learn more about the specific innovations in Aperture Viewer on the Features page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Features)
 
----
 ---
 
 ## Aperture Viewer Wiki: Your Guide & Contribution Hub
@@ -75,11 +75,6 @@ We also extend our sincere appreciation to **Linden Lab and their developers and
 Aperture Viewer is maintained by William Weaver and is an independent project focused on visual experimentation. The Phototools system, a key area of focus, builds upon the original Phototools design by William Weaver.
 
 [For detailed credits and acknowledgements, please see the Wiki Credits & Acknowledgements page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
-
----
-## Open Source (Based on Firestorm)
-
-Like Firestorm, this viewer is derived from the official [Second Life](https://github.com/secondlife/viewer) client. The client codebase has been open source since 2007 and is available under the LGPL license. This project continues to be open and welcomes contributions within its focused scope.
 
 ---
 
