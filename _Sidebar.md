@@ -39,10 +39,10 @@
 
 **Image Making How-To Guides**
 
-*   [Overview](https://github.com/williamweaver/Aperture-Viewer/wiki/Overview)
-    *   [Red Light B&W in SL](https://github.com/williamweaver/Aperture-Viewer/wiki/Red-Light-B&W-in-SL) 
-    *   [Point & Projection Lights](https://github.com/williamweaver/Aperture-Viewer/wiki/Point-and-Projection-Lights)
-    *   [Environment Presets Tutorial](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Tutorial)
+
+*   [Red Light B&W in SL](https://github.com/williamweaver/Aperture-Viewer/wiki/Red-Light-B&W-in-SL) 
+*   [Point & Projection Lights](https://github.com/williamweaver/Aperture-Viewer/wiki/Point-and-Projection-Lights)
+*   [Environment Presets Tutorial](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Tutorial)
 
 
 **Polices and Terms**
