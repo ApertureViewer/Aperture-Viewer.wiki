@@ -21,9 +21,10 @@ Aperture Viewer, focused on visual exploration, learning, and user feedback, is 
 
 For those unfamiliar with William Weaver's virtual photography and videomaking work, see examples on his [YouTube channel](https://www.youtube.com/@colorscompletely/featured) and in these online photobooks:
 
-[none of this is real](https://drive.google.com/file/d/1538c17kHuoY-0jg0_YIwBcLOPsf5-diO/view)
+[![none of this is real - photobook - Click to Open PDF](doc/none_of_this_is_real_cover.png)](doc/none_of_this_is_real_Optimized.pdf)
 
-[we all have this madness](https://drive.google.com/file/d/1L5yp10VYebDS9Nai9Ti0GHtGMeuac0Yz/view)
+[![we all have this madness - photobook - Click to Open PDF](doc/we_all_have_this_madness_cover.png)](doc/we_all_have_this_madness.pdf)
+
 
 <br/>
 
@@ -65,7 +66,7 @@ Explore the Aperture Viewer Wiki for in-depth documentation on all features, inc
 
 *   **Getting Started:**  [Download & Installation](https://github.com/williamweaver/Aperture-Viewer/wiki/Download-&-Installation), [Getting Started](https://github.com/williamweaver/Aperture-Viewer/wiki/Getting-Started), [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting)
 *   **About Aperture Viewer:** [History & Development](https://github.com/williamweaver/Aperture-Viewer/wiki/History-and-Development), [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log), [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements), [Contact & Support](https://github.com/williamweaver/Aperture-Viewer/wiki/Contact-&-Support)
-*   **Features & Guides:** [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features), [Phototools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide), [Environment Presets Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Guide), [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater) **... and more!** (See Wiki Table of Contents)
+*   **Features & Guides:** [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features), [Phototools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide), [Environment Presets Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Tutorial), [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater), **[How-To Guides](https://github.com/williamweaver/Aperture-Viewer/wiki/How%E2%80%90To-Guides)** **... and more!** (See Wiki Table of Contents)
 
 **Contribute to Aperture Viewer:**  The Wiki also provides information on how you can contribute to the project through code, feedback, and feature suggestions.  See the [Wiki Home](https://github.com/williamweaver/Aperture-Viewer/wiki/Home) and relevant pages for details.
 
@@ -91,8 +92,6 @@ Aperture Viewer is maintained by William Weaver and is an independent project fo
 
 > [!IMPORTANT]
 > **Alpha Quality - For Testing:** These releases are for **testing and early access** and should be considered **Alpha quality** unless otherwise stated. Expect instability and bugs.
-
-Currently, pre-built alpha versions of **Aperture Viewer** are available for **Windows (AVX instruction set)** only. These releases are for testing and early access and should be considered **Alpha quality** unless otherwise stated.
 
 [Releases](https://github.com/williamweaver/Aperture-Viewer/releases)
 
