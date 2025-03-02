@@ -1,9 +1,12 @@
 > [!NOTE]
 > **Version Notice:** Please be aware that the video tutorial linked to this page was created using an earlier version of Phototools. While the core principles and techniques remain highly relevant and effective in newer versions, some interface elements or specific settings might appear slightly different in the current version of Aperture Viewer. This text-based guide is fully updated to reflect the current features and layout of the **Aids Tab** in the latest Aperture Viewer. An updated video tutorial demonstrating the complete **Aids Tab** functionality is planned for a future release. The fundamental concepts and techniques explained here are timeless and will continue to enhance your virtual photography and videography.
 
+The **Aids (Interface Aids)** tab in Phototools provides a collection of visual debugging and analysis tools, as well as interface enhancements for Second Life. These tools are designed to help you understand and interact with the Second Life environment more effectively, especially for building, photography, and troubleshooting.
+
 [![IMAGE_ALT_TEXT](http://img.youtube.com/vi/QwkOWY9JTNc/0.jpg)](https://www.youtube.com/watch?v=QwkOWY9JTNc)
 
-The **Aids (Interface Aids)** tab in Phototools provides a collection of visual debugging and analysis tools, as well as interface enhancements for Second Life. These tools are designed to help you understand and interact with the Second Life environment more effectively, especially for building, photography, and troubleshooting.
+
+**(This page serves as a text-based guide to the Phototools Shdw Tab, based on the video tutorial linked above. While watching the video is recommended, this page provides a comprehensive written reference for users who prefer text-based instructions or need a quick guide.)**
 
 ---
 
