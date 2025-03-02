@@ -6,7 +6,7 @@ The **Cam (Camera) Tab** in Phototools provides advanced controls for camera mov
 
 [![Phototools Camera Tab and Camera Tools Floater Tutorial Video Thumbnail](https://img.youtube.com/vi/PRRkjIeierw/0.jpg)](https://www.youtube.com/watch?v=PRRkjIeierw)
 
-**(This page serves as a text-based guide to the Phototools Shdw Tab, based on the video tutorial linked above. While watching the video is recommended, this page provides a comprehensive written reference for users who prefer text-based instructions or need a quick guide.)**
+**(This page serves as a text-based guide to the Phototools Cam Tab, based on the video tutorial linked above. While watching the video is recommended, this page provides a comprehensive written reference for users who prefer text-based instructions or need a quick guide.)**
 
 ---
 
