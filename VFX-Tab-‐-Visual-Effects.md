@@ -1,5 +1,3 @@
-## VFX (Visual Effects) Tab: Depth of Field, Glow, and HDR Tone Mapping
-
 > [!NOTE]
 > **Version Notice:**  Please note that the accompanying video tutorial for this page was created for an earlier version of Phototools, where this tab was labeled "DoF & Glow Tab." While the fundamental principles and many settings remain consistent, the current **VFX (Visual Effects) Tab** in Aperture Viewer encompasses a broader range of visual effects, including HDR Tone Mapping, in addition to Depth of Field and Glow. This text-based guide is fully updated to reflect the current features and layout of the VFX Tab in the latest Aperture Viewer. An updated video tutorial demonstrating the complete VFX Tab functionality is planned for a future release.
 
