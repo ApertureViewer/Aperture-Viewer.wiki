@@ -18,7 +18,7 @@ The **Shdw (Shadows) Tab** in Phototools gives you detailed control over lights,
 
     *   **None:** Select "None" to disable all scene shadows.  When set to "None," Second Life stops calculating shadow casting.  Light from the sun and all other light sources will pass through objects without casting shadows, illuminating the entire scene uniformly, regardless of object placement.
 
-        > [!NOTE]
+        > [NOTE]
         > **No Shadows for Unique Effects and Performance:** Setting "Shadow Types" to "None" can be useful for specific artistic effects, especially in scenes where shadows are not desired or when aiming to maximize frame rates.  It can create a flatter, more evenly lit look, which can be stylistically useful in certain scenarios.
 
     *   **Sun & Moon:**  Enables shadows cast by the primary Sun and Moon light sources.  This setting is essential for creating realistic outdoor and daytime scenes where directional sunlight and moonlight cast shadows based on object positions and the environment.
