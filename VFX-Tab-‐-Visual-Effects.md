@@ -14,8 +14,7 @@ The **VFX (Visual Effects) Tab** in Phototools empowers you to add cinematic pos
 *   **Enable Depth of Field (DoF)**
     Activates Depth of Field (DoF), simulating realistic camera lens focus by blurring elements outside the chosen focal plane.  This effect creates a sense of depth and draws attention to your subject, mimicking shallow focus photography.
 
-    > [!TIP]
-    > **Cinematic Focus:** Enabling Depth of Field is essential for creating cinematic and professional-looking virtual photographs and videos, adding a key element of realism and artistic style.  If performance is a concern, you can disable DoF when setting up your scene and only enable it for final snapshots or recordings.
+    *   **Tip:** **Cinematic Focus:** Enabling Depth of Field is essential for creating cinematic and professional-looking virtual photographs and videos, adding a key element of realism and artistic style.  If performance is a concern, you can disable DoF when setting up your scene and only enable it for final snapshots or recordings.
 
 *   **Depth of Field focus follows pointer**
     When enabled, the Depth of Field focus point dynamically follows your mouse cursor position on the screen, similar to how flycam focus operates. This allows for interactive and intuitive focus adjustments, particularly useful when combined with DoF focus lock for dynamic focus changes during video recording or live shooting.
@@ -32,8 +31,7 @@ The **VFX (Visual Effects) Tab** in Phototools empowers you to add cinematic pos
     *   **Visualizing Lens Perspective:** Helps you understand how different FOV settings affect your composition and perspective, especially when simulating real-world camera lenses.
     *   **Simulating Real-World Lenses:**  Provides a direct readout of your vertical FOV, allowing you to match specific real-world lens focal lengths. For example, a vertical FOV of approximately **27°** closely simulates a **50mm lens**, a popular choice for portraiture and general photography due to its natural perspective.
 
-        > [!NOTE]
-        > **FOV and Lens Simulation:** Understanding the relationship between FOV and real-world lens focal lengths allows you to intentionally simulate the visual characteristics of different lenses in your virtual photography, from wide-angle to telephoto perspectives.
+        *   **Note:** **FOV and Lens Simulation:** Understanding the relationship between FOV and real-world lens focal lengths allows you to intentionally simulate the visual characteristics of different lenses in your virtual photography, from wide-angle to telephoto perspectives.
 
     *   **Zoom Level Indication:**  The FOV display dynamically updates as you adjust the "View angle" slider or use zoom controls, giving you immediate feedback on your current zoom level and lens perspective.
     *   **Compositional Aid:**  Use the FOV display to precisely control your field of view for optimal framing and composition.
@@ -69,8 +67,7 @@ The **VFX (Visual Effects) Tab** in Phototools empowers you to add cinematic pos
     *   **Instant Focus Change (Value: 0):** Setting "Foc Time" to **0** results in an **instantaneous focus shift** when the focus point is adjusted. The focus will jump immediately from one distance to another. This is generally preferred for still photography and for precise focus control.
     *   **Smooth, Cinematic Focus Racking (Higher Values):** Higher "Foc Time" values (e.g., 0.5, 1.0, or higher) create a **slower, smoother, and more gradual focus transition** between focus distances. This simulates cinematic "focus racking" or "pull focus" effects, where focus smoothly shifts from one subject to another over time. This is particularly useful for video and creating dynamic focus effects.
 
-        > [!TIP]
-        > **Dynamic Focus for Video:** Experiment with "Foc Time" values greater than 0 to create smooth, cinematic focus transitions in your Second Life videos, adding a professional touch to your virtual cinematography.
+        *   **Tip:** **Dynamic Focus for Video:** Experiment with "Foc Time" values greater than 0 to create smooth, cinematic focus transitions in your Second Life videos, adding a professional touch to your virtual cinematography.
 
 *   **CoC** *(Label in UI: "CoC")*
     **Circle of Confusion (CoC)** determines the **intensity or amount of blur** applied to out-of-focus areas in your Depth of Field effect. It does *not* change the depth range itself (how much is in focus) but rather controls the strength of the blur outside that range.
@@ -89,8 +86,7 @@ The **VFX (Visual Effects) Tab** in Phototools empowers you to add cinematic pos
     *   **Gradual Adjustment:** It's recommended to start with a medium or lower "Resolution" setting for general use and then increase it to **1.00** only when you are ready to capture a final, high-quality snapshot.
     *   **Negative Values (Experimental):** Similar to "CoC," the spinner control for "Resolution" may allow negative values for experimental or potentially glitched visual outcomes, though these are not typically used for intended DoF effects.
 
-        > [!CAUTION]
-        > **Performance Impact of DoF Resolution:** Be mindful that increasing "Resolution" significantly impacts viewer performance. Higher settings, especially 1.00 and above, can dramatically reduce your framerate, particularly in complex scenes or on less powerful graphics cards. Adjust this setting according to your system's capabilities and intended use (preview vs. final snapshot).
+        *   **Caution:** **Performance Impact of DoF Resolution:** Be mindful that increasing "Resolution" significantly impacts viewer performance. Higher settings, especially 1.00 and above, can dramatically reduce your framerate, particularly in complex scenes or on less powerful graphics cards. Adjust this setting according to your system's capabilities and intended use (preview vs. final snapshot).
 
 ---
 
@@ -99,8 +95,7 @@ The **VFX (Visual Effects) Tab** in Phototools empowers you to add cinematic pos
 *   **Enable HDR and Emissive***
     *(Label in UI: "Enable HDR and Emissive")*  Enables **High Dynamic Range (HDR) tone mapping** and **emissive material rendering**, significantly enhancing the vibrancy, dynamic range, and realism of lighting in your Second Life scenes.
 
-    > [!IMPORTANT]
-    > **HDR for Modern Lighting:** Enabling HDR is highly recommended for modern Second Life visuals, especially when working with Physically Based Rendering (PBR) materials and advanced lighting techniques. It unlocks a wider range of lighting and color expression.
+    *   **Important:** **HDR for Modern Lighting:** Enabling HDR is highly recommended for modern Second Life visuals, especially when working with Physically Based Rendering (PBR) materials and advanced lighting techniques. It unlocks a wider range of lighting and color expression.
 
     *   **Enhanced Color Vibrancy and Dynamic Range:** HDR tone mapping expands the range of colors and brightness values that the viewer can render, resulting in richer, more saturated colors, brighter highlights, and deeper shadows. This creates a more visually dynamic and engaging image with greater tonal depth.
     *   **Improved Emissive Material Rendering:** Enabling HDR is essential for properly rendering emissive materials, particularly those used in PBR textures. With HDR enabled, emissive textures will actually glow and emit light into the scene, creating realistic light sources and self-illuminating objects.  When HDR is disabled, emissive materials will appear flat and lack their intended glowing effect.
@@ -112,8 +107,7 @@ The **VFX (Visual Effects) Tab** in Phototools empowers you to add cinematic pos
     *   **Khronos Neutral (Default):**  **Khronos Neutral** tone mapping provides a **natural, neutral, and relatively linear** look with less pronounced contrast and minimal color manipulation. It aims to preserve the original lighting and color intent of the scene as accurately as possible, offering a more technically accurate representation.  It is often preferred for scenes where you want a more realistic and less stylized lighting appearance.
     *   **ACES (Academy Color Encoding System):** **ACES** tone mapping is designed to mimic the dynamic range and color characteristics of **film**. It produces images with **richer colors, higher contrast, and more cinematic highlights and shadows**. ACES tone mapping often results in a more stylized, dramatic, and visually impactful image, preferred for cinematic or artistic visuals.
 
-        > [!TIP]
-        > **Tone Mapping Styles - Choose Your Look:** Experiment with "HDR Tonemap Type" to choose between a more neutral and accurate (Khronos Neutral) or a more cinematic and stylized (ACES) visual aesthetic for your Second Life scenes.
+        *   **Tip:** **Tone Mapping Styles - Choose Your Look:** Experiment with "HDR Tonemap Type" to choose between a more neutral and accurate (Khronos Neutral) or a more cinematic and stylized (ACES) visual aesthetic for your Second Life scenes.
 
     *   **Brightness and Color Balance Adjustments:** Changing "HDR Tonemap Type" can significantly alter the overall brightness and color balance of your scene. You may need to readjust windlight settings or other visual parameters after switching between tone mapping types to achieve your desired look.
 
@@ -132,8 +126,7 @@ The **VFX (Visual Effects) Tab** in Phototools empowers you to add cinematic pos
 *   **Enable Glow Effect**
     *(Label in UI: "Enable Glow Effect")* Activates the **glow effect**, causing bright objects and light sources to emit a soft, luminous halo or bloom. This effect simulates the way very bright light sources appear to bleed or spread light into their surroundings, enhancing the appearance of emissive materials, reflections, and highlights.
 
-    > [!NOTE]
-    > **Bloom and Luminous Highlights:** The Glow effect adds a visually appealing bloom or halo around bright areas, enhancing the perceived luminosity of light sources and emissive textures, and creating a more dynamic and vibrant visual appearance.
+    *   **Note:** **Bloom and Luminous Highlights:** The Glow effect adds a visually appealing bloom or halo around bright areas, enhancing the perceived luminosity of light sources and emissive textures, and creating a more dynamic and vibrant visual appearance.
 
     *   **Dynamic and Vibrant Look:** Glow adds a dynamic and vibrant quality to illuminated areas, making light sources appear to emit light more realistically and highlights sparkle or shine.
     *   **Performance Consideration:** Disabling "Enable Glow Effect" can slightly improve performance, especially in scenes with complex lighting and numerous glow sources. Disable glow if performance is a priority or if you prefer a cleaner, less stylized look.
