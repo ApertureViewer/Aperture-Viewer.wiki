@@ -16,18 +16,15 @@ The **Shdw (Shadows) Tab** in Phototools gives you detailed control over lights,
 
     *   **None:** Select "None" to disable all scene shadows.  When set to "None," Second Life stops calculating shadow casting.  Light from the sun and all other light sources will pass through objects without casting shadows, illuminating the entire scene uniformly, regardless of object placement.
 
-        > [NOTE]
-        > **No Shadows for Unique Effects and Performance:** Setting "Shadow Types" to "None" can be useful for specific artistic effects, especially in scenes where shadows are not desired or when aiming to maximize frame rates.  It can create a flatter, more evenly lit look, which can be stylistically useful in certain scenarios.
+        *   **Note:** **No Shadows for Unique Effects and Performance:** Setting "Shadow Types" to "None" can be useful for specific artistic effects, especially in scenes where shadows are not desired or when aiming to maximize frame rates.  It can create a flatter, more evenly lit look, which can be stylistically useful in certain scenarios.
 
     *   **Sun & Moon:**  Enables shadows cast by the primary Sun and Moon light sources.  This setting is essential for creating realistic outdoor and daytime scenes where directional sunlight and moonlight cast shadows based on object positions and the environment.
 
-        > [!TIP]
-        > **Realistic Outdoor Lighting:** For most outdoor and natural lighting scenarios, "Sun & Moon" is the recommended setting to create believable shadows and depth in your scene.
+        *   **Tip:** **Realistic Outdoor Lighting:** For most outdoor and natural lighting scenarios, "Sun & Moon" is the recommended setting to create believable shadows and depth in your scene.
 
     *   **Sun & Moon + Projectors:**  Enables shadows from both the Sun/Moon and projector lights placed within your scene.  Projector lights, which use textures to project light patterns, will also cast shadows when this option is selected.
 
-        > [!IMPORTANT]
-        > **Projector Light Shadows:** Choose "Sun & Moon + Projectors" when you want projector lights in your scene to also cast shadows.  This is crucial for accurately representing the shadows cast by textured lights, adding another layer of visual complexity and realism.  Remember that point lights without projection textures do not cast shadows, regardless of this setting.
+        *   **Important:** **Projector Light Shadows:** Choose "Sun & Moon + Projectors" when you want projector lights in your scene to also cast shadows.  This is crucial for accurately representing the shadows cast by textured lights, adding another layer of visual complexity and realism.  Remember that point lights without projection textures do not cast shadows, regardless of this setting.
 
 *   **Point Lighting (Restart)** *(Label in UI: "Loc Lights")*
     Defines the maximum number of local point light sources rendered simultaneously in your scene.
@@ -36,8 +33,7 @@ The **Shdw (Shadows) Tab** in Phototools gives you detailed control over lights,
     *   **Setting to 0:** Setting "Point Lighting" to **0** will completely disable all local point lights in the scene.  This can be useful for isolating sunlight or for performance optimization in very complex scenes with many light sources.
     *   **Higher Values:**  Increasing the value allows more point lights to be rendered, enhancing scene illumination and detail, especially in indoor or nighttime settings with multiple light sources. However, higher values can increase rendering load, potentially impacting performance, particularly in scenes with numerous dynamic lights.
 
-        > [!CAUTION]
-        > **Performance Impact of Point Lights:** Be mindful that increasing "Point Lighting" can impact performance, especially in complex scenes. Monitor your framerate using the Statistics Bar ('Aids' > 'Interface Aids' > 'Statistics Bar') to find a balance between visual quality and performance.
+        *   **Caution:** **Performance Impact of Point Lights:** Be mindful that increasing "Point Lighting" can impact performance, especially in complex scenes. Monitor your framerate using the Statistics Bar ('Aids' > 'Interface Aids' > 'Statistics Bar') to find a balance between visual quality and performance.
 
 *   **Enable Attached Lights (Face Lights)** *(Label in UI: "Enable Attached Lights (Face Lights)")*
     This option controls the rendering of lights attached to avatars, such as face lights or other wearable lights.
@@ -47,8 +43,7 @@ The **Shdw (Shadows) Tab** in Phototools gives you detailed control over lights,
         *   **Removing Unwanted Facelights:**  In situations where face lights are distracting or clash with your desired scene lighting, disabling attached lights can create a cleaner visual.
         *   **Performance Optimization:**  In crowded scenes with many avatars using attached lights, disabling them can slightly improve performance.
 
-        > [!TIP]
-        > **Controlling Facelights:** Use "Enable Attached Lights" to quickly toggle facelights on or off for all avatars in your scene, providing easy control over this common lighting element.
+        *   **Tip:** **Controlling Facelights:** Use "Enable Attached Lights" to quickly toggle facelights on or off for all avatars in your scene, providing easy control over this common lighting element.
 
 ---
 
@@ -61,8 +56,7 @@ The **Shdw (Shadows) Tab** in Phototools gives you detailed control over lights,
     *   **Performance Trade-off:**  Increasing "Shadow Resolution" drastically increases the demands on your graphics card.  Very high values can lead to noticeable performance drops (lower framerates) and potentially even viewer instability or crashes on less powerful systems.
     *   **Gradual Adjustment Recommended:** For general use and smooth performance, it's best to keep "Shadow Resolution" at lower settings. When preparing for high-quality snapshots or scenes where shadow quality is paramount, you can increase it gradually. Start around **1.0** and incrementally increase while closely monitoring your framerate using the Statistics Bar.
 
-        > [!WARNING]
-        > **Caution with Shadow Resolution:** Increase "Shadow Resolution" with caution and in small increments.  Setting it too high too quickly can cause viewer instability or even crashes, especially on systems with less powerful graphics cards.  Monitor your framerate closely as you increase this setting.
+        *   **Warning:** **Caution with Shadow Resolution:** Increase "Shadow Resolution" with caution and in small increments.  Setting it too high too quickly can cause viewer instability or even crashes, especially on systems with less powerful graphics cards.  Monitor your framerate closely as you increase this setting.
 
 *   **Shd. Clarity** (Shadow Clarity)
     This setting fine-tunes the sharpness and definition of Sun and Moon shadows specifically. It's most effective after you've set a base "Shadow Resolution" value (around 1.0 or higher).
@@ -78,8 +72,7 @@ The **Shdw (Shadows) Tab** in Phototools gives you detailed control over lights,
     *   **Compensating for Jaggedness:** "Shadow Blur" is an effective way to visually compensate for any remaining jaggedness or artifacts in shadows, even at lower "Shadow Resolution" settings. It can help create smoother, more aesthetically pleasing shadows without requiring extremely high "Shadow Resolution" values that impact performance.
     *   **Interaction with "Shd. Soften":** "Shadow Blur" works in conjunction with the "Shd. Soften" setting, which provides further fine-tuning of shadow softness, especially when "Shadow Blur" is set to higher values (e.g., around 4.0 or more).
 
-        > [!TIP]
-        > **Balancing Sharpness and Softness:** Experiment with "Shd. Blur" to find the right balance between sharp shadow definition (controlled by "Shadow Clarity" and "Shadow Resolution") and natural shadow softness.  A subtle blur often enhances realism.
+        *   **Tip:** **Balancing Sharpness and Softness:** Experiment with "Shd. Blur" to find the right balance between sharp shadow definition (controlled by "Shadow Clarity" and "Shadow Resolution") and natural shadow softness.  A subtle blur often enhances realism.
 
     *   **Dependency on Ambient Occlusion:**  **Important:** "Shadow Blur" requires **Ambient Occlusion** to be enabled in order to function properly. It relies on depth-based lighting calculations provided by Ambient Occlusion. If Ambient Occlusion is disabled, "Shadow Blur" will have no effect.
 
@@ -121,8 +114,7 @@ The **Shdw (Shadows) Tab** in Phototools gives you detailed control over lights,
 *   **Enable Ambient Occlusion (Depth Perception)**
     Ambient Occlusion (AO), sometimes referred to as "Depth Perception" in viewer settings, is a depth-based shading technique that simulates subtle, soft shadows in areas where objects or surfaces are close together, such as corners, creases, and areas occluded by nearby geometry.  AO significantly enhances the perceived depth and realism of Second Life scenes by mimicking how ambient light is naturally blocked or occluded in real-world environments.
 
-    > [!IMPORTANT]
-    > **Depth and Realism with Ambient Occlusion:** Enabling Ambient Occlusion is highly recommended for achieving a more realistic and visually rich look in Second Life.  It adds subtle but crucial shading cues that enhance depth perception and visual fidelity.
+    *   **Important:** **Depth and Realism with Ambient Occlusion:** Enabling Ambient Occlusion is highly recommended for achieving a more realistic and visually rich look in Second Life.  It adds subtle but crucial shading cues that enhance depth perception and visual fidelity.
 
     *   **Subtle Shadows:** AO creates soft, subtle shadows, not sharp, defined shadows like those cast by direct light sources.  It is designed to mimic the gentle darkening that occurs in naturally shaded areas.
     *   **Enhanced Detail at Higher Resolutions:** While AO improves visual quality at any resolution, its subtle details and shading nuances become more pronounced and noticeable at higher snapshot resolutions, such as 2048 pixels and above.
@@ -180,8 +172,7 @@ The **Shdw (Shadows) Tab** in Phototools gives you detailed control over lights,
     *   **Subtle vs. Dramatic Shading:** Lower "Effect" values create softer, more natural, and subtle AO shading that blends seamlessly with the environment. This is often preferred for realistic and natural-looking scenes. Higher "Effect" values produce stronger, more dramatic AO contrast, making the AO effect more pronounced and visually striking.  However, excessively high values can make AO appear artificial or cartoonish.
     *   **Negative Values - Inverted Shading (Experimental):**  Uniquely, "Effect" allows for **negative values**. Using negative values inverts the AO shading effect, creating unusual and experimental lighting results where corners and occluded areas become brighter instead of darker.  This can be used for stylized or artistic effects but is generally not used for realistic rendering.
 
-        > [!TIP]
-        > **Subtle Realism or Dramatic Effect:** Adjust "Effect" to choose between subtle, realistic AO shading (lower values) or a more dramatic, stylized AO effect (higher values).  Experiment with negative values for unconventional lighting styles.
+        *   **Tip:** **Subtle Realism or Dramatic Effect:** Adjust "Effect" to choose between subtle, realistic AO shading (lower values) or a more dramatic, stylized AO effect (higher values).  Experiment with negative values for unconventional lighting styles.
 
     *   **Fine-Tuning with "AO Soften":** "Effect" works best when fine-tuned in combination with the "AO Soften" control.  "AO Soften" helps smooth out the shading created by "Effect," allowing you to achieve a balance between AO intensity and shadow smoothness.
 
