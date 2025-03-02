@@ -44,8 +44,10 @@
 *   [Point & Projection Lights](https://github.com/williamweaver/Aperture-Viewer/wiki/Point-and-Projection-Lights)
 *   [Environment Presets Tutorial](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Tutorial)
 
+---
 
 **Polices and Terms**
 
 *   [Privacy Policy](https://github.com/williamweaver/Aperture-Viewer/wiki/Privacy-Policy)
 *   [Terms of Service](https://github.com/williamweaver/Aperture-Viewer/wiki/Terms-of-Service)
+---
