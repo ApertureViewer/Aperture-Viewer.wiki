@@ -7,7 +7,7 @@ The **Gen (General)** tab in Phototools provides access to overall rendering set
 [![IMAGE_ALT_TEXT](http://img.youtube.com/vi/QwkOWY9JTNc/0.jpg)](https://www.youtube.com/watch?v=QwkOWY9JTNc)
 
 
-(This page serves as a text-based guide to the Phototools Shdw Tab, based on the video tutorial linked above. While watching the video is recommended, this page provides a comprehensive written reference for users who prefer text-based instructions or need a quick guide.)
+**(This page serves as a text-based guide to the Phototools Gen Tab, based on the video tutorial linked above. While watching the video is recommended, this page provides a comprehensive written reference for users who prefer text-based instructions or need a quick guide.)**
 
 ---
 
