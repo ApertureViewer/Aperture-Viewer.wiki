@@ -1,5 +1,3 @@
-## Red Light B&W in SL
-
 > [!NOTE]
 > **Version Notice:** Please be aware that this tutorial was originally created using an earlier version of Phototools. While the core principles and techniques remain highly relevant and effective in newer versions, some interface elements or specific settings might appear slightly different.  An updated version of this tutorial demonstrating the latest Phototools features will be available soon.  The fundamental concepts of red light black and white photography, as outlined here, are timeless and will continue to enhance your virtual photography.
 
