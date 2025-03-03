@@ -16,7 +16,7 @@
 *   [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
 *   [Contact & Support](https://github.com/williamweaver/Aperture-Viewer/wiki/Contact-&-Support)
 *   [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing)
-*   [Building from Source ‐ (Windows)](https://github.com/williamweaver/Aperture-Viewer/wiki/Building-from-Source-%E2%80%90-(Windows))
+*   [Building from Source ‐ (Windows)](https://github.com/williamweaver/Aperture-Viewer/blob/a38e0ff1df656a5c8450093a26ef1cae5e14e5d1/doc/building_windows.md)
 
 ---
 
