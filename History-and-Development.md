@@ -63,8 +63,3 @@ It is crucial to understand that **Aperture Viewer is an alpha project, a testbe
 *   **Firestorm Remains the Recommended Viewer for General Use:** Firestorm Viewer remains the recommended, stable, and feature-complete viewer for the vast majority of Second Life users. Aperture Viewer is a specialized tool for a specific audience seeking to explore the forefront of visual possibilities.
 
 **Aperture Viewer is, in essence, the next chapter in the Phototools story, building upon its Firestorm legacy and venturing into new, uncharted territory in the pursuit of ever more powerful and accessible visual creation tools for the virtual world community.**
-
----
-
-**[<< Back to Phototools Guide Main Page](LINK_TO_PHOTOTOOLS_MAIN_PAGE_HERE)**
-**[<< Back to Home Page](YOUR_WIKI_HOME_PAGE_URL_HERE)**
