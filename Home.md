@@ -101,9 +101,9 @@ Aperture Viewer is maintained by William Weaver and is an independent project fo
 
 For now, build instructions are largely the same as for Firestorm. Please refer to the links below for guidance:
 
-- [Windows](doc/building_windows.md)
-- [Mac](doc/building_macos.md)
-- [Linux](doc/building_linux.md)
+- [Windows](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/building_windows.md)
+- [Mac](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/building_macos.md)
+- [Linux](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/building_linux.md)
 
 > [!CAUTION]
 > **Limited Support for Self-Compiles:** As with Firestorm self-compiles, official support for compiling Aperture Viewer yourself or for issues arising from self-compiled versions is limited.  Consult the [Firestorm Self Compilers](https://tinyurl.com/firestorm-self-compilers) group for general build questions.
