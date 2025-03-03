@@ -5,7 +5,9 @@ The **Camera Tools Floater** provides a standalone, resizable floater with quick
 
 [![Phototools Camera Tab and Camera Tools Floater Tutorial Video Thumbnail](https://img.youtube.com/vi/PRRkjIeierw/0.jpg)](https://www.youtube.com/watch?v=PRRkjIeierw)
 
-*(This page serves as a text-based guide to the Cameratools Floater, based on the video tutorial linked above. While watching the video is recommended, this page provides a comprehensive written reference for users who prefer text-based instructions or need a quick guide.)**
+
+*(This page serves as a text-based guide to the Cameratools Floater, based on the video tutorial linked above. While watching the video is recommended, this page provides a comprehensive written reference for users who prefer text-based instructions or need a quick guide.)*
+
 ---
 
 ### Camera Controls Panel
