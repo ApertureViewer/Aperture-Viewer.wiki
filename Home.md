@@ -21,9 +21,9 @@ Aperture Viewer, focused on visual exploration, learning, and user feedback, is 
 
 For those unfamiliar with William Weaver's virtual photography and videomaking work, see examples on his [YouTube channel](https://www.youtube.com/@colorscompletely/featured) and in these online photobooks:
 
-[![none of this is real - photobook - Click to Open PDF](doc/none_of_this_is_real_cover.png)](doc/none_of_this_is_real_Optimized.pdf)
+[![none of this is real - photobook - Click to Open PDF](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/none_of_this_is_real_cover.png)](doc/none_of_this_is_real_Optimized.pdf)
 
-[![we all have this madness - photobook - Click to Open PDF](doc/we_all_have_this_madness_cover.png)](doc/we_all_have_this_madness.pdf)
+[![we all have this madness - photobook - Click to Open PDF](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/we_all_have_this_madness_cover.png)](doc/we_all_have_this_madness.pdf)
 
 
 <br/>
