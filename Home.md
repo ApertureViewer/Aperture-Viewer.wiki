@@ -3,11 +3,11 @@
 </p>
 
 
-# Aperture Viewer: nothing is not possible $\Delta x \Delta p \geq \frac{\hbar}{2}$
+# Aperture Viewer: nothing is not possible
 
 **Independent Viewer for Advanced Virtual Photography**
 
-<img src="https://github.com/ApertureViewer/Aperture-Viewer/blob/dev/doc/day-7-the-middle-pages.mp4" width="640" height="360" controls>
+
 
 Aperture Viewer is an **independent viewer project** created by William Weaver, **built upon the robust foundation of the Firestorm codebase**.  It is dedicated to **pushing the boundaries of visual fidelity and artistic expression** in virtual worlds like Second Life and OpenSim.  **Driven by a vision of "Nothing Is Not Possible,"** Aperture Viewer is focused on **delivering cutting-edge visual features and advanced photography tools** for virtual creators. This is not an official Firestorm project and operates with its own distinct development path and goals. As a community hub, Aperture Viewer and its GitHub are focused on these key actions:
 
