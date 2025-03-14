@@ -5,7 +5,7 @@
 # Aperture Viewer: Nothing Is Not Possible
 
 **Independent Viewer for Advanced Virtual Photography**
-
+---
 > [!NOTE]
 > Aperture Viewer is an independent project dedicated to pioneering advanced visual techniques. This GitHub serves as a community hub for learning, feedback, and test releases of innovative features.
 
