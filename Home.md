@@ -2,43 +2,42 @@
   <img align="left" width="150" height="150" src="https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/Aperture_256.png" alt="Aperture Viewer - Advanced Photography and Videomaking Viewer">
 </p>
 
-# Aperture Viewer: Development Fork for Pioneering Visual Experimentation (Based on Firestorm)
+# Aperture Viewer: Nothing Is Not Possible
 
-**Independent Development - Test Releases, Learning Hub**
+**Independent Viewer for Advanced Virtual Photography**
 
 > [!NOTE]
-> This project and its GitHub serve as a learning hub for advanced visual techniques and user feedback, in addition to being a testbed for new features.
+> Aperture Viewer is an independent project dedicated to pioneering advanced visual techniques. This GitHub serves as a community hub for learning, feedback, and test releases of innovative features.
 
-Aperture Viewer is an independent fork of Firestorm by William Weaver, created for **novel visual feature exploration** in Second Life and OpenSim.  Not an official Firestorm project and not intended to compete, Aperture Viewer is a personal testbed, built on Firestorm, for developing and testing features with user feedback.  Aperture Viewer and its GitHub also function as a learning hub, to:
+Aperture Viewer is an **independent viewer project** created by William Weaver, **built upon the robust foundation of the Firestorm codebase**.  It is dedicated to **pushing the boundaries of visual fidelity and artistic expression** in virtual worlds like Second Life and OpenSim.  **Driven by a vision of "Nothing Is Not Possible,"** Aperture Viewer is focused on **delivering cutting-edge visual features and advanced photography tools** for virtual creators. This is not an official Firestorm project and operates with its own distinct development path and goals. As a community hub, Aperture Viewer and its GitHub are focused on these key actions:
 
 *   **Investigate Advanced Visual Techniques:** Explore innovative graphics enhancements in Second Life/OpenSim.
 *   **Develop & Refine Artistic Tools:** Enhance Phototools and visual controls for advanced image creation.
 *   **Gather User Feedback:** Offer a public platform to test and provide input on new features.
 
-**Focused on Visual Exploration, Learning, and User Feedback**
+**Designed for Advanced Virtual Photography and Videography**
 
-Aperture Viewer, focused on visual exploration, learning, and user feedback, is tailored for virtual photographers and videomakers interested in next-generation visuals in Second Life/OpenSim. It offers a platform for innovative rendering experiments and the enhanced Phototools system by William Weaver. Beyond code, Aperture Viewer is a valuable learning resource. Features are developmental, with no guarantee of Firestorm integration.
+Aperture Viewer is designed specifically for virtual photographers and videomakers who demand the highest visual quality and most advanced creative tools.  It provides a platform for **groundbreaking rendering innovations**, featuring the enhanced Phototools system, **professional-grade dark themes**, and a suite of unique visual controls not found in other viewers.  Aperture Viewer is more than just a viewer; it's a continuously evolving toolkit for visual artists pushing the limits of virtual world expression.  Features are under active development and represent Aperture Viewer's unique direction.
 
 For those unfamiliar with William Weaver's virtual photography and videomaking work, see examples on his [YouTube channel](https://www.youtube.com/@colorscompletely/featured) and in these online photobooks:
 
-[![none of this is real - photobook - Click to Open PDF](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/none_of_this_is_real_cover.png)](doc/none_of_this_is_real_Optimized.pdf)
+[![none of this is real - photobook - Click to Open PDF](doc/none_of_this_is_real_cover.png)](doc/none_of_this_is_real_Optimized.pdf)
 
-[![we all have this madness - photobook - Click to Open PDF](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/we_all_have_this_madness_cover.png)](doc/we_all_have_this_madness.pdf)
+[![we all have this madness - photobook - Click to Open PDF](doc/we_all_have_this_madness_cover.png)](doc/we_all_have_this_madness.pdf)
 
 
 <br/>
 
 > [!IMPORTANT]
->**Important Disclaimer:** **Aperture Viewer is not a substitute for Firestorm Viewer for general use and is not supported by Linden Lab or the Firestorm Viewer Project.** This is an independent, community-developed *test* project based on the open-source Firestorm Viewer code, intended for visual experimentation, user feedback, and as a learning resource.
+>**Important Disclaimer:** **Aperture Viewer is not supported by Linden Lab or the Firestorm Viewer Project.** This is an independent, community-developed **visual innovation project** built upon the open-source Firestorm Viewer code. It is intended for **advanced visual experimentation, user feedback to guide *Aperture Viewer's* development, and as a learning resource**.
 >*   **Open Source Based on Firestorm:** Like Firestorm, this viewer is derived from the official [Second Life](https://github.com/secondlife/viewer) client. The client codebase has been open source since 2007 and is available under the LGPL license. This project continues to be open and welcomes contributions within its focused scope.
 >*   **Alpha Software:** Aperture Viewer is currently in **Alpha development**. Expect instability, bugs, and incomplete features. It is provided for **testing and early access purposes only.**
 >*   **Hardware Demands:** Aperture Viewer may include experimental features that are **demanding on computer hardware.** Performance may vary, and you may need a powerful system to run it smoothly at higher settings.
 ---
 
+## Key Features: Advanced Visual Tools for Virtual Photographers
 
-## Key Features: Novel Visual Features for Testing and Feedback
-
-Aperture Viewer provides access to new visual features that are under development within this independent fork. It is a platform for users to experience and test these innovations, and to provide feedback that may help guide future visual development in this project.
+Aperture Viewer delivers a suite of advanced visual tools and rendering enhancements designed for virtual photographers and videomakers.  Experience features like **Dynamic SSAO Control, Fluid Animation Speed Adjustment, enhanced Phototools, professional dark themes, and more**.  This is a platform for users to access these powerful tools and contribute feedback to shape Aperture Viewer's ongoing visual evolution.
 
 **Current Focus Areas for Testing and Feedback:**
 
@@ -47,11 +46,11 @@ Aperture Viewer provides access to new visual features that are under developmen
 *   **Visual Quality Focus:** Experience a viewer tuned for high visual fidelity, reflecting a focus on pushing visual boundaries.
 *   **Based on Firestorm Stability:** Built upon the robust Firestorm codebase, ensuring a familiar and relatively stable base for experimentation.
 
-**Roadmap for Visual Feature Exploration and Continuous Development:**
+**Continuous Visual Innovation and Community Input**
 
-Aperture Viewer is under **active development** and will continue to serve as a platform for exploring, **developing**, and testing visual feature enhancements within this independent fork.  **We have a dynamic roadmap of visual improvements currently under development and planned for the future.** User feedback remains highly valuable and directly guides the direction of **this ongoing visual development** within Aperture Viewer.  **We are actively working on and anticipate adding many more advanced tools and capabilities for users to test and provide feedback on in the coming months and beyond.**  This is a continuously evolving project dedicated to pushing visual boundaries.
+Aperture Viewer is in **active and continuous development**, dedicated to delivering cutting-edge visual innovations. We have a **dynamic roadmap of advanced features** planned, and community feedback directly shapes Aperture Viewer's ongoing evolution.  Expect regular updates with new, powerful tools and capabilities as we push the boundaries of virtual world visuals.
 
-[Learn more about the specific innovations in Aperture Viewer on the Features page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Features)
+[**Explore Current Features:** Learn more about the innovations already in Aperture Viewer on the [Features page](https://github.com/williamweaver/Aperture-Viewer/wiki/Features). ]
 
 ---
 
@@ -101,9 +100,9 @@ Aperture Viewer is maintained by William Weaver and is an independent project fo
 
 For now, build instructions are largely the same as for Firestorm. Please refer to the links below for guidance:
 
-- [Windows](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/building_windows.md)
-- [Mac](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/building_macos.md)
-- [Linux](https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/building_linux.md)
+- [Windows](doc/building_windows.md)
+- [Mac](doc/building_macos.md)
+- [Linux](doc/building_linux.md)
 
 > [!CAUTION]
 > **Limited Support for Self-Compiles:** As with Firestorm self-compiles, official support for compiling Aperture Viewer yourself or for issues arising from self-compiled versions is limited.  Consult the [Firestorm Self Compilers](https://tinyurl.com/firestorm-self-compilers) group for general build questions.
