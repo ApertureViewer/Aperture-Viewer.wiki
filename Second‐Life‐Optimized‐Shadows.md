@@ -214,6 +214,8 @@ The design of the fixed-distribution system is motivated by several key consider
 
 To evaluate the performance and visual quality of the fixed-distribution system, we conducted a series of experiments in representative virtual world environments. Frame rates were measured using a standardized benchmark scene with varying levels of geometric complexity and lighting conditions. Subjective evaluations of shadow quality were performed by a panel of experienced virtual world users.
 
+[![Apture Viewer Fixed-Distributiton System](doc/Aperture_02_75_20.PNG)]
+
 Our preliminary results indicate that the fixed-distribution system achieves a [X]% improvement in frame rate compared to the legacy dynamic system in scenes with high geometric complexity. Subjective evaluations revealed that the fixed-distribution system provides comparable or superior shadow quality in the near-field region, while exhibiting reduced flickering artifacts and improved overall stability. [Further quantitative analysis, including statistical significance testing, is required to confirm these preliminary findings.]
 
 ## 6. Bug Analysis and Mitigation
