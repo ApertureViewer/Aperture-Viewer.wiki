@@ -212,11 +212,19 @@ The design of the fixed-distribution system is motivated by several key consider
 
 ## 5. Experimental Results and Analysis
 
-To evaluate the performance and visual quality of the fixed-distribution system, we conducted a series of experiments in representative virtual world environments. Frame rates were measured using a standardized benchmark scene with varying levels of geometric complexity and lighting conditions. Subjective evaluations of shadow quality were performed by a panel of experienced virtual world users.
+To evaluate the performance and visual quality of the fixed-distribution system, a test was conducted using a fixed camera position, sun position, environment settings, and rendering conditions. Screenshots were captured of the resulting images.
 
-![Aperture Viewer Fixed-Distribution System](doc/Aperture_02_75_20.PNG)
+While frame rates were comparable between the fixed-distribution system and the legacy dynamic system – with the fixed-distribution system exhibiting slightly faster performance in this specific test scenario – we cannot definitively conclude that this performance advantage is consistent across all environments and conditions. Further, more rigorous testing is required to establish statistical significance.
 
-Our preliminary results indicate that the fixed-distribution system achieves a [X]% improvement in frame rate compared to the legacy dynamic system in scenes with high geometric complexity. Subjective evaluations revealed that the fixed-distribution system provides comparable or superior shadow quality in the near-field region, while exhibiting reduced flickering artifacts and improved overall stability. [Further quantitative analysis, including statistical significance testing, is required to confirm these preliminary findings.]
+In terms of image quality, the fixed-distribution system demonstrates a significant improvement in mid- to far-range shadow rendering. Moreover, the system exhibits minimal to no discernible issues with shadow resolution or clarity at any viewing angle, a clear advantage over the legacy system, which suffers from inconsistent shadow quality depending on the camera's orientation.
+
+The image below shows our fixed-distribution system. 
+
+![](https://github.com/ApertureViewer/Aperture-Viewer/blob/dev/doc/Aperture_02_75_20.PNG)
+
+The image below shows the legacy implementation under the same lighting condition, camera position and render settings. 
+
+![](https://github.com/ApertureViewer/Aperture-Viewer/blob/dev/doc/Firestrom_01.PNG)
 
 ## 6. Bug Analysis and Mitigation
 
