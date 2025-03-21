@@ -216,68 +216,6 @@ To evaluate the performance and visual quality of the fixed-distribution system,
 
 Our preliminary results indicate that the fixed-distribution system achieves a [X]% improvement in frame rate compared to the legacy dynamic system in scenes with high geometric complexity. Subjective evaluations revealed that the fixed-distribution system provides comparable or superior shadow quality in the near-field region, while exhibiting reduced flickering artifacts and improved overall stability. [Further quantitative analysis, including statistical significance testing, is required to confirm these preliminary findings.]
 
-[Insert a Table with Performance Data Here, including standard deviations and sample sizes.]
-[Insert Screenshots Comparing Shadow Quality Here, ideally with corresponding quantitative metrics such as PSNR or SSIM.]
-
-## 6. Bug Analysis and Mitigation
-
-During the initial deployment of the fixed-distribution system, a rendering artifact was identified where shadows within the first slice (0-5 meters from the camera) failed to render under certain camera viewing angles. Specifically, when the camera is elevated above the ground, looking down toward the ground at specific angles of yaw and pitch, shadows within the first slice are not rendered. This phenomenon occurs when the camera is pointed at certain angles off-center, and, when pointed directly down along the camera's axis, no shadows render. All other shadows render as expected, exhibiting greater consistency compared to the legacy system. This issue requires resolution before further deployment. It appears that the anomaly is specific to the first slice and only occurs when the camera is near perpendicular to the ground plane. This issue is independent of sun/moon azimuth or elevation. It is hypothesized that, at these discrete angles, `mRT` may be null, indicating that no shadow map is being rendered (this requires further investigation).
-
-Okay, I've revised the "Bug Analysis and Mitigation" section, incorporating the provided information and presenting it in a clearer and more organized manner within the GitHub Wiki Markdown format.
-
-## 6. Bug Analysis and Mitigation
-
-During the initial deployment of the fixed-distribution system, a rendering artifact was identified where shadows within the first slice (0-5 meters from the camera) failed to render under specific camera viewing angles. This artifact manifested when the camera was elevated above the ground and directed downwards at certain angles of yaw and pitch. Shadows within the first slice would not render under these conditions. This phenomenon occurred at specific off-center camera angles, and when the camera pointed directly downwards along its axis, all shadows disappeared. Critically, shadows rendered as expected under other viewing conditions, exhibiting greater consistency compared to the legacy system. Resolution of this issue is required before further deployment.
-
-The anomaly was specific to the first slice and appeared only when the camera was near perpendicular to the ground plane. Furthermore, it was independent of the sun/moon azimuth or elevation. We hypothesized that at these discrete angles, `mRT` might be null, indicating that no shadow map was being rendered.
-
-### 6.1 Investigation Methodology
-
-We followed a systematic approach to isolate the root cause of this artifact, focusing on a clear understanding of the shadow frustum generation process and identifying potential sources of error.
-
-1.  **Problem Definition:** We began by carefully characterizing the bug, noting that it occurred specifically when the camera was elevated and looking downwards at certain angles, and that it exclusively affected shadows within the first shadow split (0-5 meters).
-
-2.  **Code Review:** A thorough review of the relevant code, particularly the `LLPipeline::generateSunShadow` function, was conducted. This focused on the core shadow frustum generation logic.
-
-3.  **Hypothesis Generation:** Based on our understanding of the code, we developed several hypotheses:
-
-    *   Incorrect near clip plane calculation
-    *   Incorrect frustum calculation
-    *   Depth buffer precision issues
-    *   Shader issue
-    *   Problems with the render target
-
-4.  **Testing and Debugging:** We tested these hypotheses by making targeted temporary code modifications and carefully observing the results. Key actions included:
-
-    *   Adjusted the near clip plane distance for the first shadow split.
-    *   Commented out the `shadow_cam.setFar(16.f)` call.
-
-5.  **Visualization:** We utilized the in-world frustum visualization tool to inspect the shadow frustums and assess whether they were being calculated correctly.
-
-6.  **Analysis of Results:** We carefully analyzed the results of our testing and debugging efforts. Key findings were:
-
-    *   Adjusting the near clip plane distance did not resolve the issue.
-    *   Commenting out the `shadow_cam.setFar(16.f)` call did not resolve the issue.
-    *   The frustum visualization was inaccurate, potentially indicating an issue with the visualization code itself or with the frustum calculation.
-
-7.  **Revised Hypotheses:** Based on these findings, we revised our hypotheses to focus on:
-
-    *   Potential unit conversion errors within the shadow calculations.
-    *   Inaccuracies in the frustum calculation process.
-    *   Potential interference from the `LLViewerCamera::updateFrustumPlanes` function, which might be overwriting or interfering with the distances we were attempting to set.
-
-### 6.2 Next Steps
-
-Our immediate next steps involve:
-
-*   Thoroughly reviewing the frustum calculation code.
-*   Investigating the `LLViewerCamera::updateFrustumPlanes` function.
-*   Verifying unit consistency throughout the entire shadow rendering pipeline.
-
-Throughout this investigation, we emphasize a systematic and iterative approach, emphasizing careful analysis and a willingness to revise our hypotheses based on newly acquired information.
-
-Okay, I've revised the "Bug Analysis and Mitigation" section, incorporating the provided information and presenting it in a clearer and more organized manner within the GitHub Wiki Markdown format.
-
 ## 6. Bug Analysis and Mitigation
 
 During the initial deployment of the fixed-distribution system, a rendering artifact was identified where shadows within the first slice (0-5 meters from the camera) failed to render under specific camera viewing angles. This artifact manifested when the camera was elevated above the ground and directed downwards at certain angles of yaw and pitch. Shadows within the first slice would not render under these conditions. This phenomenon occurred at specific off-center camera angles, and when the camera pointed directly downwards along its axis, all shadows disappeared. Critically, shadows rendered as expected under other viewing conditions, exhibiting greater consistency compared to the legacy system. Resolution of this issue is required before further deployment.
