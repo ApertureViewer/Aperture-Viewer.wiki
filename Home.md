@@ -2,7 +2,7 @@
   <img align="left" width="150" height="150" src="https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/Aperture_256.png" alt="Aperture Viewer - Advanced Photography and Videomaking Viewer">
 </p>
 
-# Aperture Viewer: Development Fork for Pioneering Visual Experimentation (Based on Firestorm)
+# Aperture Viewer: nothing is not possible
 
 **Independent Development - Test Releases, Learning Hub**
 
