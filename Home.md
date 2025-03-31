@@ -2,15 +2,11 @@
   <img align="left" width="150" height="150" src="https://github.com/williamweaver/Aperture-Viewer/blob/dev/doc/Aperture_256.png" alt="Aperture Viewer - Advanced Photography and Videomaking Viewer">
 </p>
 
-# Aperture Viewer: The Premier Viewer for Virtual Photography & Videography
+# Aperture Viewer: nothing is not possible
 
 **Pushing Visual Boundaries in Second Life & OpenSim**
 
-###  **Our Ethos: Nothing Is Not Possible.** 
-
-Aperture Viewer exists to empower virtual photographers, videomakers, and creators by providing the tools to realize any artistic vision in Second Life and OpenSim. It is an advanced, open-source viewer meticulously crafted for those who demand the highest level of visual fidelity and artistic control. Built upon the robust and mature Firestorm Viewer codebase, Aperture Viewer offers a distinct, refined, and feature-rich experience, relentlessly pushing the boundaries of what's visually possible.
-
-Designed and maintained by William Weaver, Aperture Viewer integrates cutting-edge rendering techniques, a completely overhauled Phototools system, and numerous user experience enhancements, providing a powerful and streamlined platform for creative expression.
+Aperture Viewer is an advanced, open-source viewer designed for anyone seeking the highest level of visual fidelity and performance in Second Life and OpenSim. While meticulously crafted with tools prized by virtual photographers and videomakers, its enhancements benefit all users who appreciate stunning graphics and artistic control. Designed and maintained by William Weaver, it's built upon the robust Firestorm codebase but offers a distinct, refined experience focused on visual excellence. By integrating cutting-edge rendering techniques, a completely overhauled Phototools system (useful for environment tweaking by anyone!), and numerous user experience improvements, Aperture Viewer provides a powerful, streamlined platform to elevate your virtual world experience, embodying the ethos that **nothing is not possible**.
 
 To see the visual quality Aperture Viewer enables, explore the creative work of its developer, William Weaver:[YouTube channel](https://www.youtube.com/@colorscompletely/featured) and in these online photobooks:
 
