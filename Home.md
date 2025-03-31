@@ -8,8 +8,7 @@
 
 Aperture Viewer is an advanced, open-source viewer designed for anyone seeking the highest level of visual fidelity and performance in Second Life and OpenSim. While meticulously crafted with tools prized by virtual photographers and videomakers, its enhancements benefit all users who appreciate stunning graphics and artistic control. Designed and maintained by William Weaver, it's built upon the robust Firestorm codebase but offers a distinct, refined experience focused on visual excellence. By integrating cutting-edge rendering techniques, a completely overhauled Phototools system (useful for environment tweaking by anyone!), and numerous user experience improvements, Aperture Viewer provides a powerful, streamlined platform to elevate your virtual world experience, embodying the ethos that **nothing is not possible**.
 
-To see the visual quality Aperture Viewer enables, explore the creative work of its developer, William Weaver:[YouTube channel](https://www.youtube.com/@colorscompletely/featured) and in these online photobooks:
-
+See the visual quality Aperture Viewer delivers by exploring the creative work of its developer, William Weaver's [YouTube Channel](https://www.google.com/url?sa=E&q=https%3A%2F%2Fwww.youtube.com%2F%40colorscompletely%2Ffeatured) and photobooks:
 
 [![none of this is real - photobook - Click to Open PDF](https://github.com/ApertureViewer/Aperture-Viewer/blob/dev/doc/none_of_this_is_real_cover.png)](doc/none_of_this_is_real_Optimized.pdf)
 
