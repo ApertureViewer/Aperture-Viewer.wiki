@@ -36,30 +36,24 @@ The inclusion of Phototools in Firestorm was driven by Firestorm's core commitme
 
 **Phototools within Firestorm became a powerful and widely adopted feature, enhancing the visual creation capabilities of countless Second Life users.**
 
-## Aperture Viewer (2025) - Expanding Phototools and Pushing Boundaries
+### 2025 and Beyond: Guided by Vision, Driven by Ethos
 
-In 2025, building upon the decade of success and user adoption of Phototools within Firestorm, the Aperture Viewer project was established as a **separate alpha viewer.**
+Moving forward, the development of Aperture Viewer is explicitly guided by its core principles:
 
-**Aperture Viewer: A Dedicated Testbed for Innovation**
+*   **Ethos:** "Nothing Is Not Possible" remains the driving force, pushing us to continually challenge limitations and innovate for visual creators.
+*   **Mission:** We are laser-focused on empowering virtual photographers and videomakers with the most advanced tools and highest visual fidelity possible.
+*   **Vision:** Our goal is to establish Aperture Viewer as the indispensable benchmark viewer for visual excellence in Second Life and OpenSim.
 
-Aperture Viewer is **not intended to replace Firestorm.** Instead, it is conceived as a **dedicated testbed** for exploring the next generation of Phototools and pushing the boundaries of visual fidelity and creative control even further.
+Our **Development Goals** reflect this commitment, prioritizing:
 
-**Motivations for Creating Aperture Viewer (Separate Alpha Project):**
+*   Pioneering **Visual Fidelity** through cutting-edge rendering.
+*   Advancing the integrated **Phototools Suite** for unparalleled control.
+*   Optimizing the **User Experience** for professionalism and efficiency.
+*   Maximizing **Performance** across startup, rendering, and resource usage.
+*   Enhancing **User Control** by removing artificial limitations.
+*   Ensuring **Stability and Quality** as a reliable creative platform.
+*   Fostering **Community Engagement** and maintaining excellent **Documentation**.
 
-*   **Experimentation and Innovation:** To provide a dedicated environment for rapid experimentation and development of *new and significantly enhanced* Phototools features.
-*   **Deeper Codebase Modifications:** To explore Phototools enhancements that require more extensive and potentially unstable modifications to the viewer's core C++ codebase, changes that would be too risky to directly implement in a stable, general-purpose viewer like Firestorm.
-*   **Alpha Testing and User Feedback:** To create a platform for advanced users and visual creators to test cutting-edge, in-development Phototools features, provide feedback, and help shape their future evolution before wider release.
-*   **Pushing Hardware Limits:** To explore visual features that may be highly demanding on computer hardware, pushing the boundaries of real-time rendering capabilities in Second Life and OpenSim.
+The **Strategic Plan** outlines our approach: iterative development, user-centric feedback, leveraging the Firestorm foundation while innovating independently, prioritizing visual features, embracing open source, and committing to documentation excellence.
 
-**Aperture Viewer - Not a Replacement for Firestorm:**
-
-It is crucial to understand that **Aperture Viewer is an alpha project, a testbed, and not a general-purpose viewer intended for everyday use by all Second Life residents.**
-
-**Key Differences and Focus of Aperture Viewer:**
-
-*   **Experimental and Alpha Nature:** Aperture Viewer is explicitly an alpha release, meaning it may be less stable than Firestorm, may have bugs, and features are still under development.
-*   **Focus on Cutting-Edge Features:** Aperture Viewer prioritizes exploring and testing *new and advanced* Phototools features, even if those features are experimental or demanding.
-*   **Potentially Higher Hardware Demands:**  Aperture Viewer may include settings and features that are more resource-intensive than Firestorm, requiring more powerful computer hardware to run smoothly, especially at maximum visual settings.
-*   **Firestorm Remains the Recommended Viewer for General Use:** Firestorm Viewer remains the recommended, stable, and feature-complete viewer for the vast majority of Second Life users. Aperture Viewer is a specialized tool for a specific audience seeking to explore the forefront of visual possibilities.
-
-**Aperture Viewer is, in essence, the next chapter in the Phototools story, building upon its Firestorm legacy and venturing into new, uncharted territory in the pursuit of ever more powerful and accessible visual creation tools for the virtual world community.**
+Aperture Viewer's future lies in consistently delivering on these principles, solidifying its position as the premier choice for creators who believe that in the realm of virtual art, truly **Nothing Is Not Possible.**
