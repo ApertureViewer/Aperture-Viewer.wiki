@@ -43,3 +43,5 @@
 - Modified viewer_manifest.py to include all theme-local `widgets/*.xml` files in build artifacts.
 - Ensured new UI assets under skins/Aperture are packaged and deployed correctly.
 - Set version to 0.9.965 to distinguish this first public release while leaving space for additional 0.9.x updates.
+
+_Note: This changelog reflects most major and user-visible changes only. For a complete list of all code-level modifications, refer to the project's [commit history](https://github.com/ApertureViewer/Aperture-Viewer/commits/main)._
