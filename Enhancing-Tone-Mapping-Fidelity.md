@@ -1,5 +1,3 @@
-# Enhancing Tone Mapping Fidelity via Corrected Linear Space Blending in `postDeferredTonemap.glsl`
-
 ## Abstract
 
 This document details a proposed enhancement to the `postDeferredTonemap.glsl` fragment shader within the Second Life Viewer codebase. The current implementation of the `tonemap_mix` uniform, intended to allow users to blend between the fully tone-mapped High Dynamic Range (HDR) image and a linear representation, introduces a subtle artifact by prematurely clamping HDR data before blending. This results in a loss of dynamic range and visually incorrect transitions when the mix factor is less than 1.0. The proposed solution modifies the blending logic to operate correctly in linear space, mixing the tone-mapped result with the properly exposed, unclamped linear input color *before* the final clamp to Low Dynamic Range (LDR). This refinement preserves HDR information during the blend, yields a visually smoother and more intuitive transition, and increases the overall fidelity of the tone mapping stage.
