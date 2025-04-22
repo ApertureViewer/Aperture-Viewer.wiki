@@ -1,14 +1,6 @@
 **Aperture Viewer is a production-ready viewer focused on empowering visual creators through clarity, fidelity, and control.** Development is active and ongoing, with regular releases aimed at enhancing stability, performance, and creative capabilities.
 
-**[Download Latest Aperture Viewer for Windows - Full Install](https://github.com/ApertureViewer/Aperture-Viewer/releases)**
-
-*   **Platform:** Windows 64-bit
-*   **Audio Support:** FMOD Audio Included
-*   **Download Type:** Executable Installer (`.exe`)
-
-**Important Notes about Releases:**
-
-*   **Community Support:** Support is community-based and focused on Aperture Viewer-specific issues (see the [Support & Help](https://github.com/williamweaver/Aperture-Viewer/issues) page).
+**[Download Latest Aperture Viewer for Windows](https://github.com/ApertureViewer/Aperture-Viewer/releases)**
 
 ---
 
@@ -70,7 +62,7 @@ This involves backing up optional data, uninstalling the old version, manually d
 1.  **Download the Installer:** Click the download link for the latest Windows AVX Alpha release from the [Releases page](https://github.com/ApertureViewer/Aperture-Viewer/releases). Save the `.exe` installer file to your computer (e.g., your Downloads folder).
 
 2.  **Run the Installer:**
-    *   Locate the downloaded `.exe` installer file (e.g., `Aperture_Viewer_0_10_0_Setup.exe`).
+    *   Locate the downloaded `.exe` installer file.
     *   **Double-click the installer file to run it.**
 
 3.  **Follow On-Screen Instructions:**
@@ -92,7 +84,7 @@ After launching `ApertureViewer.exe` for the first time:
 3.  **Enter your Second Life or OpenSim Credentials:** Enter your Second Life username and password, or your OpenSim grid credentials.
 4.  **Click "Login":** Connect to the virtual world and begin exploring Aperture Viewer!
 
-For basic usage instructions, please see the [Getting Started](https://github.com/williamweaver/Aperture-Viewer/wiki/Getting-Started) guide.
+For basic usage instructions, please see the [Getting Started](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Getting-Started) guide.
 
 ---
 
@@ -101,5 +93,5 @@ For basic usage instructions, please see the [Getting Started](https://github.co
 *   **Check System Requirements:** Ensure your computer meets the minimum system requirements, especially the AVX processor requirement.
 *   **Update Graphics Drivers:** Outdated graphics drivers are a common cause of viewer issues. Make sure you have the latest drivers from NVIDIA or AMD for your graphics card.
 *   **Perform a Clean Install?** If upgrading, consider trying the **[Clean Install Guide](https://github.com/ApertureViewer/Aperture-Viewer/wiki/How-to-Perform-a-Clean-Install)** linked above.
-*   **See the [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting) page** for common problems and solutions.
-*   **Report Issues:** If you encounter bugs or have problems, please report them on [GitHub Issues](https://github.com/williamweaver/Aperture-Viewer/issues).
+*   **See the [Troubleshooting & FAQ](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Troubleshooting) page** for common problems and solutions.
+*   **Report Issues:** If you encounter bugs or have problems, please report them on [GitHub Issues](https://github.com/ApertureViewer/Aperture-Viewer/issues).
