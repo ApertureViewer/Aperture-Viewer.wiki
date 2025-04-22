@@ -1,7 +1,7 @@
 A clean install involves completely removing the previous version and its settings/cache files before installing the new version. This is sometimes recommended after major updates or significant settings changes to ensure stability and prevent issues caused by leftover data.
 
 > [!WARNING]  
-> Performing steps 3 and 4 below will permanently delete your current Aperture Viewer settings, preferences, and local cache files unless you back them up first!**
+> **Performing steps 3 and 4 below will permanently delete your current Aperture Viewer settings, preferences, and local cache files unless you back them up first!**
 
 ---
 
