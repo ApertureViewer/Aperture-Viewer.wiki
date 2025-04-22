@@ -4,6 +4,7 @@
 
 *   [Home](https://github.com/williamweaver/Aperture-Viewer/wiki/Home)
 *   [Download & Installation](https://github.com/williamweaver/Aperture-Viewer/wiki/Download-&-Installation)
+*   [How to Perform a Clean Install](https://github.com/ApertureViewer/Aperture-Viewer/wiki/How-to-Perform-a-Clean-Install)
 *   [Getting Started](https://github.com/williamweaver/Aperture-Viewer/wiki/Getting-Started)
 *   [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting)
 
