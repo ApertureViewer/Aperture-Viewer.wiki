@@ -6,7 +6,7 @@
 
 **Pushing Visual Boundaries in Second Life & OpenSim**
 
-Aperture Viewer is an advanced, open-source viewer designed for anyone seeking the highest level of visual fidelity and performance in Second Life and OpenSim. While meticulously crafted with tools prized by virtual photographers and videomakers, its enhancements benefit all users who appreciate stunning graphics and artistic control. Designed and maintained by William Weaver, it's built upon the robust Firestorm codebase but offers a distinct, refined experience focused on visual excellence. By integrating cutting-edge rendering techniques, a completely overhauled Phototools system (useful for environment tweaking by anyone!), and numerous user experience improvements, Aperture Viewer provides a powerful, streamlined platform to elevate your virtual world experience, embodying the ethos that **nothing is not possible**.
+Aperture Viewer is an advanced, open-source viewer designed for anyone seeking the highest level of visual fidelity and performance in Second Life and OpenSim. While meticulously crafted with tools prized by virtual photographers and videomakers, its enhancements benefit all users who appreciate stunning graphics and artistic control. Designed and maintained by William Weaver, it's built upon the robust Firestorm codebase but offers a distinct, refined experience focused on visual excellence. By integrating cutting-edge rendering techniques, **a revolutionary, unified Phototools system featuring deep environment editing and a comprehensive real-time Post-Processing pipeline**, and numerous user experience improvements, Aperture Viewer provides a powerful, streamlined platform to elevate your virtual world experience, embodying the ethos that **nothing is not possible**.
 
 See the visual quality Aperture Viewer delivers by exploring the creative work of its developer, William Weaver's [YouTube Channel](https://www.google.com/url?sa=E&q=https%3A%2F%2Fwww.youtube.com%2F%40colorscompletely%2Ffeatured) and photobooks:
 
@@ -28,15 +28,34 @@ See the visual quality Aperture Viewer delivers by exploring the creative work o
 
 Aperture Viewer is engineered to provide sophisticated tools and unparalleled control, empowering creators to achieve their artistic vision. Key advantages include:
 
+<!-- OLD TEXT FOR PHOTOTOOLS
 *   **Comprehensive Phototools Suite (Exclusive Integration):** Experience the completely redesigned Phototools, an exclusive Aperture Viewer feature. This integrated suite offers direct, granular control over virtually every aspect of your visual environment, including a full **Atmosphere** tab mirroring the Environment Editor, enhanced **Shadows**, **Glow**, **Reflections (SSR, Probes)**, **UI Scaling**, **Hover Height**, **Avatar Complexity**, and much more – all within a unified, streamlined interface unmatched by other viewers.
 *   **Master Color & Monochrome:** Utilize the integrated **Saturation Control** (VFX tab) for real-time adjustments from pure grayscale to oversaturated. **Exclusive to Aperture Viewer**, fine-tune black & white conversions and color perception by directly adjusting **Luminance Weights** (R/G/B controls in the Aids tab) for unparalleled artistic results.
 *   **Exclusive Real-Time Rendering Controls:** **Only in Aperture Viewer**, manipulate your scene with:
     *   **Fluid Global Animation Speed:** Adjust animation playback with F32 precision.
     *   **Dynamic SSAO Sample Count:** Dramatically enhance ambient occlusion quality (potentially **up to 120x improvement**) by directly controlling sample counts in real-time.
     *   **Enhanced SSAO Saturation:** Fine-tune the color intensity of SSAO effects. *
-*   **Professional UI & Themes:** Work within a refined user interface featuring four exclusive dark themes (**Nocturn, Dusk, Phantom, Umbra**) with original artwork, modernized default settings for a cleaner look (horizontal chat tabs, timed name tags, hidden chat bar), an enhanced navigation bar, and removed distractions (no MOTD, no screen shake, disabled beam selectors/mouse look). The default "Dusk" theme provides a professional aesthetic out-of-the-box.
-*   **Enhanced Performance & Privacy:** Benefit from significantly **faster startup times** (now further improved by **disabling hardware probes and benchmarks**), modernized network defaults (higher bandwidth, larger caches), maximized background CPU yielding, and a strong commitment to user privacy with **dynamic data downloads disabled**, default **local chat logging** enabled, and **voice chat/lookat targets disabled** by default.
-*   **Creator-Focused Enhancements:** Enjoy numerous quality-of-life improvements like the global **Fullbright Enable/Disable** toggle, **Unrestricted Volume LOD Factor** (up to 16x for finer detail), **removed object drag/select distance limits**, **4K login screen support**, sensible **3D mouse defaults** (ensuring Phototools Zoom and camera roll work out-of-the-box), improved shadow/SSAO consistency in high-res snapshots, and more. 
+-->
+<!-- NEW TEXT FOR PHOTOTOOLS & POSTFX -->
+*   **Revolutionary Phototools Floater:** Experience the completely redesigned and integrated Phototools, exclusive to Aperture Viewer. This unified powerhouse provides unparalleled real-time control over your virtual world visuals via intuitive tabs:
+    *   **Environment (Evn):** Full Sky/Water preset management, quick Windlight adjustments, and detailed Atmosphere, Cloud, Sun/Moon, and Water parameter editing (mirrors Environment Editor).
+    *   **Lighting (Shd):** Fine-tune shadows (resolution, clarity, blur, bias) and Screen Space Ambient Occlusion (SSAO), including **real-time SSAO Sample Count control** for significant quality improvements.
+    *   **Reflections (Refl):** Manage Reflection Probes (up to **2048px resolution**), Screen Space Reflections (SSR), and Mirrors.
+    *   **Lens:** Control Depth of Field (DoF), Glow/Bloom, and **Chromatic Aberration** effects.
+    *   **Post:** Access the **Advanced Post-Processing Pipeline** (see below). Adjust Saturation, Vibrance, and **Luminance Weights** (for unique B&W/color rendering). Control **Sharpening** (CAS) and **Film Grain**.
+    *   **Avatar (Ava):** Manage avatar rendering, complexity, physics LOD, attached lights/particles, **Hover Height**, and **Global Animation Speed**. Includes a 'Force Rebake' button.
+    *   **General (Gen):** Select and manage the new **9-Level Graphics Presets**, control Draw Distance, LOD factors, Fullbright, Aniso, Occlusion, and dynamically scale the entire **User Interface (UI Scale)**.
+    *   **Camera (Cam):** Full camera controls, standard views, 3D Mouse/Joystick settings, and the new **Camera Preset System**.
+*   **Advanced Post-Processing Pipeline:** Integrated within Phototools (Post tab), this system offers photographic-style real-time adjustments previously impossible in viewers:
+    *   **Sophisticated Tone Mapping:** HDR controls including Exposure, Contrast, Highlights, Shadows, Whites, Blacks.
+    *   **Professional Color Grading:** Includes Temperature/Tint adjustments and **3-Way Color Balance** (Shadows/Midtones/Highlights) with optional **Luma Preservation**.
+    *   **Creative Effects:** Add adjustable **Film Grain** and **Chromatic Aberration**.
+*   **Procedural Starfield:** Gaze upon a realistic night sky featuring hundreds of thousands of stars with scientifically-informed **black body coloration**, luminosity distribution, **dynamic atmospheric twinkling** (including color variation), and horizon extinction effects.
+*   **Camera Preset System:** Save and recall your perfect shots instantly! **Exclusive to Aperture Viewer**, store up to **12 standard camera views** (position, focus, roll) and **12 flycam views** (position, orientation) per-account via the Phototools Camera tab.
+*   **9-Level Graphics Presets:** Easily switch between performance and quality using Aperture's tailored graphics levels, designed to leverage its advanced features progressively. Fully manageable via Phototools.
+*   **Professional UI & Themes:** Work within a refined user interface featuring four exclusive dark themes (**Nocturn, Dusk, Phantom, Umbra**), modernized defaults (horizontal chat tabs, timed name tags, hidden chat bar), an enhanced navigation bar, and fewer distractions. The default "Dusk" theme provides a professional aesthetic.
+*   **Enhanced Performance & Privacy:** Benefit from significantly faster startup times, modernized network defaults, maximized background CPU yielding, and a strong commitment to user privacy with **dynamic data downloads disabled**, default **local chat logging** enabled, and **voice chat/lookat targets disabled** by default.
+*   **Creator-Focused Enhancements:** Enjoy numerous quality-of-life improvements like the global **Fullbright Enable/Disable** toggle, **Expanded FOV Limits (0.1° - 179.9°)**, Unrestricted Volume LOD Factor, removed object drag/select limits, 4K login screen support, improved shadow/SSAO consistency, Poser/Teleport History toolbar buttons, and more.
 
 [Explore the full range of innovations on the Aperture Viewer Features page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Features)
 
@@ -44,7 +63,7 @@ Aperture Viewer is engineered to provide sophisticated tools and unparalleled co
 
 ## Aperture Viewer Wiki: Your Comprehensive Guide & Contribution Hub
 
-Explore the Aperture Viewer Wiki for in-depth documentation on all features, including the extensive Phototools suite. This resource provides detailed guides for photomaking and videography, drawing on decades of experience and incorporating YouTube video tutorials.
+Explore the Aperture Viewer Wiki for in-depth documentation on all features, including the **extensive new Phototools suite and its various tabs (Environment, Post-Processing, Camera Presets, etc.)**. This resource provides detailed guides for photomaking and videography, drawing on decades of experience and incorporating YouTube video tutorials.
 
 > [!TIP]
 > **New to Aperture Viewer?** Start with the **Getting Started** section in the Wiki Navigation below for download, installation, and basic usage information.
@@ -53,7 +72,7 @@ Explore the Aperture Viewer Wiki for in-depth documentation on all features, inc
 
 *   **Getting Started:**  [Download & Installation](https://github.com/williamweaver/Aperture-Viewer/wiki/Download-&-Installation), [Getting Started](https://github.com/williamweaver/Aperture-Viewer/wiki/Getting-Started), [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting)
 *   **About Aperture Viewer:** [History & Development](https://github.com/williamweaver/Aperture-Viewer/wiki/History-and-Development), [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log), [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements), [Contact & Support](https://github.com/williamweaver/Aperture-Viewer/wiki/Contact-&-Support)
-*   **Features & Guides:** [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features), [Phototools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide), [Environment Presets Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Tutorial), [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater), **[How-To Guides](https://github.com/williamweaver/Aperture-Viewer/wiki/How%E2%80%90To-Guides)** **... and more!** (See Wiki Table of Contents)
+*   **Features & Guides:** [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features), **[Phototools Guide (Updated Needed!)](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide)**, [Environment Presets Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Tutorial), **[Camera Preset Guide (New!)](https://github.com/williamweaver/Aperture-Viewer/wiki/Camera-Presets-Guide)**, **[How-To Guides](https://github.com/williamweaver/Aperture-Viewer/wiki/How%E2%80%90To-Guides)** **... and more!** (See Wiki Table of Contents)
 
 **Contribute to Aperture Viewer:** The Wiki also provides information on how you can contribute to the project through code, feedback, and feature suggestions. See the [Wiki Home](https://github.com/williamweaver/Aperture-Viewer/wiki/Home) and relevant pages for details.
 
@@ -65,7 +84,7 @@ Aperture Viewer is built upon the robust foundation laid by the **Firestorm View
 
 We also extend our sincere appreciation to **Linden Lab** for their foundational commitment to open source and for creating the Second Life platform that enables independent projects like Aperture Viewer to flourish.
 
-Aperture Viewer is maintained by William Weaver. The advanced Phototools system, a core component, builds upon the original Phototools design by William Weaver.
+Aperture Viewer is maintained by William Weaver. The advanced Phototools system and Post-Processing pipeline build upon original concepts and design work by William Weaver.
 
 [For detailed credits and acknowledgements, please see the Wiki Credits & Acknowledgements page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
 
@@ -78,13 +97,13 @@ Aperture Viewer is maintained by William Weaver. The advanced Phototools system,
 
 [Releases](https://github.com/williamweaver/Aperture-Viewer/releases)
 
-These releases provide access to the latest stable features of Aperture Viewer, including FMOD audio support.
+These releases provide access to the latest stable features of Aperture Viewer, including FMOD audio support. **Current pre-release version: 0.21.0**
 
 ## Build Instructions (Firestorm Instructions Apply)
 
-Aperture Viewer can be built from source. Instructions are largely the same as for Firestorm. Please refer to the links below for guidance:
+Aperture Viewer can be built from source. Instructions are largely the same as for Firestorm, but refer to the **Aperture-specific instructions** linked below for critical differences.
 
-- [Windows](doc/building_windows.md)
+- [Windows](doc/building_windows.md) *(Updated for Aperture)*
 - [Mac](doc/building_macos.md)
 - [Linux](doc/building_linux.md)
 
