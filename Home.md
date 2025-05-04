@@ -137,4 +137,4 @@ Aperture Viewer is committed to upholding the principles of responsible open-sou
 *   **Explore** the repository and Wiki.
 *   **Download** the v1.0.0 release.
 *   **Contribute** your feedback, suggestions, or code via [GitHub Issues](https://github.com/williamweaver/Aperture-Viewer/issues).
-*   **Join** a community focused on pushing the boundaries of visual innovation in Second Life and OpenSim! [Link to Discord/Group](https://discord.gg/rVmPcUgF7Z)
+*   **Join** a community focused on pushing the boundaries of visual innovation in Second Life and OpenSim! [Discord Group](https://discord.gg/rVmPcUgF7Z)
