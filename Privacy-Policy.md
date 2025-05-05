@@ -134,9 +134,3 @@ We reserve the right to modify or update this Policy at any time. Any changes wi
 
 If you have any questions or concerns regarding this Policy, please contact us at:
 **Aperture.Viewer@gmail.com**
-
----
-
-**13. Disclaimer**
-
-This Privacy Policy is provided for informational purposes only and does not constitute legal advice. While we have made every effort to draft a balanced Policy that protects the Aperture Viewer Development Team and informs users of their rights and obligations, we make no guarantee that all provisions will be enforceable in every jurisdiction. Any reliance on this Policy is at your own risk. Please consult with a qualified legal professional for advice tailored to your specific circumstances.
