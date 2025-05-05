@@ -1,190 +1,78 @@
-Welcome to the Aperture Viewer Features page! Aperture Viewer is an independent project, built upon the robust foundation of the Firestorm Viewer codebase, but significantly enhanced and refocused to deliver a cutting-edge experience for virtual photographers and videomakers in Second Life and OpenSim.
+The Aperture Difference
 
-**Our commitment is to innovation and providing creators with unparalleled tools.** This page details the powerful features and enhancements available in Aperture Viewer *today* – a fully functional, production-ready tool designed for creators who demand the best. While this list showcases what we've already achieved, it represents only the current state of our ongoing development. We have a dynamic roadmap of planned enhancements and hope to delight you further with what we have in store as we continue pushing the boundaries of visual fidelity and artistic control.
+Welcome! Aperture Viewer is an independent project, built upon the robust foundation of the Firestorm Viewer codebase, but significantly enhanced and refocused by William Weaver to deliver a cutting-edge experience primarily for **visual creators** in Second Life and OpenSim, while offering benefits to all users seeking high visual fidelity and performance.
 
-Every feature, enhancement, refactoring, and fix listed below represents a specific modification made within Aperture Viewer, differentiating it from the standard Firestorm Viewer.
+**What makes Aperture different?** Our commitment is to **groundbreaking innovation and providing creators with unparalleled tools *today*.** Aperture isn't just Firestorm with minor tweaks; it introduces **fundamental, exclusive systems and features not found elsewhere in this combined form.** Version 1.0.0 delivers the foundational feature set envisioned for the viewer, establishing a new benchmark for in-world visual artistry and creative workflow.
 
----
-
-## Feature Highlights Table
-
-<table>
-
-  <tr>
-    <td width="35%"><strong>Feature / Enhancement</strong></td>
-    <td width="40%"><strong>Description</strong></td>
-    <td width="12.5%" align="center"><strong>Not in Firestorm<sup>1</sup></strong></td>
-    <td width="12.5%" align="center"><strong>Exclusive to Aperture<sup>2</sup></strong></td>
-  </tr>
-    <trp>
-    <td><strong>Aperture Phototools Suite (APS)</strong></td>
-    <td>The direct evolution of the original Phototools concept (created by William Weaver, 2012), now completely redesigned and vastly expanded in Aperture. Provides unified, granular control over Atmosphere (full environment settings), Shadows, Glow, Reflections (SSR, Probes), UI Scaling, Hover Height, Avatar Complexity, Animation Speed, Saturation, Luminance Weights, and much more.</td>
-    <td align="center">✓</td>
-    <td align="center">✓</td>
-  </tr>
-<tr>
-    <td><strong>Dynamic SSAO Sample Count</strong></td>
-    <td>Groundbreaking real-time control over SSAO sample count (up to 128), offering potentially transformative improvements (up to 120x theoretical increase) in ambient occlusion quality and smoothness compared to fixed-sample implementations.</td>
-    <td align="center">✓</td>
-    <td align="center">✓</td>
-  </tr>
-
-  <tr>
-    <td><strong>Luminance Weights Control</strong></td>
-    <td>Uniquely fine-tune black & white conversions and color perception by directly adjusting R/G/B Luminance Weights (`APLuminanceWeights`) via the APS 'Aids' tab for unparalleled artistic control.</td>
-    <td align="center">✓</td>
-    <td align="center">✓</td>
-  </tr>
-   <tr>
-    <td><strong>Fluid Global Animation Speed</strong></td>
-    <td>Real-time, high-precision (F32) control over the global animation speed (`APAnimationTimeFactor`), allowing for slow-motion effects or speeding up animations directly within the APS ('Gen' tab). Non-persistent.</td>
-    <td align="center">✓</td>
-    <td align="center">✓</td>
-  </tr>
-  <tr>
-    <td><strong>Global Fullbright Toggle</strong></td>
-    <td>Instantly enable or disable all fullbright textures globally via the APS ('Gen' tab), essential for controlling scene lighting during photography and videography. Non-persistent.</td>
-    <td align="center">✓</td>
-    <td align="center">✓</td>
-  </tr>
-  <tr>
-    <td><strong>Image Saturation Control</strong></td>
-    <td>Adjust the overall image saturation (`APRenderSaturation`) from grayscale to oversaturated in real-time via the APS ('VFX' tab) for precise artistic expression.</td>
-    <td align="center">✓</td>
-    <td align="center">✓</td>
-  </tr>
-    <tr>
-    <td><strong>Enhanced Privacy & Reduced Tracking</strong></td>
-    <td>Enhanced user privacy by disabling dynamic data downloads (fsdata) and external MOTD/login webpage loading. Minimizes unnecessary external network connections, contributing to a more private experience.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>Enhanced SSAO Saturation Control</strong></td>
-    <td>Fine-tune the saturation of SSAO shadow colors (`RenderSSAOEffect` Y-component) via the APS ('Shdw' tab) for more vibrant or muted ambient occlusion effects.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>New Professional Dark Skins</strong></td>
-    <td>Four original, professionally designed dark themes (Nocturn, Dusk, Phantom, Umbra) using the Aperture palette, with "Dusk" as the default.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>PBR & Legacy Sky Selection (Foundation)</strong></td>
-    <td>Refactored environment system defaulting to modern PBR skies, with the architecture prepared for user selection between PBR and Legacy sky presets (UI forthcoming).</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>SSAO Consistency Fix for Snapshots</strong></td>
-    <td>Ensures SSAO appearance remains consistent between the live viewer and high-resolution snapshots by correctly scaling the effect based on render target size.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>Faster Startup Times</strong></td>
-    <td>Significantly improved viewer launch speed by disabling unnecessary hardware probes, benchmarks, and waits for disabled dynamic data downloads.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>Modernized Bandwidth Handling</strong></td>
-    <td>Removed restrictive UDP bandwidth clamp (now 1 Gbps internal max), increased default bandwidth to 100 Mbps, and removed misleading warnings, better utilizing modern internet connections.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>Optimized Default Settings</strong></td>
-    <td>Numerous defaults adjusted for a cleaner UI, better performance, and enhanced privacy (e.g., disabled voice/music, disabled typing sounds/animations, timed name tags, horizontal chat tabs, increased cache, disabled lookat/selection transmission, hidden chat bar, relocated notices, etc.).</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>Enhanced 3D Mouse Defaults</strong></td>
-    <td>Improved out-of-the-box experience for 3Dconnexion devices, enabling joystick input and Flycam, disabling auto-leveling for direct roll/tilt control, disabling avatar movement, and ensuring Phototools Zoom works by default via APS.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-   <tr>
-    <td><strong>Unrestricted Volume LOD Factor</strong></td>
-    <td>Removed user-facing limits and warnings for Volume LOD Factor, allowing settings up to the technical limit of 16 for maximum visual detail.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <tr>
-    <td><strong>Removed UI/Interaction Limits</strong></td>
-    <td>Eliminated arbitrary distance limits for object dragging and selection, and removed the 2048px panel rendering limit.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-  <!-- Removed Rebranding Row -->
-  <tr>
-    <td><strong>Various UI/UX Fixes & Refinements</strong></td>
-    <td>Numerous smaller fixes and enhancements, including corrected shadow updates, fixed XML warnings, silenced log spam, refined navigation bar layout, improved skin readability, and more.</td>
-    <td align="center">✓</td>
-    <td align="center"></td>
-  </tr>
-</table>
+Everything listed below represents specific, unique Aperture implementations or significant enhancements beyond the baseline viewer experience. And this is just the beginning – we have a dynamic roadmap focused on pushing the boundaries even further.
 
 ---
 
+## Core Exclusive Systems (Found Only in Aperture)
 
-<sup>1</sup><sub> **Not in Firestorm:** Indicates a feature, enhancement, fix, or default setting change compared to the standard Firestorm Viewer codebase upon which Aperture is based. </sub>
+These integrated systems form the heart of the Aperture v1.0.0 experience:
 
-<sup>2</sup><sub> **Exclusive to Aperture:** Indicates features believed to be **unique to Aperture Viewer** and not found in Firestorm or other known Second Life viewers (based on current knowledge). </sub>
-
-## Detailed Feature Descriptions
-
-Here's a more in-depth look at some of the key features that make Aperture Viewer a powerful tool for creators:
-
-### Rendering & Visual Enhancements
-
-*   **Dynamic SSAO Sample Count `(Exclusive)`:** This is a groundbreaking enhancement unique to Aperture Viewer. Unlike other viewers with fixed or limited SSAO sample counts, Aperture allows you to dynamically adjust the number of samples used for Screen Space Ambient Occlusion in real-time via a slider in the Aperture Phototools Suite (APS) 'Shdw' tab. Increasing the sample count (up to 128) dramatically improves the quality, smoothness, and accuracy of ambient occlusion, reducing noise and creating far more realistic contact shadows. This offers a potentially transformative quality increase (up to 120x improvement in sample count flexibility compared to standard settings), giving you unprecedented control over rendering quality versus performance.
-*   **Luminance Weights Control `(Exclusive)`:** Exclusive to Aperture Viewer, this feature provides direct control over the Red, Green, and Blue weights (`APLuminanceWeights`) used for luminance calculations. Found in the APS 'Aids' tab, these sliders allow you to fundamentally alter how colors are converted to grayscale and perceived brightness, offering unparalleled artistic control for black & white photography or fine-tuning color emphasis.
-*   **Image Saturation Control `(Exclusive)`:** Adjust the overall vibrancy of your scene in real-time using the 'Saturation' slider (`APRenderSaturation`) in the APS 'VFX' tab. Go from fully desaturated grayscale to hyper-realistic oversaturation, providing another layer of artistic expression.
-*   **Enhanced SSAO Saturation Control:** Fine-tune the *saturation* of the SSAO effect itself using the 'SSAO Effect Y' slider in the APS 'Shdw' tab. This controls the intensity of the shadow color tint (derived from environment lighting) within occluded areas. (Changed from Firestorm)
-*   **Global Fullbright Toggle `(Exclusive)`:** A simple but essential tool for photographers. Instantly disable or re-enable all fullbright textures in the scene with a single click in the APS 'Gen' tab. Perfect for controlling unwanted light sources and achieving specific lighting moods. *(Note: This setting is non-persistent and resets on viewer restart).*
-*   **PBR Sky Foundation:** Aperture defaults to using modern, visually enhanced PBR (Physically Based Rendering) sky presets for standard day cycles, offering improved realism. The underlying code is refactored to support user selection between PBR and Legacy skies in a future UI update. (Changed from Firestorm)
-*   **SSAO Snapshot Consistency Fix:** We've fixed inconsistencies where SSAO appearance could differ between the live view and high-resolution snapshots. SSAO now scales correctly with snapshot resolution, ensuring predictable and high-quality results. (Changed from Firestorm)
-*   **Unrestricted Volume LOD Factor:** Artificial UI limits and warnings on the Volume LOD Factor have been removed. You can push this setting up to the technical maximum of 16 for the highest possible detail in volumetric rendering like clouds (performance permitting). (Changed from Firestorm)
-*   **Increased Max Snapshot Size:** The maximum snapshot resolution is aligned to 8192x8192 (a power of two) for potential efficiency gains. (Changed from Firestorm)
-
-### The Aperture Phototools Suite (APS) `(Exclusive)`
-
-**Building upon the legacy of the original Phototools concept (created by William Weaver in 2012 and later integrated into Firestorm), unique to Aperture Viewer, the Aperture Phototools Suite (APS) is a comprehensive, unified command center for visual control, unlike anything available in other viewers.** It represents a complete rethinking of how creators interact with the virtual environment's visual settings. Instead of scattered panels and hidden debug options, the APS provides direct, granular control over virtually every aspect of your scene within one streamlined interface:
-
-*   **Full Atmosphere Tab:** Directly manipulate nearly all sky parameters (Atmospheric Colors, Clouds, Sun/Moon, etc.) just like in the main Environment Editor, without leaving the APS.
-*   **Exclusive Aperture Controls:** Seamlessly integrates unique Aperture features like Luminance Weights, Image Saturation, and Fluid Global Animation Speed controls alongside standard settings.
-*   **Advanced Standard Controls:** Includes enhanced sliders and inputs for Shadow Cascades, Shadow Noise, Glow Parameters, SSR settings (Samples, Iterations, etc.), Reflection Probe settings, UI Scaling, Avatar Hover Height, and Avatar Max Complexity.
-*   **Direct Access to Key Toggles:** Quickly toggle Fullbright, Shadows, Water Reflections, etc.
-
-The APS embodies Aperture's commitment to providing the most powerful and integrated visual toolset available, consolidating essential functions into an unparalleled creative hub.
-The APS embodies Aperture's commitment to providing the most powerful and integrated visual toolset available directly within the viewer.
-
-### User Interface & User Experience (UI/UX) (All Changed from Firestorm)
-
-*   **New Professional Dark Skins:** Choose from four original, professionally designed dark themes (Nocturn, Dusk, Phantom, Umbra) built with the Aperture color palette. "Dusk" provides a refined default experience.
-*   **Modernized Defaults:** Aperture adopts more modern and user-friendly defaults compared to Firestorm:
-    *   **Rectangular Context Menus:** Defaults to standard rectangular menus instead of legacy pie menus for improved usability and consistency.
-    *   **Cleaner Initial UI:** The chat bar is initially hidden (can be resized open), and the Favorites bar is hidden by default to reduce clutter.
-    *   **Optimized Notification Placement:** Group Notices default to the bottom-right, keeping the top-right clear for Phototools. Script Dialogs default to the bottom-left.
-    *   **Reduced Distractions:** Online/offline friend notifications in Nearby Chat, typing sounds/animations, screen shake on region restart, beam selector particles, and mouse-following head movements are all disabled by default.
-    *   **Enhanced Privacy Defaults (More Below):** Voice chat is disabled by default. Transmission of LookAt targets and selection hints is also disabled by default. Local chat logging is enabled by default for record-keeping.
-    *   **Sensible Layouts:** Horizontal chat tabs are the default.
-*   **Enhanced 3D Mouse Support:** Significantly improved default configuration for 3Dconnexion devices (like SpaceNavigator), enabling joystick input, disabling avatar movement and auto-leveling, and ensuring Phototools Zoom works out-of-the-box via APS.
-*   **Removed UI Limits:** No more artificial limits on object drag/select distance or the 2048x2048 panel rendering size.
-*   **Enabled Advanced/Developer Menus:** These powerful menus are enabled by default, giving immediate access to the viewer's full potential.
-
-### Performance, Stability & Privacy (All Changed from Firestorm)
-
-*   **Enhanced Privacy & Reduced External Connections:** Aperture Viewer prioritizes user privacy and control. We have disabled dynamic data downloads (fsdata calls) and the loading of external MOTD/login webpages. This significantly reduces unnecessary background network connections to external servers for non-essential data or potentially unsolicited content. By minimizing this external activity, Aperture Viewer offers a more private experience and greater user control over the application's network footprint.
-*   **Significantly Faster Startup:** Enjoy much quicker viewer launch times thanks to the removal of unnecessary hardware probes, benchmarks, and waits for the now-disabled external data services.
-*   **Modernized Bandwidth Handling:** The viewer can now better utilize high-speed internet connections by removing the old 6 Mbps UDP clamp (internal limit now 1 Gbps) and increasing the default maximum bandwidth setting to 100 Mbps.
-*   **Optimized Background Performance:** CPU usage when the viewer is in the background is significantly reduced by maximizing the yield time, improving overall system responsiveness.
-*   **Core Fixes:** Includes crucial fixes like ensuring `RenderShadowResolutionScale` updates shadows correctly without broken rendering or requiring restarts, fixing SSAO consistency in snapshots, resolving various XML parsing warnings, and silencing unnecessary log spam.
+*   **All-New Aperture Phototools Suite (APS) `(Exclusive)`:**
+    *   **(Hotkey: Ctrl+Shift+P)** A **completely rebuilt, unified command center** for visual control, exclusive to Aperture. It integrates groundbreaking features and streamlined controls into one intuitive interface with logical tabs (Environment, Post, Lighting, Reflections, Lens, Avatar, General, Camera), eliminating the need for multiple scattered floaters.
+*   **Revolutionary Real-Time Post-Processing Pipeline `(Exclusive)`:**
+    *   Accessed via the APS 'Post' tab, this system allows **professional-grade image mastering *live* within the viewer** for the first time in Second Life. It provides unprecedented, granular control rivaling tools like Adobe Camera Raw/Lightroom, fundamentally changing the creative workflow and reducing reliance on external editing. Includes:
+        *   *Photographic Tone Mapping:* Independent H/S/W/B controls, Exposure, Contrast, Crush Blacks.
+        *   *Complete Color Grading:* Vibrance, Saturation, **Luminance Weights**, **3-Way Color Balance**.
+        *   *Cinematic Effects:* High-quality **Film Grain** & **Chromatic Aberration**.
+    *   *(Built on a deeply tuned, robust, custom shader implementation.)*
+*   **Vastly Improved Procedural Starfield `(Exclusive)`:**
+    *   Replaces the stagnant, **~20-year-old** legacy system with a **completely rewritten procedural generator**. Features realistic density, **Black Body coloration**, dynamic **atmospheric twinkling/extinction**, and resolution-adaptive sizing for a stunning nighttime sky.
+    *   *(Represents the first major step in Aperture's environmental rendering overhaul, built on robust, tunable C++/GLSL foundations.)*
+*   **Performance-Tuned Graphics Levels & Custom Presets `(Exclusive System)`:**
+    *   A two-part system: **9 feature-driven Graphics Levels** (via a **bespoke `featuretable_aperture.txt`**) provide balanced performance starting points, proven by beta testers to address common post-PBR FPS issues. PLUS a **Comprehensive Custom Preset System** that captures the **entire visual state (including all PostFX)**, allowing creation/recall/sharing of complete "looks" or filters, like in pro photo apps.
+*   **Robust Camera Preset System `(Exclusive)`:**
+    *   Save and recall **12 Standard + 12 Flycam** camera views instantly via the APS 'Cam' tab. Saves Position (**Global Coordinates**), Focus, and Roll/Orientation per-account. Essential for consistent framing and workflow efficiency.
 
 ---
 
-This list represents the culmination of dedicated effort to refine, enhance, and innovate upon the Firestorm foundation, creating a viewer specifically tailored for the needs of visual creators. We are committed to continuing this development, pushing the boundaries of what's possible in virtual world rendering and photography.
+## Exclusive UI Themes & Creator Tools
+
+Aperture provides unique visual options and powerful, exclusive tools enhancing creative control:
+
+*   **Exclusive UI Themes (8 Total):**
+    *   Choose your look! Includes 4 original dark themes (**Nocturn, Dusk, Phantom[Default], Umbra**) + 4 new **Star Wars themes** (**Vader, Yoda, X-wing, Obiwan**) designed for Aperture.
+*   **Dynamic SSAO Sample Count `(Exclusive)`:**
+    *   Real-time control (up to 128x) via APS 'Shd' tab for transformative ambient occlusion quality improvements – a level of control unique to Aperture.
+*   **Luminance Weights Control `(Exclusive)`:**
+    *   Direct R/G/B weight adjustment via APS 'Post' tab for unparalleled B&W conversion and color rendering control – unique to Aperture.
+*   **Fluid Global Animation Speed `(Exclusive)`:**
+    *   Real-time, high-precision control over animation speed via APS 'Ava' tab for slow-motion/time-lapse effects.
+
+---
+
+## Integrated Workflow Enhancements (Aperture Modifications)
+
+Aperture streamlines creative workflows and enhances usability through thoughtful integration and modifications:
+
+*   **Integrated Environment Editing (in APS):**
+    *   Full Atmosphere, Cloud, Sun/Moon, Water editing directly within the APS 'Evn' tab.
+*   **Integrated Camera Controls (in APS):**
+    *   Standard viewer camera controls (Orbit, Pan, Zoom, Roll) integrated into the APS 'Cam' tab.
+*   **Direct UI Scaling Control (in APS):**
+    *   Conveniently scale the entire viewer UI via slider/spinner in the APS 'Gen' tab.
+*   **Avatar Hover Height Control (in APS):**
+    *   Direct slider control over avatar hover height via the APS 'Ava' tab.
+*   **Global Fullbright Toggle (in APS):**
+    *   Instantly enable/disable all fullbright globally via a convenient toggle in the APS 'Gen' tab (non-persistent). *(Functionality exists elsewhere, integrated here for workflow).*
+
+---
+
+## Performance, Stability & Privacy Optimizations (Aperture Modifications)
+
+Aperture implements numerous changes designed for a smoother, faster, more private experience:
+
+*   **Enhanced Privacy:** Disabled fsdata, external MOTD/logins; disabled LookAt/selection beacons; local chat log default; voice disabled default.
+*   **Faster Startup:** Significantly improved launch speed by removing hardware probes/benchmarks.
+*   **Modernized Networking:** Removed restrictive UDP clamp, increased default bandwidth.
+*   **Increased Limits:** Reflection Probe (2048px), Glow Buffer resolutions increased; FOV expanded (0.1°-179.9°); Unrestricted Volume LOD (16x); removed drag/select distance limits.
+*   **Optimized Defaults & UI:** Cleaner default UI, timed name tags, horizontal tabs, rectangular menus, improved 3D Mouse setup. Added Poser/TP History toolbar buttons. Familiar FS defaults for notices/chat visibility in v1.0.0.
+*   **Fixes:** Includes crucial fixes like SSAO snapshot consistency.
+
+---
+
+This list represents the culmination of dedicated effort for the v1.0.0 release, creating a viewer specifically tailored for the needs of visual creators. We are committed to continuing this development and pushing the boundaries of what's possible. Stay tuned for more!
