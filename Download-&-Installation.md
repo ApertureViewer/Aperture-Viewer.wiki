@@ -3,6 +3,55 @@
 **[Download Latest Aperture Viewer for Windows](https://github.com/ApertureViewer/Aperture-Viewer/releases)**
 
 ---
+## Verifying Your Download (SHA-256 Hash Check - Windows)
+
+To ensure the integrity of your downloaded Aperture Viewer installer and confirm that it hasn't been corrupted or tampered with, you can verify its SHA-256 hash. This is a good security practice.
+
+**Steps to Verify the SHA-256 Hash on Windows:**
+
+1.  **Locate the Official Hash:**
+    *   Go to the **[Aperture Viewer Releases page on GitHub](https://github.com/ApertureViewer/Aperture-Viewer/releases)**.
+    *   Find the specific release version you downloaded (e.g., `1.0.0`).
+    *   In the release notes for that version, look for the section typically titled "**File Verification (SHA-256 Checksums)**" or similar. This section will list the official SHA-256 hash for the installer file (e.g., `ApertureOS-Release_AVX-1-0-0-78246_Setup.exe`).
+    *   Copy this official SHA-256 hash value. It will look like a long string of letters and numbers.
+
+2.  **Open PowerShell:**
+    *   Click on the Windows Start Menu.
+    *   Type `PowerShell` and select "Windows PowerShell" from the search results.
+
+3.  **Navigate to Your Downloads Folder (or where you saved the installer):**
+    *   In the PowerShell window, you'll need to change to the directory where you saved the downloaded Aperture Viewer `.exe` installer.
+    *   For example, if you saved it in your `Downloads` folder, type the following command and press Enter:
+        ```powershell
+        cd Downloads
+        ```
+    *   *(If it's in a different folder, replace `Downloads` with the correct path, e.g., `cd C:\MyInstallers`)*
+
+4.  **Calculate the Hash of Your Downloaded File:**
+    *   Type the following command into PowerShell, replacing `Your_Aperture_Installer_FileName.exe` with the actual name of the installer file you downloaded (e.g., `ApertureOS-Release_AVX-1-0-0-78246_Setup.exe`). Then press Enter:
+        ```powershell
+        Get-FileHash -Algorithm SHA256 Your_Aperture_Installer_FileName.exe
+        ```
+        *Example:*
+        ```powershell
+        Get-FileHash -Algorithm SHA256 ApertureOS-Release_AVX-1-0-0-78246_Setup.exe
+        ```
+
+5.  **Compare the Hashes:**
+    *   PowerShell will output a hash value for your downloaded file.
+    *   **Carefully compare this displayed hash with the official SHA-256 hash you copied from the GitHub release page in Step 1.**
+    *   The hashes should match **exactly**. Even a single different character means the file is not identical.
+
+**What if the hashes don't match?**
+
+*   **Do NOT run the installer.**
+*   **Delete the downloaded file.**
+*   **Try downloading the installer again** from the official GitHub Releases page, preferably using a stable internet connection.
+*   If the hashes still don't match after a fresh download, please contact the Aperture Viewer team (e.g., via Discord or GitHub Issues) to report the potential issue.
+
+Verifying the hash helps ensure you're installing the genuine, unaltered software.
+
+---
 
 ## System Requirements
 
