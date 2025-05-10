@@ -17,7 +17,7 @@
 *   [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log)
 *   [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
 *   [Contact & Support](https://github.com/williamweaver/Aperture-Viewer/wiki/Contact-&-Support)
-*   [Contributing](https://github.com/williamweaver/Aperture-Viewer/wiki/Contributing)
+*   [Ways ti Contribute](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Ways-to-Contribute)
 *   [Contributing Code](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Contributing-Code-to-Aperture-Viewer)
 *   [Building from Source ‐ (Windows)](https://github.com/williamweaver/Aperture-Viewer/blob/a38e0ff1df656a5c8450093a26ef1cae5e14e5d1/doc/building_windows.md)
 
