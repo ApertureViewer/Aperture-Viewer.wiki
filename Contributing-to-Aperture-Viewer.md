@@ -2,6 +2,8 @@ First off, thank you for considering contributing to Aperture Viewer! We aim to 
 
 **We recognize that our contribution guidelines, particularly for Pull Requests and commit messages, are quite detailed and may seem more structured, perhaps even demanding, compared to those of some other projects. This level of detail is intentional and deeply valued. As a small, volunteer-led team with limited resources, maintaining a robust, well-documented, and consistent development process is absolutely essential for us. Adherence to these specific conventions allows us to efficiently manage contributions, track project progress accurately, ensure long-term maintainability, and ultimately, make the most of every valuable contribution. We believe these practices, rooted in principles of sound project management and quality assurance, help us build a high-quality viewer and respect the time and effort of everyone involved.**
 
+**That said, when considering if, how, or when you should contribute, please understand that we strive to be an exceptionally welcoming, friendly, and understanding community. We genuinely enjoy working with people and thrive on collaboration. We recognize that everyone is at different stages in their learning journey. So, if you have questions, need help, have never contributed to an open-source project before, or simply want some guidance, please don't hesitate to reach out to us (especially on Discord – see the [Questions?](#questions) section below for links). Give us a chance to assist you; our aim is to foster a warm, supportive environment for all contributors.**
+
 This document provides guidelines for contributing to the Aperture Viewer project, with a primary focus on code contributions. Please read it carefully to ensure a smooth and effective collaboration.
 
 ## Table of Contents
@@ -19,7 +21,6 @@ This document provides guidelines for contributing to the Aperture Viewer projec
 *   [Submitting a Pull Request (PR)](#submitting-a-pull-request-pr)
     *   [PR Checklist](#pr-checklist)
     *   [What to Expect After Submitting](#what-to-expect-after-submitting)
-*   [Relationship with Upstream (Firestorm)](#relationship-with-upstream-firestorm)
 *   [License](#license)
 *   [Questions?](#questions)
 
@@ -42,8 +43,8 @@ There are many ways you can help Aperture Viewer:
 ### Prerequisites
 
 *   Familiarity with C++, GLSL shaders, and Git.
-*   A working build environment for Second Life viewers (CMake-based). Refer to general Aperture or Second Life viewer build guides for initial setup if needed. *[Build Instructions](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Contributing-to-Aperture-Viewer).*
-*   An IDE or text editor of your choice.
+*   A working build environment for Second Life viewers (CMake-based). Refer to general Firestorm or Second Life viewer build guides for initial setup if needed. *(Consider linking to a `BUILDING.md` in your repo if you create one with Aperture-specific setup notes).*
+*   An IDE or text editor of your choice. Configure your editor to use spaces for indentation.
 
 ### Forking and Cloning
 
@@ -103,7 +104,8 @@ There are many ways you can help Aperture Viewer:
         ```
     *   **Rationale:** Clear attribution and differentiation of Aperture code from upstream code is critical for maintainability, understanding, and potential future merges or PRs.
 2.  **General Code Style:**
-    *   Follow the existing style in the Firestorm codebase (indentation, spacing, naming conventions) for consistency.
+    *   **Indentation: Use spaces, not tabs.** This aligns with Linden Lab and Firestorm coding conventions. Configure your editor accordingly (typically 4 spaces per indent level, but match existing code).
+    *   Follow the existing style in the Firestorm codebase for other aspects like bracing, spacing around operators, and naming conventions for consistency.
     *   When in doubt, prioritize clarity and readability.
     *   For general good practices in viewer development, we also recommend reviewing the [Firestorm Pull Request Guidelines](https://github.com/FirestormViewer/phoenix-firestorm/blob/master/doc/FS_PR_GUIDELINES.md), though Aperture-specific guidelines in *this* document (especially commit messages and Aperture commenting) take precedence.
 3.  **File Type Specific Commenting (General Comments):**
@@ -219,7 +221,7 @@ Before submitting your PR, please ensure the following:
     *   Provide specific steps for reviewers/QA to verify the changes.
     *   **For UI changes, visual features, or translations:** Please provide specific areas to check. If possible (especially for translations or complex UI), include screenshots showing the changes in action. Confirm that text fits within UI elements, and there are no obvious layout issues.
     *   If you are providing a translation, please confirm you have tested the viewer with the language selected and that strings display correctly.
-*   [ ] **Adherence to Guidelines:** Confirm your code follows the [Coding Conventions](#coding-conventions) and ALL your commits follow the [Commit Message Guidelines](#commit-message-guidelines-strictly-enforced).
+*   [ ] **Adherence to Guidelines:** ** Confirm your code follows the [Coding Conventions](#coding-conventions) (including using spaces for indentation) and ALL your commits follow the [Commit Message Guidelines](#commit-message-guidelines-strictly-enforced).`
 *   [ ] **Self-Review:** Review your own diff (`Files changed` tab on the PR) to catch any typos, leftover debug code, or unintended changes.
 *   [ ] **Single Purpose (Ideally):** PRs should ideally address a single issue or feature. If you have multiple unrelated changes, please submit them as separate PRs.
 *   [ ] **Working Code:** Your code compiles, runs, and has been tested by you.
@@ -232,19 +234,14 @@ Before submitting your PR, please ensure the following:
 *   Once the PR is approved and passes any automated checks (if configured), it will be merged into `dev`.
 *   Your branch on GitHub can be deleted after the PR is merged.
 
-## Relationship with Upstream (Firestorm)
-
-Aperture Viewer is an independent fork of Firestorm. While our codebase originates from Firestorm, we focus on a distinct feature set primarily around visual fidelity and creator tools.
-Generally, contributions should be Aperture-specific. If you believe a fix is broadly applicable and beneficial to Firestorm, please discuss it in your PR or a separate issue. We *may* consider porting such fixes to a `PRFS/*` branch for submission upstream, but this is not the primary path for contributions here.
-
 ## License
 
 By contributing to Aperture Viewer, you agree that your contributions will be licensed under the GNU Lesser General Public License, version 2.1 (LGPL v2.1), which is inherited from Firestorm and the official Linden Lab Second Life Viewer. You can find a copy of the license in the `LICENSE.txt` file in this repository.
 
 ## Questions?
 
-If you have any questions about the contribution process, feel free to:
+If you have any questions about the contribution process, **no matter how basic they might seem, or if you're new to contributing and need guidance,** please feel free to:
 *   Open an issue on GitHub and tag it with "question".
-*   Reach out on our official communication channels (e.g., Discord - *[Insert Discord Link Here if you have one]*).
+*   Reach out on our official communication channels ([Discord](https://discord.gg/9a3x364f).). **We are happy to help and aim to be a friendly, welcoming community for everyone at all skill levels.**
 
 Thank you for contributing to making Aperture Viewer awesome!
