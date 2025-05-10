@@ -42,7 +42,7 @@ There are many ways you can help Aperture Viewer:
 ### Prerequisites
 
 *   Familiarity with C++, GLSL shaders, and Git.
-*   A working build environment for Second Life viewers (CMake-based). Refer to general Firestorm or Second Life viewer build guides for initial setup if needed. *(Consider linking to a `BUILDING.md` in your repo if you create one with Aperture-specific setup notes).*
+*   A working build environment for Second Life viewers (CMake-based). Refer to general Aperture or Second Life viewer build guides for initial setup if needed. *[Build Instructions](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Contributing-to-Aperture-Viewer).*
 *   An IDE or text editor of your choice.
 
 ### Forking and Cloning
