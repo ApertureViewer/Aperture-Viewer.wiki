@@ -1,5 +1,3 @@
-# Aperture Phototools Suite (APS) - Overview
-
 Welcome to the Aperture Phototools Suite (APS), the command center for visual excellence in the Aperture Viewer! APS is designed to provide virtual photographers, videographers, and visual artists with unprecedented control over their in-world experience, consolidating a vast array of settings into one powerful, streamlined interface.
 
 **Our Vision: "Nothing Is Not Possible"**
@@ -25,21 +23,21 @@ To open the Aperture Phototools Suite, simply press:
 
 The Phototools Suite is organized into several main tabs, each focusing on a specific aspect of visual control:
 
-*   **[Environment (Evn)](APS-Environment-Tab-(Evn).md):** Control sky presets, water settings, quick PBR environments, and detailed atmospheric, cloud, sun/moon, and water parameters.
-*   **[Lighting (Shd)](APS-Lighting-Tab-(Shd).md):** Adjust point lighting, shadow types, shadow quality, and Screen Space Ambient Occlusion (SSAO).
-*   **[Reflections (Refl)](APS-Reflections-Tab-(Refl).md):** Manage general reflection settings, PBR emissive lighting, reflection probes, Screen Space Reflections (SSR), and mirror reflections.
-*   **[Lens](APS-Lens-Tab.md):** Configure Depth of Field (DOF), Glow effects, and Chromatic Aberration.
-*   **[Post-Processing (Post)](APS-Post-Processing-Tab-(Post).md):** Access Aperture's revolutionary real-time post-processing pipeline, including HDR/Tone Mapping, Color Balance & Saturation, and Effects like sharpening and film grain.
-*   **[Avatar (Ava)](APS-Avatar-Tab-(Ava).md):** Control various avatar rendering options, complexity, animation speed, and more.
-*   **[General (Gen)](APS-General-Tab-(Gen).md):** Manage general rendering settings, graphics quality presets, performance tweaks, and interface aids.
-*   **[Camera (Cam)](APS-Camera-Tab-(Cam).md):** Adjust viewer camera controls, 3D mouse/joystick settings, and access the Aperture Camera Preset system.
+*   **[Environment (Evn)](Env-Tab-‐-Environment-Settings)**: Control sky presets, water settings, quick PBR environments, and detailed atmospheric, cloud, sun/moon, and water parameters.
+*   **[Lighting (Shd)](Shd-Tab-‐-Shadows-Settings)**: Adjust point lighting, shadow types, shadow quality, and Screen Space Ambient Occlusion (SSAO).
+*   **[Reflections (Refl)](Refl-Tab-‐-Reflection-Settings)**: Manage general reflection settings, PBR emissive lighting, reflection probes, Screen Space Reflections (SSR), and mirror reflections.
+*   **[Lens](Lens-Tab-‐-Lens-Settings)**: Configure Depth of Field (DOF), Glow effects, and Chromatic Aberration.
+*   **[Post-Processing (Post)](Post-Tab-‐-Post‐Processing-Effects)**: Access Aperture's revolutionary real-time post-processing pipeline, including HDR/Tone Mapping, Color Balance & Saturation, and Effects like sharpening and film grain.
+*   **[Avatar (Ava)](Ava-Tab-‐-Avatar-Settings)**: Control various avatar rendering options, complexity, animation speed, and more.
+*   **[General (Gen)](Gen-Tab-‐-General-Rendering)**: Manage general rendering settings, graphics quality presets, performance tweaks, and interface aids.
+*   **[Camera (Cam)](Cam-Tab-‐-Camera-Controls)**: Adjust viewer camera controls, 3D mouse/joystick settings, and access the Aperture Camera Preset system.
 
 ## Key Integrated Systems
 
 Within APS, you'll find seamless integration with some of Aperture Viewer's hallmark features:
 
-*   **[Aperture Graphics Presets](Aperture-Graphics-Presets.md):** Access and manage Aperture's 9 performance-tuned, feature-driven graphics levels. You can also save and load your *entire* visual state (all APS settings, PostFX, etc.) using the "Graphic Presets: Save/Load/Delete" buttons at the bottom of the APS window.
-*   **[Aperture Camera Presets](Aperture-Camera-Presets.md):** Save and recall 12 Standard + 12 Flycam camera views (position, focus, roll) directly from the Camera tab.
+*   **[Aperture Graphics Presets System](Aperture-Graphics-Presets)**: Access and manage Aperture's 9 performance-tuned, feature-driven graphics levels directly from the **[General (Gen) Tab](Gen-Tab-‐-General-Rendering)**. You can also save and load your *entire* visual state (all APS settings, PostFX, etc.) using the "Graphic Presets: Save/Load/Delete" buttons at the bottom of the APS window.
+*   **[Aperture Camera Presets System](Aperture-Camera-Presets)**: Save and recall 12 Standard + 12 Flycam camera views (position, focus, roll) directly from the **[Camera (Cam) Tab](Cam-Tab-‐-Camera-Controls)**.
 
 ---
 
