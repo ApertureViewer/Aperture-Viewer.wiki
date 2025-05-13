@@ -1,6 +1,6 @@
 ## Technical Deep Dive: RenderEnableEmissiveBuffer
 
-## 1. Setting Definition
+### 1. Setting Definition
 
 *   **Setting Name:** `RenderEnableEmissiveBuffer`
 *   **Controlled By:** This setting is typically controlled indirectly via the master setting `RenderDisableVintageMode`. When `RenderDisableVintageMode` is `true` (default), `RenderEnableEmissiveBuffer` is set to `true`. When `RenderDisableVintageMode` is `false`, `RenderEnableEmissiveBuffer` is set to `false`.
@@ -21,7 +21,7 @@
 *   **Data Type:** `Boolean` (Stored as integer 0/1, used as `bool` in C++)
 *   **Default Value:** `true` (when `RenderDisableVintageMode` is true).
 
-## 2. Function and Purpose
+### 2. Function and Purpose
 
 The primary function of `RenderEnableEmissiveBuffer` is to control the allocation and use of a dedicated render target (G-Buffer attachment) specifically for storing information about **Physically Based Rendering (PBR) emissive materials**.
 
@@ -32,7 +32,7 @@ This setting acts as a crucial enabler for two distinct PBR-specific effects:
 
 **Critically, this setting has NO direct effect on traditional Blinn-Phong (BP) materials.** BP materials use the "Fullbright" flag and their tint color for probe lighting contributions, and their Glow (f32) value and the `RenderGlowNoise` setting primarily influence their glow appearance.
 
-## 3. Code Usage Analysis
+### 3. Code Usage Analysis
 
 *   **File:** `llcommon/llviewercontrol.cpp`
     *   **Function:** `handleDisableVintageMode(const LLSD& newvalue)`
@@ -68,7 +68,7 @@ This setting acts as a crucial enabler for two distinct PBR-specific effects:
     *   **Function:** `add_common_permutations(LLGLSLShader* shader)`
         *   **Logic:** If `RenderEnableEmissiveBuffer` is true, adds the preprocessor definition `#define HAS_EMISSIVE 1` when compiling many shaders. Shaders using PBR materials rely on this define to include code paths that write to or read from the emissive buffer.
 
-## 4. Performance Impact Analysis
+### 4. Performance Impact Analysis
 
 *   **Enabling (`true`):**
     *   **Memory:** Increases GPU VRAM usage by adding another full-screen render target to the G-Buffer. The size increase depends on screen resolution and whether HDR is enabled (e.g., `GL_RGB16F` uses more VRAM than `GL_RGB8`).
@@ -84,7 +84,7 @@ This setting acts as a crucial enabler for two distinct PBR-specific effects:
 
 **Conclusion:** Enabling the emissive buffer has a performance cost, mainly in VRAM. Disabling it saves resources but breaks PBR emissive functionality.
 
-## 5. Visual Impact Analysis
+### 5. Visual Impact Analysis
 
 The visual impact **depends heavily on whether PBR or Blinn-Phong materials are used.**
 
@@ -104,20 +104,20 @@ The visual impact **depends heavily on whether PBR or Blinn-Phong materials are 
 
 **Summary of Visual Impact:** Enabling is *essential* for correct PBR emissive lighting in probes and visually correct PBR glow. Disabling breaks these PBR features but saves minor resources and has no impact on Blinn-Phong materials.
 
-## 6. Default Value Assessment
+### 6. Default Value Assessment
 
 *   **Defined Default:** `true` (implicitly set by `RenderDisableVintageMode` being true).
 
 This is the **correct and intended default** for the modern PBR rendering pipeline. Disabling it fundamentally breaks key visual features of PBR emissive materials.
 
-## 7. Recommended Value (High-End Hardware)
+### 7. Recommended Value (High-End Hardware)
 
 *   **For Correct PBR Rendering:** **`true` (Enabled)**. This is mandatory for PBR emissive materials to function as intended, both for probe lighting and for glow effects. The minor performance cost is generally worth the visual fidelity on capable hardware.
 *   **When to Disable:** Only if deliberately using the "Vintage" rendering mode (via `RenderDisableVintageMode`), or possibly in extreme VRAM-limited scenarios where every buffer counts (though disabling HDR via `RenderHDREnabled` is usually far more impactful). Disabling this breaks PBR emissive rendering.
 
-## 8. Testing Procedures
+### 8. Testing Procedures
 
-### 8.1 User Testing
+#### 8.1 User Testing
 
 **Objective:** To observe the conditional effects on PBR probe lighting and PBR/BP glow.
 
@@ -142,7 +142,7 @@ This is the **correct and intended default** for the modern PBR rendering pipeli
     *   Toggle `RenderEnableEmissiveBuffer` ON and OFF.
     *   *Expected Observation:* Toggling `RenderEnableEmissiveBuffer` should have **no noticeable effect** on the BP object's probe lighting contribution or its glow appearance.
 
-### 8.2 Developer Testing
+#### 8.2 Developer Testing
 
 **Objective:** To verify conditional buffer allocation, shader compilation defines, and buffer usage.
 
@@ -160,7 +160,7 @@ This is the **correct and intended default** for the modern PBR rendering pipeli
     *   Enable Emissive Buffer. Capture frame. Step into `LLPipeline::generateLuminance`. Verify that the code path attempting to bind/read `LLShaderMgr::DEFERRED_EMISSIVE` is active and binds the correct texture/attachment (likely G-Buffer attachment 3).
     *   Disable Emissive Buffer. Capture frame. Verify the same code path is inactive or the texture binding for emissive is skipped/uses a dummy texture.
 
-## 9. Summary
+### 9. Summary
 
 | Feature                     | Detail                                                                                                   |
 | :-------------------------- | :------------------------------------------------------------------------------------------------------- |
