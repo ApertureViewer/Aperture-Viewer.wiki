@@ -1,5 +1,3 @@
-# Getting Started with Aperture Viewer
-
 Welcome to Aperture Viewer! This guide will help you get started with the basics, assuming you have some familiarity with virtual worlds like Second Life or OpenSim, and perhaps even the Firestorm Viewer. Aperture Viewer builds upon that foundation while offering exciting new visual tools to explore.
 
 **Important:** By using Aperture Viewer, you are agreeing to comply with the [Linden Lab Third Party Viewer Policy](https://secondlife.com/corporate/tos/policies/third-party-viewer/) and the [Second Life Terms of Service](https://secondlife.com/corporate/tos.php). Please review these documents carefully to understand your responsibilities as a Second Life user. Your use of Aperture Viewer is subject to these terms.
