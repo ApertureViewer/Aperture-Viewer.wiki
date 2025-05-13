@@ -1,6 +1,6 @@
 ![Snapshot_009](https://github.com/user-attachments/assets/f543f9ce-2b9f-4643-adf0-0052e1320cfb)
 
-# Understanding Screen Space Ambient Occlusion (SSAO): System Analysis & Optimization
+## Understanding Screen Space Ambient Occlusion (SSAO): System Analysis & Optimization
 
 **Document Version:** 1.0
 **Basis:** Analysis of codebase (Second Life open-source derived) and **extensive in-application visual testing and validation within Aperture Viewer.**
