@@ -1,5 +1,6 @@
 
-![Snapshot_021](https://github.com/user-attachments/assets/f03abad7-362d-4dac-8c11-b1737c705eff)
+![Snapshot_021](https://github.com/user-attachments/assets/0fd049fc-3a56-4a72-b9e3-a16718bf1b41)
+
 
 The Post-Processing Tab (labeled "Post") in the Aperture Phototools Suite (APS) is where Aperture Viewer truly shines, offering a **revolutionary real-time image mastering pipeline** directly within the viewer. These controls allow for sophisticated adjustments to High Dynamic Range (HDR) rendering, tone mapping, color balance, saturation, and various artistic effects, rivaling the capabilities of dedicated photo editing software like Adobe Camera Raw or Lightroom – all live, as you view the world.
 
