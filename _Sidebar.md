@@ -29,6 +29,7 @@
 *   [Aperture Phototools Suite Guide](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Aperture-Phototools-Suite)
     *   [Env Tab: Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Env-Tab-‐-Environment-Settings)
     *   [Shd Tab: Shadows Settings](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Shd-Tab-%E2%80%90-Shadows-Settings)
+    *   [Refl Tab: Reflection Settings](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Refl-Tab-%E2%80%90-Reflection-Settings)
     *   [VFX Tab: Visual Effects](https://github.com/williamweaver/Aperture-Viewer/wiki/VFX-Tab-‐-Visual-Effects)
     *   [Gen Tab: General Rendering](https://github.com/williamweaver/Aperture-Viewer/wiki/Gen-Tab-‐-General-Rendering)
     *   [Aids Tab: Interface Aids](https://github.com/williamweaver/Aperture-Viewer/wiki/Aids-Tab-‐-Interface-Aids)
