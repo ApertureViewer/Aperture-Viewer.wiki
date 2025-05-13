@@ -28,57 +28,59 @@ See the visual quality Aperture Viewer delivers by exploring the creative work o
 Aperture Viewer is engineered to provide sophisticated tools and unparalleled control. Version 1.0.0 introduces a suite of groundbreaking features:
 
 *   **All-New Aperture Phototools Suite (APS) `(Exclusive)`:** The heart of Aperture 1.0.0 (Ctrl+Shift+P). This completely rebuilt, unified floater provides unparalleled real-time control over your virtual world visuals via intuitive tabs, integrating many core features:
-    *   **Integrated Environment Editing (Evn Tab):** Full Sky/Water preset management, quick Windlight adjustments, and detailed, real-time editing of Atmosphere, Cloud, Sun/Moon, and Water parameters (replaces separate Environment Editor). Optionally hide non-user presets.
-    *   **Revolutionary Post-Processing Pipeline (Post Tab):** (See details below) Access groundbreaking real-time image mastering tools.
+    *   **Integrated Environment Editing (Evn Tab):** Full Sky/Water preset management, quick Windlight adjustments, and detailed, real-time editing of Atmosphere, Cloud, Sun/Moon, and Water parameters. Optionally hide non-user presets.
+    *   **Revolutionary Post-Processing Pipeline (Post Tab):** Access groundbreaking real-time image mastering tools (detailed below).
     *   **Lighting & Shadows (Shd Tab):** Fine-tune shadows (resolution, clarity, blur, bias) and Screen Space Ambient Occlusion (SSAO), including **real-time SSAO Sample Count control**.
     *   **Reflections (Refl Tab):** Manage Reflection Probes (up to **2048px resolution**), Screen Space Reflections (SSR), and Mirrors.
     *   **Lens Effects (Lens Tab):** Control Depth of Field (DoF), Glow/Bloom, and **Chromatic Aberration**.
     *   **Enhanced Avatar Controls (Ava Tab):** Manage avatar rendering, complexity, physics LOD, attached lights/particles, **Hover Height**, and **Fluid Global Animation Speed**. Includes a 'Force Rebake' button.
-    *   **Graphics Management (Gen Tab):** Select performance-tuned **Graphics Levels**, Save/Load/Delete **Custom Graphics Presets** (see below), control Draw Distance, LOD factors, Fullbright, Aniso, Occlusion, and dynamically scale the entire **User Interface (UI Scale)**.
-    *   **Camera Controls & Presets (Cam Tab):** Integrated standard viewer camera controls (Orbit/Pan/Zoom/Roll), standard views, 3D Mouse/Joystick settings, and the new **Camera Preset System** (see below).
+    *   **Graphics Management (Gen Tab):** Select performance-tuned **Graphics Levels**, Save/Load/Delete **Custom Graphics Presets** (capturing the full visual state including PostFX), control Draw Distance, LOD factors, Fullbright, Aniso, Occlusion, and dynamically scale the entire **User Interface (UI Scale)**.
+    *   **Camera Controls & Presets (Cam Tab):** Integrated standard viewer camera controls (Orbit/Pan/Zoom/Roll), standard views, 3D Mouse/Joystick settings, and the new **Camera Preset System** (12 Standard + 12 Flycam slots).
 
-*   **Groundbreaking Post-Processing Pipeline `(Exclusive)`:** Integrated within APS ('Post' tab), achieve **professional-grade image mastering *live* within the viewer**, rivaling tools like Adobe Camera Raw/Lightroom. Say goodbye to constant external editing!
+*   **Groundbreaking Post-Processing Pipeline `(Exclusive)`:** Integrated within APS ('Post' tab), achieve **professional-grade image mastering *live* within the viewer**, rivaling tools like Adobe Camera Raw/Lightroom.
     *   **Photographic Tone Mapping:** Independent control over Exposure, Contrast, Highlights, Shadows, Whites, Blacks, Crush Blacks.
-    *   **Complete Color Grading Suite:** Temperature/Tint, Vibrance, Saturation, customizable Luminance Weights, and **3-Way Color Balance** (Shadows/Midtones/Highlights) w/ Luma Preservation.
+    *   **Complete Color Grading Suite:** Vibrance, Saturation, customizable Luminance Weights, and **3-Way Color Balance** (Shadows/Midtones/Highlights) w/ Luma Preservation.
     *   **Cinematic Effects:** High-quality adjustable **Film Grain** and **Chromatic Aberration**.
-    *   *(Deeply tuned, robust shader implementation)*
 
-*   **Vastly Improved Procedural Starfield `(Exclusive)`:** Replaces the ~20-year-old legacy system. Gaze upon a realistic night sky featuring hundreds of thousands of stars with scientifically-informed **black body coloration**, luminosity distribution, **dynamic atmospheric twinkling** (including color variation), and horizon extinction effects. *(The first major step in our environmental rendering overhaul!)*
+*   **Vastly Improved Procedural Starfield `(Exclusive)`:** Replaces the ~20-year-old legacy system with a realistic night sky featuring hundreds of thousands of stars, **black body coloration**, luminosity distribution, **dynamic atmospheric twinkling**, and horizon extinction effects.
 
-*   **Performance-Tuned Graphics Levels & Custom Presets `(Exclusive System)`:**
-    *   **9 Feature-Driven Levels:** Replaces vague 'Low/Ultra' with 9 levels named for the features they enable, meticulously tuned via our **custom `featuretable_aperture.txt`** to provide balanced performance starting points, solving common post-PBR FPS issues. (Research findings coming to Wiki).
-    *   **Comprehensive Custom Presets:** Save/Load feature captures the **entire visual state**, including **all Post-Processing settings**. Create, save, recall, and potentially share complete visual styles or "filters", just like in pro photo apps (Lightroom, ACR, VSCO).
+*   **Performance-Tuned Graphics Levels & Comprehensive Custom Presets `(Exclusive System)`:**
+    *   **9 Feature-Driven Levels:** (via a **custom `featuretable_aperture.txt`**) provide balanced performance starting points.
+    *   **Comprehensive Custom Presets:** Save/Load feature captures the **entire visual state**, including **all Post-Processing settings**, allowing creation and recall of complete visual styles.
 
-*   **Robust Camera Preset System `(Exclusive)`:** Save and recall complex camera setups instantly via the APS 'Cam' tab.
-    *   **12 Standard + 12 Flycam Slots:** Saves Position (Global Coordinates), Focus, and Roll Angle per-account. Flycam saves full orientation.
+*   **Robust Camera Preset System `(Exclusive)`:** Save and recall **12 Standard + 12 Flycam** camera views (Position [Global Coords], Focus, Roll Angle) instantly via the APS 'Cam' tab.
 
-*   **New Star Wars Themed Skins `(Exclusive)`:** Choose your side! Four new themes (Vader, Yoda, X-wing, Obiwan) join the existing exclusive dark themes (Nocturn, Dusk, Phantom, Umbra). Default theme is now **Phantom**.
+*   **New Star Wars Themed Skins `(Exclusive)`:** Four new themes (Vader, Yoda, X-wing, Obiwan) join the existing exclusive dark themes. Default theme: **Phantom**.
 
 *   **Enhanced Performance & Creator Tools:**
     *   **Faster Startup:** Hardware probes disabled.
-    *   **Modernized Defaults:** Higher network bandwidth, larger caches, VSync/FPS Limiter logic refined.
-    *   **Increased Limits:** Reflection Probe resolution up to **2048px**, Camera FOV **0.1°–179.9°**, increased Glow buffer resolution.
-    *   **UI/QoL:** **Poser** & **Teleport History** buttons on toolbar, improved tab tooltips, simplified progress bar, familiar defaults for chat bar/group notices.
+    *   **Modernized Defaults:** Higher network bandwidth, larger caches, refined VSync/FPS Limiter logic.
+    *   **Increased Limits:** Reflection Probe resolution up to **2048px**, Camera FOV **0.1°–179.9°**, Object/Volume LOD defaults to **8.0** (preventing common accessory deformation).
+    *   **UI/QoL:** **Poser** & **Teleport History** buttons on toolbar, improved tab tooltips, simplified progress UI.
     *   **Privacy Focus:** Dynamic data downloads disabled, local chat logging default, voice/lookat targets disabled default.
 
-[Explore the full range of innovations on the Aperture Viewer Features page (Wiki).](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features)
+[Explore the full range of innovations on the Aperture Viewer Features Overview (Wiki).](wiki/Viewer-Features)
 
 ---
 
 ## Aperture Viewer Wiki: Your Comprehensive Guide & Contribution Hub
 
-Explore the Aperture Viewer Wiki for in-depth documentation on all features, including the **extensive new Phototools suite and its various tabs (Environment, Post-Processing, Camera Presets, etc.)**. This resource provides detailed guides for photomaking and videography, drawing on decades of experience and incorporating YouTube video tutorials. *(Note: Wiki pages are being updated for v1.0.0)*
+Dive into the **[Aperture Viewer Wiki](wiki/Home)** for in-depth documentation on all features and to learn how to make the most of your creative experience. *(Note: Wiki pages are being actively updated for v1.0.0)*
 
 > [!TIP]
-> **New to Aperture Viewer?** Start with the **Getting Started** section in the Wiki Navigation below for download, installation, and basic usage information.
+> **New to Aperture Viewer?** We recommend starting with the **[Download & Installation Guide](wiki/Download-&-Installation)** and the **[Getting Started with Aperture Viewer](wiki/Getting-Started)** page. You'll also find essential **[Troubleshooting & FAQ](wiki/Troubleshooting)** information.
 
-**Wiki Navigation:**
+The Wiki is your central resource for:
 
-*   **Getting Started:**  [Download & Installation](https://github.com/williamweaver/Aperture-Viewer/wiki/Download-&-Installation), [Getting Started](https://github.com/williamweaver/Aperture-Viewer/wiki/Getting-Started), [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting)
-*   **About Aperture Viewer:** [History & Development](https://github.com/williamweaver/Aperture-Viewer/wiki/History-and-Development), [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log), [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements), [Contact & Support](https://github.com/williamweaver/Aperture-Viewer/wiki/Contact-&-Support)
-*   **Features & Guides:** [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features), **[Phototools Guide (Needs Major Update!)](https://github.com/williamweaver/Aperture-Viewer/wiki/Phototools-Guide)**, **[Post-Processing Guide (New!)](https://github.com/williamweaver/Aperture-Viewer/wiki/Post-Processing-Guide)**, **[Graphics Levels & Presets Guide (New!)](https://github.com/williamweaver/Aperture-Viewer/wiki/Graphics-Presets-Guide)**, **[Camera Preset Guide (New!)](https://github.com/williamweaver/Aperture-Viewer/wiki/Camera-Presets-Guide)**, **[How-To Guides](https://github.com/williamweaver/Aperture-Viewer/wiki/How%E2%80%90To-Guides)** **... and more!** (See Wiki Table of Contents)
+*   **Mastering the Aperture Phototools Suite (APS):** Explore the **[APS - Overview](wiki/Aperture-Phototools-Suite)** and detailed guides for each tab, including the revolutionary **[Post-Processing Effects](wiki/Post-Tab-‐-Post‐Processing-Effects)**, comprehensive **[Environment Settings](wiki/Env-Tab-‐-Environment-Settings)**, and precise **[Camera Controls & Presets (within APS)](wiki/Cam-Tab-‐-Camera-Controls)**.
+*   **Understanding Key Systems:** Learn about Aperture's unique **[Graphics Presets System](wiki/Aperture-Graphics-Presets)** and the dedicated **[Camera Presets System (within APS)](wiki/Aperture-Camera-Presets)**.
+*   **Image Making How-To Guides:** Enhance your skills with practical tutorials like the **[Black & White Photography in APS](wiki/Black-&-White-Photography)** guide.
+*   **Technical Deep Dives:** Find analyses of core **[Second Life Lighting](wiki/Second-Life-Lighting-System)** and **[Shadow Systems](wiki/Second-Life-Shadow-System)**, plus explanations of important viewer settings like **[Cache Settings](wiki/Cache-Settings)** and **[Connection Speed Settings](wiki/Connection-Speed-Setting)**.
+*   **Project Information:** Learn about the viewer's **[History and Development](wiki/History-and-Development)**, view the **[Change Log](wiki/Change-Log)**, see **[Credits & Acknowledgements](wiki/Credits-&-Acknowledgements)**, and find out how to **[Contact & Support](wiki/Contact-&-Support)** us.
+*   **Contributing:** Discover **[Ways to Contribute](wiki/Ways-to-Contribute)**, including guidelines for **[Contributing Code](wiki/Contributing-Code-to-Aperture-Viewer)** and **[Building from Source (Windows)](wiki/Building-from-Source-‐-(Windows))**.
+*   **Policies:** Review our **[Privacy Policy](wiki/Privacy-Policy)** and **[Terms of Service](wiki/Terms-of-Service)**.
 
-**Contribute to Aperture Viewer:** The Wiki also provides information on how you can contribute to the project through code, feedback, and feature suggestions. See the [Wiki Home](https://github.com/williamweaver/Aperture-Viewer/wiki/Home) and relevant pages for details.
+The Wiki is a living document, continually evolving with the viewer. We encourage you to explore and use it as your go-to reference. You can find the main [Wiki Home page here](wiki/Home) for a full table of contents via its sidebar.
 
 ---
 
@@ -90,7 +92,7 @@ We also extend our sincere appreciation to **Linden Lab** for their foundational
 
 Aperture Viewer is maintained by William Weaver. The advanced Phototools system, Post-Processing pipeline, Procedural Stars, Graphics Level system, and Camera Preset systems build upon original concepts and design work by William Weaver.
 
-[For detailed credits and acknowledgements, please see the Wiki Credits & Acknowledgements page.](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
+[For detailed credits and acknowledgements, please see the Wiki Credits & Acknowledgements page.](wiki/Credits-&-Acknowledgements)
 
 ---
 
@@ -99,20 +101,19 @@ Aperture Viewer is maintained by William Weaver. The advanced Phototools system,
 > [!WARNING]
 > **Windows AVX Release:** The official v1.0.0 release is optimized for **Windows 64-bit systems with AVX instruction set compatible processors.** Please ensure your system meets this requirement. Releases for other platforms are not currently available.
 
-[**Download v1.0.0 from GitHub Releases**](https://github.com/williamweaver/Aperture-Viewer/releases/tag/v1.0.0) <!-- Update tag if needed -->
+[**Download v1.0.0 from GitHub Releases**](https://github.com/ApertureViewer/Aperture-Viewer/releases/tag/v1.0.0)
 
-This release provides access to the latest stable features of Aperture Viewer, including FMOD audio support.
+This release provides access to the latest stable features of Aperture Viewer.
 
 ## Build Instructions
 
-Aperture Viewer can be built from source. Refer to the **Aperture-specific instructions** linked below for critical differences from standard Firestorm builds.
+Aperture Viewer can be built from source. Refer to the Aperture-specific instructions for critical differences from standard Firestorm builds.
 
-- [Windows](doc/building_windows.md) *(Updated for Aperture)*
-- [Mac](doc/building_macos.md) *(Requires significant adaptation)*
-- [Linux](doc/building_linux.md) *(Requires significant adaptation)*
+*   [Windows Build Instructions](wiki/Building-from-Source-‐-(Windows))
+*   *(Note: Mac and Linux build instructions require significant adaptation and are not currently maintained for Aperture-specific changes.)*
 
 > [!CAUTION]
-> **Limited Support for Self-Compiles:** As with Firestorm, official support for self-compiled versions of Aperture Viewer or issues arising from them is limited. Consult the [Firestorm Self Compilers](https://t.me/fs_self_compilers) group for general build questions.
+> **Limited Support for Self-Compiles:** As with Firestorm, official support for self-compiled versions of Aperture Viewer or issues arising from them is limited.
 
 ---
 
@@ -120,21 +121,23 @@ Aperture Viewer can be built from source. Refer to the **Aperture-specific instr
 
 **Aperture Viewer is designed with user privacy as a core principle.** We are committed to transparency regarding your data:
 
-*   **No User Data Collection:** Aperture Viewer **does not collect any personal data** related to your usage. We do not track your in-world activities, chat logs, personal information, or system details.
-*   **No Data Collection Infrastructure:** We do not operate server infrastructure to collect or store user data from Aperture Viewer.
-*   **Open Source Transparency:** Aperture Viewer is **open source.** You can **review the entire source code** in this repository at any time to verify our commitment to data privacy.
+*   **No User Data Collection:** Aperture Viewer **does not collect any personal data** related to your usage.
+*   **No Data Collection Infrastructure:** We do not operate server infrastructure to collect or store user data.
+*   **Open Source Transparency:** Aperture Viewer is **open source.** Review the source code in this repository to verify our commitment.
 
-**For detailed information, please review our full [Privacy Policy](https://github.com/williamweaver/Aperture-Viewer/wiki/Privacy-Policy) and [Terms of Service](https://github.com/williamweaver/Aperture-Viewer/wiki/Terms-of-Service).**
+**For detailed information, please review our full [Privacy Policy](wiki/Privacy-Policy) and [Terms of Service](wiki/Terms-of-Service).**
 
 ---
 
 ## Join the Aperture Community
 
-Aperture Viewer is committed to upholding the principles of responsible open-source development, adhering to platform policies, and fostering a community dedicated to visual excellence. We provide extensive documentation, clear privacy and terms of use policies, and welcome user contributions. By using Aperture Viewer, users agree to be bound by the Linden Lab Third Party Viewer Policy and Terms of Service.
+Aperture Viewer is committed to upholding the principles of responsible open-source development, adhering to platform policies, and fostering a community dedicated to visual excellence.
 
 **Ready to elevate your virtual creations? Download Aperture Viewer 1.0.0 today and experience the difference.**
 
-*   **Explore** the repository and Wiki.
-*   **Download** the v1.0.0 release.
-*   **Contribute** your feedback, suggestions, or code via [GitHub Issues](https://github.com/williamweaver/Aperture-Viewer/issues).
-*   **Join** a community focused on pushing the boundaries of visual innovation in Second Life and OpenSim! [Discord Group](https://discord.gg/rVmPcUgF7Z)
+*   **Explore** the [Aperture Viewer Repository (Code)](https://github.com/ApertureViewer/Aperture-Viewer) and the **[Aperture Viewer Wiki](wiki/Home)**.
+*   **Download** the latest release: **[Aperture Viewer v1.0.0 from GitHub Releases](https://github.com/ApertureViewer/Aperture-Viewer/releases/tag/v1.0.0)**
+*   **Contribute** your feedback, suggestions, or code via **[GitHub Issues](https://github.com/ApertureViewer/Aperture-Viewer/issues)**.
+*   **Join** our community on **[Discord](https://discord.gg/rVmPcUgF7Z)**!
+
+---
