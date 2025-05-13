@@ -1,58 +1,60 @@
-## Aperture Viewer Wiki
+*   **Getting Started**
+    *   [Home](Home) <!-- Main Project README / Wiki Home -->
+    *   [Download & Installation](Download-&-Installation)
+    *   [How to Perform a Clean Install](How-to-Perform-a-Clean-Install)
+    *   [Getting Started with Aperture Viewer](Getting-Started) <!-- Basic Usage -->
+    *   [Troubleshooting & FAQ](Troubleshooting)
 
-**Getting Started**
+*   **About Aperture Viewer**
+    *   [About Aperture Viewer](About-Aperture-Viewer) <!-- Vision/Mission -->
+    *   [History and Development](History-and-Development)
+    *   [Change Log](Change-Log)
+    *   [Viewer Features](Viewer-Features) <!-- Overview of Aperture's unique features -->
+    *   [Credits & Acknowledgements](Credits-&-Acknowledgements)
+    *   [Contact & Support](Contact-&-Support)
 
-*   [Home](https://github.com/williamweaver/Aperture-Viewer/wiki/Home)
-*   [Download & Installation](https://github.com/williamweaver/Aperture-Viewer/wiki/Download-&-Installation)
-*   [How to Perform a Clean Install](https://github.com/ApertureViewer/Aperture-Viewer/wiki/How-to-Perform-a-Clean-Install)
-*   [Getting Started](https://github.com/williamweaver/Aperture-Viewer/wiki/Getting-Started)
-*   [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting)
+*   **Aperture Phototools Suite (APS)**
+    *   [APS - Overview](Aperture-Phototools-Suite) <!-- Main APS landing page -->
+    *   [Env Tab - Environment Settings](Env-Tab-‐-Environment-Settings)
+    *   [Shd Tab - Lighting & Shadows](Shd-Tab-‐-Shadows-Settings)
+    *   [Refl Tab - Reflection Settings](Refl-Tab-‐-Reflection-Settings)
+    *   [Lens Tab - Lens Settings](Lens-Tab-‐-Lens-Settings)
+    *   [Post Tab - Post-Processing Effects](Post-Tab-‐-Post‐Processing-Effects)
+    *   [Ava Tab - Avatar Settings](Ava-Tab-‐-Avatar-Settings)
+    *   [Gen Tab - General Rendering](Gen-Tab-‐-General-Rendering)
+    *   [Cam Tab - Camera Controls & Presets](Cam-Tab-‐-Camera-Controls)
+    *   [Aperture Graphics Presets System](Aperture-Graphics-Presets)
+    *   [Aperture Camera Presets System](Aperture-Camera-Presets)
+    *   [Cameratools Floater (Quick Access)](Cameratools-Floater)
+
+*   **Image Making How-To Guides**
+    *   [How-To Guides Overview](How‐To-Guides)
+    *   [Black & White Photography in APS](Black-&-White-Photography)
+    *   <!-- Add links to other existing How-To guides from your list if they are current -->
+    *   <!-- Example: [Point & Projection Lights](Point-and-Projection-Lights) - if you decide to keep & update -->
+    *   <!-- Example: [Environment Presets Tutorial](Environment-Presets-Tutorial) - if you decide to keep & update -->
+
+
+*   **Second Life Graphics Systems & Settings (Technical Deep Dives)**
+    *   [Second Life Lighting System Analysis](Second-Life-Lighting-System)
+    *   [Second Life Shadow System Analysis](Second-Life-Shadow-System)
+    *   [Enhancing Tone Mapping Fidelity (Technical)](Enhancing-Tone-Mapping-Fidelity) <!-- Assuming this is the name for the .glsl analysis file -->
+    *   [Fixing Shadow Updates (RenderShadowResolutionScale Analysis)](RenderShadowResolutionScale-Fixing-Shadow-Updates-After-Graphics-Setting-Changes)
+    *   [Understanding Cache Settings](Cache-Settings) <!-- This page exists in your list -->
+    *   [Understanding Connection Speed Settings](Connection-Speed-Setting) <!-- This page exists in your list -->
+    *   <!-- This section will grow with your new debug setting deep dives -->
+
+*   **Contributing to Aperture Viewer**
+    *   [Ways to Contribute](Ways-to-Contribute)
+    *   [Contributing Code to Aperture Viewer](Contributing-Code-to-Aperture-Viewer)
+    *   [Building from Source (Windows)](Building-from-Source-‐-(Windows))
+
+*   **Policies & Legal**
+    *   [Privacy Policy](Privacy-Policy)
+    *   [Terms of Service](Terms-of-Service)
 
 ---
-
-**About Aperture Viewer**
-
-*   [About Aperture Viewer](https://github.com/ApertureViewer/Aperture-Viewer/wiki/About-Aperture-Viewer)
-*   [History and Development](https://github.com/williamweaver/Aperture-Viewer/wiki/History-and-Development)
-*   [Change Log](https://github.com/williamweaver/Aperture-Viewer/wiki/Change-Log)
-*   [Credits & Acknowledgements](https://github.com/williamweaver/Aperture-Viewer/wiki/Credits-&-Acknowledgements)
-*   [Contact & Support](https://github.com/williamweaver/Aperture-Viewer/wiki/Contact-&-Support)
-*   [Ways to Contribute](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Ways-to-Contribute)
-*   [Contributing Code](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Contributing-Code-to-Aperture-Viewer)
-*   [Building from Source ‐ (Windows)](https://github.com/williamweaver/Aperture-Viewer/blob/a38e0ff1df656a5c8450093a26ef1cae5e14e5d1/doc/building_windows.md)
-
----
-
-**Features & Guides**
-
-*   [Viewer Features](https://github.com/williamweaver/Aperture-Viewer/wiki/Viewer-Features)
-*   [Aperture Phototools Suite Guide](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Aperture-Phototools-Suite)
-    *   [Env Tab: Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Env-Tab-‐-Environment-Settings)
-    *   [Shd Tab: Shadows Settings](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Shd-Tab-%E2%80%90-Shadows-Settings)
-    *   [Refl Tab: Reflection Settings](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Refl-Tab-%E2%80%90-Reflection-Settings)
-    *   [Lens Tab: Lens Settings](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Lens-Tab-%E2%80%90-Lens-Settings)
-    *   [Post Tab: Post Processing Effects](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Post-Tab-%E2%80%90-Post%E2%80%90Processing-Effects)
-    *   [Ava Tab: Avatar Tab](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Ava-Tab-%E2%80%90-Avatar-Settings)
-    *   [Gen Tab: General Rendering]()
-    *   [Cam Tab: Camera Controls](https://github.com/williamweaver/Aperture-Viewer/wiki/Cam-Tab-‐-Camera-Controls)
-*   [Environment Presets Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Guide)
-    *   [Creating Sky Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Sky-Presets)
-    *   [Creating Water Presets](https://github.com/williamweaver/Aperture-Viewer/wiki/Water-Presets)
-*   [Camera Tools Guide](https://github.com/williamweaver/Aperture-Viewer/wiki/Cameratools-Floater) 
-
----
-
-**Image Making How-To Guides**
-
-
-*   [Red Light B&W in SL](https://github.com/williamweaver/Aperture-Viewer/wiki/Red-Light-B&W-in-SL) 
-*   [Point & Projection Lights](https://github.com/williamweaver/Aperture-Viewer/wiki/Point-and-Projection-Lights)
-*   [Environment Presets Tutorial](https://github.com/williamweaver/Aperture-Viewer/wiki/Environment-Presets-Tutorial)
-
----
-
-**Polices and Terms**
-
-*   [Privacy Policy](https://github.com/williamweaver/Aperture-Viewer/wiki/Privacy-Policy)
-*   [Terms of Service](https://github.com/williamweaver/Aperture-Viewer/wiki/Terms-of-Service)
----
+*Quick Links*
+*   [Aperture Viewer GitHub Repository (Code)](https://github.com/ApertureViewer/Aperture-Viewer)
+*   [Report an Issue / Suggest a Feature](https://github.com/ApertureViewer/Aperture-Viewer/issues)
+*   [Join our Discord Community!](https://discord.gg/rVmPcUgF7Z)
