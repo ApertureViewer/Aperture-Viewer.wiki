@@ -1,69 +1,122 @@
-This page provides solutions to common problems you might encounter with Aperture Viewer and answers frequently asked questions. If you don't find a solution here, please see the "Reporting Bugs and Getting Help" section at the bottom of this page.
+# Troubleshooting & FAQ - Aperture Viewer
 
-## Common Issues and Solutions
+This page provides solutions to common problems, answers frequently asked questions, and directs you to resources for further assistance with Aperture Viewer.
 
-**Problem: Viewer Crashing on Startup**
+> [!IMPORTANT]
+> Before seeking further support, please ensure you have:
+> 1.  Read through the relevant sections of this FAQ.
+> 2.  Checked that your system meets the **[System Requirements](Download-&-Installation#system-requirements)** (especially the AVX processor requirement for Windows).
+> 3.  **Updated your graphics card drivers** to the latest version from NVIDIA, AMD, or Intel. This is the most common solution for many visual and performance issues.
+> 4.  Considered performing a **[Clean Install](How-to-Perform-a-Clean-Install)** if you are upgrading or experiencing persistent strange behavior.
 
-*   **Possible Causes:**
-    *   **Outdated Graphics Drivers:**  The most common cause.
-    *   **System Does Not Meet Minimum Requirements:** Especially the AVX processor requirement or graphics card.
-    *   **Corrupted Viewer Settings or Cache:**  Sometimes viewer settings files can become corrupted.
-    *   **Conflicting Software:**  Rarely, other software on your system might conflict.
+## Common Issues & Solutions
 
-*   **Troubleshooting Steps:**
-    1.  **Update Graphics Drivers:**  **This is the most important step.**  Visit the website of your graphics card manufacturer (NVIDIA, AMD, or Intel) and download and install the latest drivers for your specific graphics card and operating system.  **Restart your computer after updating drivers.**
-    2.  **Check System Requirements:**  Ensure your computer meets the [System Requirements](LINK_TO_YOUR_DOWNLOAD_INSTALLATION_PAGE_HERE#system-requirements) for Aperture Viewer, especially the AVX processor requirement and graphics card recommendations.
-    3.  **Clear Viewer Cache:** Corrupted cache files can cause startup crashes.
-        *   **Locate your Viewer Settings Folder:**  The location varies depending on your operating system. Common locations include:
-            *   **Windows:** `C:\Users\[YourUsername]\AppData\Roaming\ApertureViewer\`  (Note: `AppData` is often hidden, you may need to enable "Show hidden files and folders" in File Explorer).
-        *   **Delete the "cache" folder** within the ApertureViewer settings folder. **Do *not* delete the entire ApertureViewer folder unless instructed to do so by support.**
-    4.  **Restart Your Computer:**  A simple restart can often resolve temporary software conflicts.
-    5.  **Run as Administrator (Windows - Try as a Test):**  Right-click on `ApertureViewer.exe` and select "Run as administrator."  If this resolves the startup crash, it *might* indicate a permissions issue, but it's generally not recommended to always run as administrator.  This is primarily for testing.
-    6.  **Clean Reinstall (Advanced - If other steps fail):** As a last resort, you can try a clean reinstall:
-        *   **Delete the entire ApertureViewer installation folder** (if you used "Full Install") or the extracted folder (if using "Extract and Run").
-        *   **Delete your Viewer Settings Folder** (as found in step 3a).
-        *   **Re-download the latest Aperture Viewer release** from the [Download page](LINK_TO_YOUR_DOWNLOAD_INSTALLATION_PAGE_HERE).
-        *   **Reinstall or re-extract** and try launching again.
+**1. Viewer Crashing on Startup or Shortly After Login**
 
-**Problem: Login Problems - Cannot Connect to Second Life or OpenSim**
+*   **Most Common Cause:** Outdated graphics card drivers.
+    *   **Solution:** Visit your graphics card manufacturer's website (NVIDIA, AMD, Intel) and download/install the **latest stable drivers** for your specific GPU model and operating system. Restart your computer after installation.
+*   **System Not Meeting Requirements:**
+    *   **Solution:** Verify your PC meets the AVX CPU requirement (for Windows builds) and has a compatible graphics card. See **[System Requirements](Download-&-Installation#system-requirements)**.
+*   **Corrupted Settings/Cache:**
+    *   **Solution:** Perform a **[Clean Install](How-to-Perform-a-Clean-Install)**. This involves backing up critical data (like chat logs if desired), uninstalling, manually deleting Aperture Viewer's settings and cache folders from your AppData/LocalAppData directories, and then reinstalling.
+*   **Software Conflicts:** Rare, but other background software could interfere.
+    *   **Solution:** Try temporarily closing other non-essential applications to see if the issue persists.
 
-*   **Possible Causes:**
-    *   **Internet Connection Issues:**  Problem with your internet connection.
-    *   **Second Life/OpenSim Grid Outage:**  The Second Life or OpenSim grid itself might be experiencing temporary problems.
-    *   **Incorrect Login Credentials:**  Username or password typed incorrectly.
-    *   **Firewall or Antivirus Blocking Connection:**  Security software might be blocking the viewer's connection.
-    *   **Server-Side Issues:**  Less common, but temporary server-side issues can sometimes prevent login.
+**2. Poor Performance / Low FPS (Frames Per Second)**
 
-*   **Troubleshooting Steps:**
-    1.  **Check Your Internet Connection:**  Ensure your internet connection is working properly. Try opening a website in your web browser to confirm.
-    2.  **Check Second Life/OpenSim Grid Status:**
-        *   **Second Life:** Visit the official Second Life Status Page (usually status.secondlifegrid.net or check the Second Life Community forums) to see if there are any reported outages or issues.
-        *   **OpenSim:** Check the status page or community forums for the specific OpenSim grid you are trying to connect to.
-    3.  **Verify Login Credentials:**  Double-check that you are typing your Second Life username (or email) and password correctly. **Passwords are case-sensitive.** If you are unsure, try resetting your Second Life password on the Second Life website. For OpenSim, verify your OpenSim username and password are correct for that grid.
-    4.  **Restart Your Router/Modem:**  Power cycle your internet router and modem by unplugging them for about 30 seconds, then plugging them back in. Wait for your internet connection to be restored.
-    5.  **Temporarily Disable Firewall/Antivirus (For Testing - With Caution):**  **As a temporary test only**, try temporarily disabling your firewall or antivirus software. Then try logging in again. **If this resolves the login problem, you will need to configure your firewall/antivirus to allow ApertureViewer.exe to connect to the internet.**  Consult your firewall/antivirus software's documentation on how to add program exceptions or allow network access. **Remember to re-enable your firewall/antivirus after testing.**
-    6.  **Try a Different Region (Second Life):**  If you are trying to log in to a specific region in Second Life and it's failing, try logging in to a different region first (you can sometimes choose a starting region on the login screen or use a "login URI" for a different region). If you can log in to a different region, the original region might be temporarily down.
-    7.  **Wait and Try Again Later:**  If all else fails, the Second Life or OpenSim grid might be experiencing temporary server-side issues. Wait for a while (e.g., 30-60 minutes) and try logging in again later.
+*   **Graphics Settings Too High:**
+    *   **Solution:**
+        *   Lower your selected **[Aperture Graphics Preset](Aperture-Graphics-Presets)** level via the APS **[Gen Tab](Gen-Tab-‐-General-Rendering)**. Start with a lower level like "Basic HDR & Effects" or "Shadows" and see if performance improves.
+        *   Manually reduce demanding settings in APS: Lower Shadow Resolution/Clarity, reduce SSAO Samples/Scale, disable or lower settings for Reflections (SSR/Mirrors), decrease Draw Distance, lower Particle Count.
+*   **Outdated Graphics Drivers:**
+    *   **Solution:** Update your graphics drivers (see point 1).
+*   **Hardware Limitations:**
+    *   **Solution:** Your system might be struggling with the demands of modern Second Life rendering. Ensure you meet at least the recommended system requirements. Running at lower graphics settings may be necessary.
+*   **Crowded Areas / High Avatar Complexity:**
+    *   **Solution:**
+        *   In APS **[Ava Tab](Ava-Tab-‐-Avatar-Settings)**, reduce "Max Complx" or "Avatar Count."
+        *   Consider using "Avatar Display" modes like "Limit by Complexity" or "Only Show Friends."
+        *   Temporarily disable "Show Avatars" entirely via the Ava tab for extreme situations.
+*   **Specific Aperture v1.0.0 FPS Limiter Note:**
+    *   Aperture Viewer defaults to a 30 FPS limit and VSync ON in many presets to ensure smooth performance and mitigate potential upstream issues. You can adjust the "Max FPS" and "Enable FPS Limit" on the APS **[Gen Tab](Gen-Tab-‐-General-Rendering)** if your system can handle higher rates consistently.
 
-**Problem: Graphics Glitches, Rendering Issues, or Poor Performance**
+**3. Visual Glitches (Incorrect Textures, Flickering, Artifacts)**
 
-*   **Possible Causes:**
-    *   **Outdated Graphics Drivers:**  Again, very common.
-    *   **Graphics Settings Too High:**  Your graphics settings might be set too high for your graphics card's capabilities.
-    *   **Insufficient Graphics Card or System RAM:**  Your computer's hardware might be struggling to run the viewer at the desired settings.
-    *   **Conflicts with Other Software or Background Processes:**  Other programs running in the background can sometimes impact performance.
-    *   **Crashes Specifically When Taking Snapshots:**  This is often related to pushing graphics settings too high *specifically when taking snapshots*.
+*   **Outdated Graphics Drivers:**
+    *   **Solution:** Update your graphics drivers.
+*   **Corrupted Cache:**
+    *   **Solution:** Perform a **[Clean Install](How-to-Perform-a-Clean-Install)**, ensuring you delete the cache folders.
+*   **Specific Known Issues (v1.0.0):**
+    *   **SSAO/SSR on Water:** Grid-like artifacts or "acne" can sometimes appear on water surfaces when SSAO and/or SSR are enabled. This is an underlying viewer issue being investigated for future fixes.
+        *   **Workaround:** Try adjusting SSR settings (e.g., Ray Step, Iterations on the APS **[Refl Tab](Refl-Tab-‐-Reflection-Settings)**) or temporarily disabling SSAO/SSR if the artifacts are too distracting on water.
+    *   **SSR in Snapshots:** Screen Space Reflections may not appear correctly in saved snapshots.
+        *   **Status:** A fix for this is planned for an upcoming release.
 
-*   **Troubleshooting Steps:**
-    1.  **Update Graphics Drivers (Again!):**  Yes, outdated graphics drivers are *that* frequent of a cause. Make sure you have the latest drivers.
-    2.  **Adjust Graphics Settings:**  Reduce your graphics settings in Aperture Viewer's Preferences (`Edit` -> `Preferences` -> `Graphics` tab).
-        *   **Lower Graphics Quality Preset:**  Try selecting a lower "Graphics Quality" preset (e.g., "Low" or "Medium").
-        *   **Reduce Rendering Complexity:**  Lower settings like "RenderQuality," "Draw Distance," "Particles," "Shadows," "Atmospheric Shaders," and "Texture Detail." Experiment with lowering these settings one by one to see which have the biggest impact on performance.
-        *   **Disable Advanced Lighting Features (Temporarily):**  Try disabling features like "Ambient Occlusion," "Deferred Rendering," and "HDR" (High Dynamic Range) to see if they improve performance.
-        *   **Specifically for Snapshot Crashes: Reduce Shadow Resolution and Depth of Field (DOF) Settings:**
-            *   **High Shadow Resolution** and **Extreme Depth of Field (DOF)** settings are particularly demanding when taking snapshots, especially at high resolutions.
-            *   **Try lowering the "Shadows Detail" setting** in Graphics Preferences (e.g., to "Shadows Off" or a lower resolution like "Low" or "Medium") *before* taking snapshots, especially high-resolution ones.
-            *   **If you are using extreme Depth of Field (DOF) in Phototools or graphics settings, try reducing or disabling DOF temporarily** before taking snapshots to see if it prevents crashes.
-    3.  **Check System Requirements (Again!):**  Re-verify that your computer meets the [System Requirements](LINK_TO_YOUR_DOWNLOAD_INSTALLATION_PAGE_HERE#system-requirements), especially the graphics card recommendations. If your graphics card is below the recommended level, you may need to run at lower graphics settings.
-    4.  **Close Unnecessary Programs:** Close any other programs or applications running on your computer that you are not actively using. This can free up system resources (CPU and RAM) for Aperture Viewer.
-    5.  **Restart Viewer and Computer:**  Restarting both Aperture Viewer and your computer can sometimes resolve temporary performance issues.
+**4. Problems with Aperture Phototools Suite (APS) Settings**
+
+*   **Settings Don't Seem to Apply or Reset Unexpectedly:**
+    *   **Graphics Presets Interaction:** Remember that selecting one of the built-in **[Aperture Graphics Presets](Aperture-Graphics-Presets)** (Levels 0-8 via the Gen Tab) WILL reset most rendering settings *and* Post-Processing settings to the defaults for that level.
+        *   **Solution:** If you have a custom look, save it as a **Comprehensive Custom Preset** using the "Graphic Presets: Save" button at the bottom of APS *before* changing built-in levels. You can then reload your custom preset.
+*   **Camera Roll Not Saving with Camera Presets (v1.0.0 specific):**
+    *   **Issue:** Camera roll may not save/load correctly with the "Viewer Camera" presets in APS.
+    *   **Status:** This is a known bug in v1.0.0 and is scheduled to be fixed in an upcoming hotfix. Roll for Flycam presets is also under review for accuracy.
+
+**5. Login Issues**
+
+*   **Solution:**
+    1.  Double-check your username and password (case-sensitive).
+    2.  Verify the selected grid is correct (Second Life vs. an OpenSim grid).
+    3.  Check your internet connection.
+    4.  Check the status page for Second Life or your OpenSim grid for outages.
+    5.  Temporarily disable your firewall/antivirus for testing (ensure you re-enable it and add an exception for Aperture Viewer if this helps).
+
+## Frequently Asked Questions (FAQ)
+
+*   **Q: Is Aperture Viewer available for Mac or Linux?**
+    *   A: Currently, the official v1.0.0 release of Aperture Viewer is for **Windows 64-bit systems with AVX support only**. While the codebase is derived from Firestorm which supports Mac/Linux, significant adaptation and dedicated build efforts would be required for official Aperture releases on these platforms. This is a potential future goal but is not currently available.
+
+*   **Q: Where are my custom APS Graphics Presets saved?**
+    *   A: They are saved as `.xml` files in your user settings folder, typically:
+        `C:\Users\[YourUserName]\AppData\Roaming\ApertureViewer\user_settings\graphics_presets` (on Windows).
+
+*   **Q: How is Aperture Viewer different from Firestorm Viewer?**
+    *   A: While Aperture is built on the Firestorm codebase, it has a distinct focus on visual creators. Key differences include the exclusive Aperture Phototools Suite (APS) with its real-time Post-Processing pipeline, the procedural starfield, performance-tuned graphics levels, comprehensive custom preset system, unique UI themes, and various other creator-focused enhancements and optimizations. See the **[Viewer Features Overview](Viewer-Features)** page for more details.
+
+*   **Q: Why does Aperture Viewer default to 30 FPS in some presets?**
+    *   A: This is to provide a smooth, consistent experience for a wider range of hardware and to mitigate potential underlying performance variability. Users with capable systems can easily adjust this via the APS **[Gen Tab](Gen-Tab-‐-General-Rendering)**.
+
+*   **Q: Can I use my Firestorm settings with Aperture Viewer?**
+    *   A: While some settings *might* carry over if you attempt to copy settings folders (not generally recommended without a full understanding), Aperture Viewer has its own unique settings and `featuretable_aperture.txt`. For the best experience and to avoid conflicts, a fresh setup or using Aperture's backup/restore for its own settings is advised. A **[Clean Install](How-to-Perform-a-Clean-Install)** is often best when switching.
+
+## Reporting Bugs and Getting Further Help
+
+If your issue is not covered in this FAQ or by searching existing documentation, please follow these steps to get assistance:
+
+1.  **Search Existing GitHub Issues First:**
+    *   Before anything else, please thoroughly search our **[GitHub Issues Tracker](https://github.com/ApertureViewer/Aperture-Viewer/issues)**.
+    *   Check both **open and closed issues** to see if your problem or a similar one has already been reported, discussed, or resolved. This can often provide an immediate solution and saves everyone time.
+
+2.  **Join our Discord for Discussion & Live Support (If No Existing Issue Found):**
+    *   If you cannot find a solution in the existing GitHub Issues, the next best step is to join our official **Aperture Viewer Discord Server**.
+    *   **Invite Link:** [https://discord.gg/rVmPcUgF7Z](https://discord.gg/rVmPcUgF7Z)
+    *   On Discord, you can:
+        *   Ask general questions.
+        *   Discuss the issue you're experiencing with the community and development team.
+        *   Get live troubleshooting assistance.
+        *   Often, if your issue is confirmed as a new bug or requires formal tracking, a team member may guide you on creating a GitHub Issue or even create one for you based on the discussion.
+
+3.  **Report a New Bug on GitHub (If Guided or for Complex Issues):**
+    *   If, after discussing on Discord, it's determined that your issue is a new bug requiring formal tracking, or if your issue is complex and best detailed in writing, please create a **new bug report** on our **[GitHub Issues Tracker](https://github.com/ApertureViewer/Aperture-Viewer/issues)**.
+    *   Please provide as much detail as possible, including:
+        *   Aperture Viewer Version (e.g., v1.0.0).
+        *   Your Operating System & Version (e.g., Windows 11 Pro 22H2).
+        *   Graphics Card Model & Driver Version (e.g., NVIDIA RTX 4080, Driver 555.99).
+        *   Clear, step-by-step instructions to reproduce the bug.
+        *   What you expected to happen versus what actually happened.
+        *   Screenshots or short videos if they help illustrate the problem.
+        *   Relevant portions of your viewer log file. This can usually be found at:
+            *   Windows: `C:\Users\[YourUserName]\AppData\Roaming\ApertureViewer\logs\ApertureViewer.log`
+            *(You may need to enable "Show hidden files and folders" to see the AppData folder.)*
+    *   Linking back to any relevant Discord discussion can also be helpful.
+
+Thank you for using Aperture Viewer and for helping us improve it by following these support steps!
