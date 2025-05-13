@@ -1,9 +1,6 @@
 ![Snapshot_004](https://github.com/user-attachments/assets/97df1084-0369-4ecc-b68c-5efb1827e592)
-Okay, incorporating the insights from your testing, let's redraft the technical analysis for the Screen Space Reflections settings.
 
-***
-
-## Technical Analysis: Screen Space Reflections (SSR) Settings (Revised)
+## Technical Deep Dive: Screen Space Reflections (SSR) Settings
 
 ### 1. Introduction
 
