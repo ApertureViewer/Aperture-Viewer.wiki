@@ -1,6 +1,4 @@
-# APS - Lighting Tab (Shd)
-
-The Lighting Tab (labeled "Shd") in the Aperture Phototools Suite (APS) provides comprehensive controls for managing scene illumination, focusing on point lighting, shadow rendering, and Screen Space Ambient Occlusion (SSAO).
+The Shadow Tab (labeled "Shd") in the Aperture Phototools Suite (APS) provides comprehensive controls for managing scene illumination, focusing on point lighting, shadow rendering, and Screen Space Ambient Occlusion (SSAO).
 
 **Access:** Click the "Shd" tab within the APS window.
 
