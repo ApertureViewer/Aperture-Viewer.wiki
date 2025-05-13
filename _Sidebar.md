@@ -28,21 +28,13 @@
     *   [Cameratools Floater (Quick Access)](Cameratools-Floater)
 
 *   **Image Making How-To Guides**
-    *   [How-To Guides Overview](How‐To-Guides)
     *   [Black & White Photography in APS](Black-&-White-Photography)
-    *   <!-- Add links to other existing How-To guides from your list if they are current -->
-    *   <!-- Example: [Point & Projection Lights](Point-and-Projection-Lights) - if you decide to keep & update -->
-    *   <!-- Example: [Environment Presets Tutorial](Environment-Presets-Tutorial) - if you decide to keep & update -->
-
 
 *   **Second Life Graphics Systems & Settings (Technical Deep Dives)**
     *   [Second Life Lighting System Analysis](Second-Life-Lighting-System)
     *   [Second Life Shadow System Analysis](Second-Life-Shadow-System)
-    *   [Enhancing Tone Mapping Fidelity (Technical)](Enhancing-Tone-Mapping-Fidelity) <!-- Assuming this is the name for the .glsl analysis file -->
-    *   [Fixing Shadow Updates (RenderShadowResolutionScale Analysis)](RenderShadowResolutionScale-Fixing-Shadow-Updates-After-Graphics-Setting-Changes)
     *   [Understanding Cache Settings](Cache-Settings) <!-- This page exists in your list -->
-    *   [Understanding Connection Speed Settings](Connection-Speed-Setting) <!-- This page exists in your list -->
-    *   <!-- This section will grow with your new debug setting deep dives -->
+    *   [Understanding Connection Speed Settings](Connection-Speed-Setting) 
 
 *   **Contributing to Aperture Viewer**
     *   [Ways to Contribute](Ways-to-Contribute)
