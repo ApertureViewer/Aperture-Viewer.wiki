@@ -16,7 +16,7 @@ These settings apply broadly to how PBR materials and reflection probes behave.
 
 ### Reflection Probe Parameters 
 
-*   **Reflection Detail **:
+*   **Reflection Detail**:
     *   Function: A combobox determining what is included in reflection probe captures.
         *   `Disabled`: No probe reflections.
         *   `Static Only`: Reflects only non-moving objects.
@@ -26,7 +26,7 @@ These settings apply broadly to how PBR materials and reflection probes behave.
 > The "Realtime" setting for Reflection Detail can have a severe performance impact. It forces probes to update very frequently. For general use, "Static & Dynamic" is often sufficient.
 > [!TIP]
 > Aperture plans to decouple the *update frequency* of probes from their *detail level* to provide more granular control and better performance management.
-*   **Reflection Coverage **:
+*   **Reflection Coverage**:
     *   Function: A combobox controlling which parts of the scene contribute to reflection probe captures.
         *   `None`: No specific coverage, relies on global environment.
         *   `Manual only`: Only explicitly placed reflection probes influence reflections.
@@ -63,7 +63,7 @@ SSR generates reflections based on what's currently visible on your screen. It c
 
 ### Enable SSR
 
-*   **Enable Screen Space Reflections (SSR) **:
+*   **Enable Screen Space Reflections (SSR)**:
     *   Function: Checkbox to toggle SSR on or off.
 > [!NOTE]
 > SSR can be performance-intensive. The controls below are disabled if SSR is off.
@@ -71,15 +71,15 @@ SSR generates reflections based on what's currently visible on your screen. It c
 > A known issue in the current viewer codebase is that SSR effects may not correctly appear in snapshots. Aperture Viewer is actively working on a fix for this. Additionally, SSR can contribute to visual artifacts on water surfaces; this is also under investigation.
 
 ### SSR Parameters 
-*   **SSR Glossy Samples **:
+*   **SSR Glossy Samples**:
     *   Function: A combobox controlling the maximum number of samples used for rendering glossy (blurry) SSR. Higher sample counts improve the quality and smoothness of these reflections but increase performance cost.
     *   Options: 1, 2, 4, 8, 16, 32, 64 Samples.
     *   Default: `4 Samples` in Aperture's higher graphics presets.
-*   **Iterations (`RenderScreenSpaceReflectionIterations`)**:
+*   **Iterations**:
     *   Function: Controls the number of refinement steps for SSR. Higher values improve reflection quality and reduce noise but can significantly impact performance.
     *   Range: 1 to 256.
     *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset.
-*   **Ray Step (`RenderScreenSpaceReflectionRayStep`)**:
+*   **Ray Step**:
     *   Function: Determines the length of each step taken when tracing reflection rays. Smaller values increase accuracy, especially for nearby or complex reflections, but cost more performance. Larger values trace faster but may miss finer details or cause artifacts.
     *   Range: 0.01 to 2.0.
     *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset.
@@ -109,7 +109,7 @@ These settings control traditional, planar mirror reflections, which render a se
 *   **Mirror Update Rate**:
     *   Function: A combobox to control how frequently mirror reflections are updated.
         *   `Low`, `Medium`, `High`, `Ultra`: Higher settings update more frequently, providing smoother real-time reflections in mirrors, but at a higher performance cost.
-*   **Mirr Dist (m) (Mirror Distance)**:
+*   **Mirr Dist (m)**:
     *   Function: Sets the maximum distance (in meters) from the camera at which objects will be rendered *within* mirror reflections.
     *   Range: 1 to 128 meters.
     *   Default Reset Button (D): Resets to `8.0`.
