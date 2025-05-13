@@ -1,5 +1,3 @@
-# APS - Environment Tab (Evn)
-
 The Environment Tab (labeled "Evn") in the Aperture Phototools Suite (APS) is your primary control center for managing the visual aspects of the in-world environment. This includes selecting and customizing sky presets (Windlights/EEs), water settings, applying quick PBR environment presets, and diving deep into detailed atmospheric effects, cloud rendering, celestial body appearance, and water properties.
 
 **Access:** Click the "Evn" tab within the APS window.
