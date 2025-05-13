@@ -1,4 +1,4 @@
-Analyzing and Optimizing `RenderVolumeLODFactor` in the Viewer Rendering Pipeline
+## Whitepaper: Analyzing and Optimizing `RenderVolumeLODFactor` in the Viewer Rendering Pipeline 
 
 **Abstract:**
 
