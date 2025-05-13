@@ -1,182 +1,132 @@
+The General Tab (labeled "Gen") in the Aperture Phototools Suite (APS) houses a wide array of fundamental rendering settings, controls for graphics quality and performance, and various interface aids to customize your viewing experience.
+
+## Graphics Presets
+
+*   **Graphics Presets**:
+    *   Function: A combobox to select one of Aperture Viewer's built-in graphics quality presets.
+    *   Levels:
+        1.  `Essential Features`
+        2.  `Basic HDR & Effects`
+        3.  `Shadows`
+        4.  `Ambient Occlusion`
+        5.  `Depth of Field`
+        6.  `Screen Space Reflections`
+        7.  `Mirrors`
+        8.  `Eye Candy - without Mirrors`
+        9.  `Eye Candy - with Mirrors`
+        *   (A future "Ice Cream" / "Chocolate" level for maximum possible settings is planned).
+    *   Philosophy: These presets are feature-driven. Each level incrementally enables significant visual features (like Shadows, AO, DOF, SSR, Mirrors) while generally maintaining consistent underlying quality settings for already enabled features. The "Eye Candy" levels then increase these quality settings across the board.
+    *   For a detailed explanation of this system and how it differs from default viewer presets, please see the **[Aperture Graphics Presets](Aperture-Graphics-Presets.md)** page.
+> [!IMPORTANT]
+> At the bottom of the APS window, you'll find "Graphic Presets: Save/Load/Delete" buttons. These allow you to save your *entire current visual configuration* (all settings across all APS tabs, including Post-Processing) as a custom, comprehensive preset, not just the pre-defined levels in this combobox.
+
+## General Render Settings - Checkboxes
+
+This section contains toggle switches for various rendering features and optimizations.
+
+*   **Enable FPS Limit**:
+    *   Function: When checked, activates the frame rate limiter, capping your FPS to the value set in the "Max FPS" slider below.
+*   **Enable Draw Distance**:
+    *   Function: When checked, the viewer will respect the "Draw Dist" slider setting below, limiting how far you can see. Unchecking this attempts to render to the maximum possible distance allowed by the sim/region.
+*   **Enable Dynamic LOD**:
+    *   Function: When checked, allows the viewer to automatically adjust the Level of Detail (LOD) for objects and terrain based on distance, using the "Object Detail" and "Terrain Qual" sliders below. Unchecking this attempts to force the highest LOD for all objects within draw distance (can be performance-intensive).
 > [!NOTE]
-> **Version Notice:** Please be aware that the video tutorial linked to this page was created using an earlier version of Phototools. While the core principles and techniques remain highly relevant and effective in newer versions, some interface elements or specific settings might appear slightly different in the current version of Aperture Viewer. This text-based guide is fully updated to reflect the current features and layout of the **Gen Tab** in the latest Aperture Viewer. An updated video tutorial demonstrating the complete **Gen Tab** functionality is planned for a future release. The fundamental concepts and techniques explained here are timeless and will continue to enhance your virtual photography and videography.
-
-
-The **Gen (General)** tab in Phototools provides access to overall rendering settings that affect both visual quality and performance in Second Life. These settings allow you to fine-tune your viewing experience, balancing detail and frame rate according to your needs and hardware capabilities.
-
-[![IMAGE_ALT_TEXT](http://img.youtube.com/vi/QwkOWY9JTNc/0.jpg)](https://www.youtube.com/watch?v=QwkOWY9JTNc)
-
-
-**(This page serves as a text-based guide to the Phototools Gen Tab, based on the video tutorial linked above. While watching the video is recommended, this page provides a comprehensive written reference for users who prefer text-based instructions or need a quick guide.)**
-
----
-
-### General Render Settings
-
-*   **Draw Dist.** (Draw Distance)
-    Sets the maximum distance at which objects are rendered in the scene.
-
-    *   **Tip:** The default draw distance is 256 meters. You can increase it up to 1024 or even 2048 for viewing distant landscapes or lower it to 32 or even 0 to reduce rendering load.
-
-    Increasing this value allows you to see farther into the environment, enhancing detail in large landscapes or distant objects. However, higher values significantly impact performance, reducing FPS, especially in complex areas. For better performance, use lower values in crowded regions or when using older hardware.
-
-    *   **Warning:** Setting a very high draw distance, especially in densely populated or object-rich regions, can cause significant render lag and reduce your frame rate dramatically. Adjust this setting according to your hardware and the complexity of the environment.
-
-*   **Avi Count** (Avatar Count)
-    Controls the maximum number of avatars that are fully updated and animated in the scene.
-
-    *   **Note:** This setting does not limit the total number of avatars rendered. It controls how many avatars have their animations and details fully updated. Avatars exceeding this count will still be rendered but may appear less detailed and with less smooth animations.
-
-    Limiting this number improves performance, especially in crowded events or busy locations. Lower values reduce visual clutter and increase FPS, while higher values allow more avatars to be visibly active but may slow performance in large gatherings.
-
-    *   **Tip:** If you are experiencing lag in crowded areas, try lowering the Avatar Count. This can significantly improve performance without completely hiding other avatars.
-
-*   **Avi Detail** (Avatar Detail)
-    Adjusts the level of detail (LOD) for avatars.
-
-    *   **Note:** While the slider goes up to 10, even setting it to the maximum value of 10 might not show a dramatically noticeable difference in avatar geometry. However, it can subtly improve the detail of system avatars.
-
-    Higher values improve visual quality, making legacy avatars appear more detailed even at greater distances. Lower values reduce detail to improve performance, which is useful in high-density areas or on lower-end systems. This setting primarily affects legacy (system) avatars. Mesh avatars are less affected by this setting as their detail levels are controlled by their own LOD settings within the mesh and further influenced by the Avatar Complexity settings found in the Graphics panel of the Preferences floater.
-
-    *   **Tip:** The video suggests setting Avatar Detail to the maximum (10) as it has minimal performance impact and can slightly enhance the visual quality of system avatars.
-
-*   **Avi Physics** (Avatar Physics)
-    Controls the level of detail for avatar physics effects, such as breast physics and other mesh deformation behaviors.
-
-    *   **Note:** This setting affects physics applied to avatar bodies, particularly areas like the chest and backside, influencing how much "bounce" or "jiggle" is displayed.
-
-    Higher values provide smoother, more realistic motion at the cost of performance. Lower values reduce the complexity of physics calculations, improving performance in crowded areas. Adjust this to your preference based on visual fidelity and performance needs.
-
-*   **Particle Cnt.** (Particle Count)
-    Sets the maximum number of particles the viewer will render at once. This affects effects like smoke, fire, magic spells, ropes, chains and particle-based animations.
-
-    *   **Important:** High particle counts can significantly impact performance.
-
-    Higher values allow more particles for detailed visual effects but may reduce performance in particle-heavy environments.
-
-    *   **Tip:** Consider setting Particle Count to zero if you are experiencing lag and don't need to see particle effects, unless specific effects like rain or clouds are important for your scene.
-
-*   **Terrain Scale**
-    Determines the scaling factor for the default ground (terrain) texture, affecting how stretched or detailed the terrain appears.
-
-    *   **Note:** The video suggests that the effect of Terrain Scale on texture quality is not very noticeable.
-
-    Higher values create finer, more detailed textures, while lower values reduce detail but can improve performance. The default value is 24, and the video suggests leaving it at this value.
-
-*   **Terrain Qual.** (Terrain Quality)
-    Controls the level of detail (LOD) factor for terrain rendering.
-
-    *   **Important:** Terrain Quality has a significant impact on the visual fidelity of terrain, especially mountains and landscapes.
-
-    Higher values provide more detailed terrain, especially at greater distances, enhancing realism. Lower values simplify terrain detail for better performance in large regions.
-
-    *   **Tip:** The default and recommended Terrain Quality is 15. Setting it to lower values like 0 will drastically reduce terrain detail, making mountains appear triangular and less smooth. Raising it to 15 significantly improves terrain visuals without noticeable performance impact, according to the video.
-
-*   **Object Detail**
-    Adjusts the level of detail (LOD) for in-world objects, also known as "Level of Detail" or "LOD" bias.
-
-    *   **Important:** Object Detail significantly affects how objects appear at different distances. Lower values cause objects to lose detail and become angular sooner as you move away from them.
-
-    Higher values maintain high-quality object details even at greater distances but may reduce performance, especially in complex environments. Lower values trigger simpler object models (LODs) sooner, improving FPS but potentially reducing visual fidelity. A value of 4 provides a good balance between performance and visual quality, maintaining detailed objects without excessive resource usage. Values below 4, such as 2, will cause mesh objects to deform noticeably, making them unsuitable for photography or situations where visual accuracy is important.
-
-    *   **Tip:** Setting Object Detail to the maximum value of 15 ensures that objects retain their intended shape and detail even at a distance, which is ideal for visual quality and photography, though it might slightly increase render cost without causing noticeable lag according to the video.
-
-*   **Flexiprims**
-    Controls the level of detail for flexible (flexi) objects like flowing hair, flags, and ropes.
-
-    *   **Note:** This setting impacts the smoothness of animation for flexi prim objects.
-
-    Higher values produce smoother, more realistic motion but may affect performance. Lower values simplify movement calculations for faster rendering.
-
-    *   **Tip:** According to the video, setting Flexiprims to a higher value like 10 improves the smoothness of flexi prim animations without significant performance impact. Setting it to 0 will stop the animation of flexi prims entirely.
-
-*   **Tree Detail**
-    Sets the level of detail (LOD) for trees and other vegetation.
-
-    *   **Note:** The video suggests that the visual difference between low and high Tree Detail settings for system trees is not very significant.
-
-    Higher values result in more complex, detailed foliage, while lower values simplify tree geometry for improved performance, especially in densely vegetated regions. This setting applies specifically to system (legacy) trees and does not affect non-system or mesh-based trees, which manage their detail through their own LOD settings. The video suggests setting it to 15 and leaving it.
-
-*   **Sky Detail**
-    Controls the vertex detail of the Environment sky, affecting the smoothness of gradients, cloud shapes, and atmospheric effects, also known as "Windlight Sky Detail".
-
-    *   **Important:** Sky Detail significantly impacts the appearance of the sun and sky gradients. Lower values will make the sun appear less circular and more polygonal.
-
-    Higher values enhance sky realism, making the sun a smooth sphere and improving cloud and atmospheric effects, but may reduce performance. Lower values improve FPS but may make the sky appear blocky or less detailed.
-
-    *   **Tip:** The default Sky Detail is 64. Increasing it to 512 significantly improves the smoothness and realism of the sun and sky without noticeable performance impact, according to the video. 512 is recommended for better visual quality.
-
-*   **Avatar Floor Offset**
-    Adjusts the vertical position of your avatar relative to the ground.
-
-    *   **Note:** This setting is useful for correcting your avatar's position if they appear to be floating slightly above or sinking into the ground.
-
-    This is especially useful for ensuring your avatar's feet are correctly placed on the ground, improving visual realism. You might need to adjust this setting occasionally depending on the environment or your avatar's shape.
-
-*   **Sharpening** *(Setting not mentioned in the video)*
-    Adjusts the sharpness of the overall image using Contrast-Adaptive Sharpening (CAS). Higher values enhance image clarity by increasing contrast around edges, which can improve visual detail. Excessive sharpening may introduce artifacts or make the image look harsh.
-
-*   **Exposure** *(Setting not mentioned in the video transcript - keeping existing description)*
-    Controls the overall brightness of the scene, simulating camera exposure settings. Higher values make the image brighter, useful for dark environments, while lower values darken the scene, enhancing contrast in bright areas. Adjust carefully to prevent washed-out highlights or overly dark shadows.
-
----
-
-### Render Options
-
-*   **Enable Draw Distance** (UI label: "Enable Draw Distance")
-    Enables the draw distance limit, restricting how far the viewer will render objects based on the set draw distance.
-
-    *   **Note:** By default, Draw Distance is enabled.
-
-    Disabling this will cause the viewer to attempt to render all objects in the simulator, regardless of distance, which can significantly decrease performance in large, detailed environments.
-
-    *   **Tip:** Disabling Draw Distance can be used to see objects in neighboring regions, though it may significantly impact performance. It primarily affects terrain rendering across regions.
-
-*   **Dynamically adjust level of detail** (UI label: "Dynamically adjust level of detail") *(Setting not mentioned in the video)*
-    Allows the viewer to automatically adjust the level of detail (LOD) for objects based on your distance from them. This improves performance by reducing detail for distant objects while maintaining high detail for nearby ones. However, it may cause noticeable reductions in object quality when moving quickly or in large scenes.
-
-*   **Render only Objects visible to the Camera** (UI label: "Render only Objects visible to the Camera")
-    Enables occlusion culling, which optimizes performance by rendering only objects within the camera’s field of view and not hidden behind other objects.
-
-    *   **Note:** This feature is intended to improve performance by not rendering objects behind the camera or occluded by other objects.
-
-    This can boost performance in complex scenes but may occasionally reduce performance in sparsely populated areas. Toggle this setting to see if it improves performance in your specific environment. The video suggests experimenting with this setting to see if it benefits your specific hardware setup.
-
-*   **Anisotropic Filtering (texture crispness)** (UI label: "Anisotropic Filtering (texture crispness)")
-    Improves the sharpness and clarity of textures viewed at angles, making surfaces like floors, roads, and walls appear crisper.
-
-    *   **Note:** Anisotropic Filtering enhances texture quality, particularly for surfaces viewed at oblique angles.
-
-    While enhancing visual quality, enabling anisotropic filtering may slightly impact performance, especially on lower-end graphics hardware. The video recommends leaving this enabled as it improves texture crispness without significantly affecting render lag.
-
-*   **Render Particles Attached to other Avatars** (UI label: "Render Particles Attached to other Avatars")
-    Enables the rendering of particle effects that are attached to or emitted from other avatars, such as glow effects, particle trails, or avatar-based visual effects. This also includes particles attached to furniture or objects that avatars are sitting on.
-
-    *   **Tip:** Disabling "Render Particles Attached to other Avatars" can be helpful in reducing lag caused by particle-heavy avatars, especially in crowded sims.
-
-    Disabling this can improve performance in crowded areas but will hide these particle effects from view. This can be useful if you are experiencing lag due to excessive particles from other avatars.
-
----
-
-### Anti-aliasing and Texture Settings
-
-*   **Antialiasing Type (Restart)** *(Setting not mentioned in the video transcript - keeping existing description)*
-    Selects the type of antialiasing used to smooth jagged edges on objects. FXAA (Fast Approximate Antialiasing) is a fast method with moderate quality. SMAA (Subpixel Morphological Antialiasing) offers better edge smoothing with slightly higher performance cost. Changes to this setting may require a viewer restart to take effect on some hardware.
-
-*   **Antialiasing Quality** *(Setting not mentioned in the video)*
-    Determines the quality of antialiasing, which smooths the edges of objects. Higher settings reduce jagged edges, providing a cleaner look. On high-end graphics cards, higher values have minimal performance impact. On lower-end systems, higher settings can reduce performance. The video recommends setting Antialiasing Quality to 16 on newer graphics cards for better line quality.
-
-*   **Texture Bumpiness**
-    Controls the strength and resolution of normal and bump maps, which add texture detail to surfaces without increasing polygon count.
-
-    *   **Note:** Texture Bumpiness affects the perceived roughness and detail of textures that have bump mapping enabled.
-
-    Higher settings enhance surface detail, making bumpy textures appear more pronounced and rough, while lower settings improve performance by reducing visual complexity, making textures appear smoother.
-
-    *   **Tip:** You can adjust Texture Bumpiness to achieve different visual effects, from very smooth to very rough textures. Experiment with different levels depending on the desired look and the specific textures in your scene. The video demonstrates how adjusting this setting from "Very Weak" to "Rough" changes the appearance of a bumpy texture dramatically.
-
-*   **Max Texture Resolution** *(Setting not mentioned in the video)*
-    Sets the maximum resolution for textures displayed in-world. Higher resolutions (like 2048 px) provide sharper, more detailed images but use more video memory, which can affect performance. Lower settings help conserve memory, reducing the chance of blurry textures due to memory limits.
-
-*   **Avatar Display** *(Setting not mentioned in the video)*
-    Controls how avatars are displayed based on complexity and friendship status. 'Limit by Complexity' restricts rendering of avatars above a certain complexity to improve performance. 'Always Show Friends' ensures friends are fully rendered regardless of their complexity. 'Only Show Friends' renders only your friends, hiding other avatars to optimize performance in crowded areas.
+> Aperture Viewer sets "Object Detail" to a higher default (8) in its graphics presets compared to other viewers. This is to prevent common issues like small avatar accessories (jewelry, glasses) deforming or disappearing at relatively close distances.
+*   **Enable Fullbright Textures**:
+    *   Function: When checked, textures with the "fullbright" property will render at their maximum brightness, ignoring scene lighting. Unchecking this attempts to make fullbright textures respond to scene lighting (though their appearance may still differ from non-fullbright textures).
+*   **Enable Occlusion Culling**:
+    *   Function: When checked, the viewer attempts to not render objects that are hidden from view by other objects (occluded).
+    *   Purpose: Can improve performance in complex scenes by reducing the number of objects the GPU needs to process.
+*   **Enable Anisotropic Filtering**:
+    *   Function: When checked, improves texture clarity and reduces blurriness on surfaces viewed at oblique angles.
+*   **Enable Transparent Water**:
+    *   Function: When checked, water surfaces are rendered with transparency, allowing you to see through them to some extent. Unchecking this can make water opaque.
+
+## General Render Settings - Sliders
+
+These sliders offer granular control over various performance and quality aspects.
+
+*   **Max FPS**:
+    *   Function: Sets the maximum frames per second (FPS) the viewer will attempt to render, provided "Enable FPS Limit" is checked.
+    *   Range: 0 to 120 FPS (slider optimized; spinner allows higher).
+    *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset.
+> [!NOTE]
+> Aperture defaults this to 30 FPS in many presets, aiming for smooth, consistent performance and reduced system load. VSync is also generally enabled in Aperture presets. These choices are partly to mitigate a potential upstream performance issue where users might experience unexpectedly low frame rates.
+*   **Draw Dist (Draw Distance)**:
+    *   Function: Defines the maximum distance (in meters) at which objects and terrain are rendered, provided "Enable Draw Distance" is checked.
+    *   Range: 1 to 2048 meters (slider optimized; spinner allows up to 4096).
+    *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset.
+*   **Object Detail**:
+    *   Function: Controls the Level of Detail (LOD) factor for non-terrain objects, provided "Enable Dynamic LOD" is checked. Higher values force higher detail models to be shown at greater distances.
+    *   Range: 1.0 to 8.0.
+    *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset (typically `8.0` in Aperture to prevent accessory deformation).
+*   **Terrain Qual (Terrain Quality)**:
+    *   Function: Fine-tunes the terrain's Level of Detail (LOD) or morphing behavior, provided "Enable Dynamic LOD" is checked. Higher values attempt to maintain more detailed terrain geometry at greater distances.
+    *   Range: 0.0 to 8.0.
+    *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset (often `4.0`).
+*   **Particle Cnt (Particle Count)**:
+    *   Function: Adjusts the maximum number of particles visible at once in the scene.
+    *   Range: 0 to 8192.
+    *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset (often `1024` in Aperture, chosen to support common particle-based accessories like ropes/chains).
+> [!CAUTION]
+> Very high particle counts can significantly impact CPU performance.
+*   **Terrain Scale**:
+    *   Function: Modifies the detail level or morphing distance for terrain patch rendering.
+    *   Range: 0 to 24.
+    *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset.
+*   **Sky Detail**:
+    *   Function: Determines the rendering complexity and detail level of the sky dome (number of slices).
+    *   Range: 8 to 180.
+    *   Default Reset Button (D): Resets to the value defined by the current Aperture Graphics Preset.
+> [!NOTE]
+> Aperture Viewer utilizes the full coded range (up to 180) for this setting, whereas some viewers might cap it lower (e.g., 120).
+
+## General Render Settings - Comboboxes
+
+*   **Antialiasing Type (Restart)**:
+    *   Function: Selects the method used to smooth jagged edges on geometry.
+        *   `Disabled`: No screen-based antialiasing.
+        *   `FXAA` (Fast Approximate Anti-Aliasing): A fast post-processing AA.
+        *   `SMAA` (Subpixel Morphological Anti-Aliasing): Often provides better quality than FXAA, potentially with a slightly higher performance cost.
+> [!NOTE]
+> While labeled "(Restart)", changes to antialiasing type may apply immediately or after a graphics reset in some cases, though a full restart is the most reliable way to ensure changes take effect. Aperture enables AA in its "Candy" graphics presets.
+*   **Antialiasing Quality**:
+    *   Function: Chooses the quality level for the selected Antialiasing method (FXAA or SMAA).
+        *   `Low`, `Medium`, `High`, `Ultra`.
+*   **Texture Bumpiness**:
+    *   Function: Controls the intensity and perceived depth of normal maps and bump maps on textures, affecting how "bumpy" or "3D" surfaces appear.
+        *   Options range from `Very fine` (less pronounced bump) to `Rougher` (more pronounced bump). `Normal` is a balanced default.
+*   **Max Texture Resolution**:
+    *   Function: Sets the maximum resolution the viewer will attempt to load for any single texture.
+        *   Options: `512 px`, `1024 px`, `2048 px`.
+    *   Purpose: Can help manage video memory usage, especially on systems with limited VRAM. Setting this lower means high-resolution textures will be downscaled upon loading. Default for most viewers is `1024 px`.
+
+## Interface Aids
+
+These settings provide various on-screen helpers and UI adjustments.
+
+*   **Highlight Transparent Objects in Red**:
+    *   Function: When checked, objects with alpha transparency will be highlighted with a red overlay.
+    *   Purpose: Useful for identifying transparent surfaces, which can sometimes cause rendering order issues or be hard to see.
+*   **Show RGB-I Color Values Under Cursor**:
+    *   Function: When checked, displays the Red, Green, Blue, and Intensity (I) color values of the pixel directly under your mouse cursor as an on-screen overlay.
+    *   Purpose: Useful for color picking, analyzing scene lighting, or fine-tuning colors.
+*   **Enable Hover Tips**:
+    *   Function: Toggles the display of small informational pop-ups when hovering over certain UI elements or objects in-world (e.g., land parcel information).
+*   **Enable Tooltips**:
+    *   Function: Toggles the main tooltips that appear when hovering over buttons and controls within the viewer's UI, including those in APS.
+> [!TIP]
+> Aperture Viewer has added tooltips to the main APS tabs themselves to explain their general purpose.
+*   **Enable Top-Right Group Notifications (Restart Req.)**:
+    *   Function: When checked, group notices will appear as pop-ups in the top-right corner of the screen. Unchecking this may revert to a different notification style (e.g., near-chat pop-ups), depending on other settings. Requires a viewer restart.
+*   **UI Scaling**:
+    *   Function: Adjusts the overall size of the user interface elements (text, buttons, windows).
+    *   Range: 0.75 to 3.0 (relative scale).
+    *   Default Reset Button (D): Resets to the system-determined default (often `1.0`).
+*   **Name Tag Display**:
+    *   Function: A combobox controlling how avatar name tags are displayed.
+        *   `Off`: Name tags are hidden.
+        *   `On`: Name tags are always visible.
+        *   `Show Briefly`: Name tags appear temporarily when mousing over an avatar or when they speak.
+> [!NOTE]
+> This "Name Tag Display" option is planned to be moved to the **Avatar (Ava) tab** in a future update for better logical organization. The space it currently occupies on the General tab may be repurposed, for instance, to provide options for choosing the screen location of script dialogs.
