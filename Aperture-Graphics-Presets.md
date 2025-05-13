@@ -89,13 +89,17 @@ Here's a breakdown of what each preset level primarily enables or adjusts. Note 
 *   **Future "Ice Cream / Chocolate" Level (Not yet in v1.0.0 presets combobox):**
     *   The `featuretable_aperture.txt` contains an "all" list definition that pushes virtually every quality setting to its absolute maximum (e.g., 8192 local lights, 8192 mirror resolution, 2048 probe resolution, 1024 SSAO samples, etc.). This represents an extreme "everything full blast" scenario, likely unperformant for most current systems but serves as a reference for maximum possible values. A user-selectable preset based on this may be introduced later.
 
+
 ## How Presets Interact with APS Controls
 
 When you select one of these Graphics Presets from the combobox in the General Tab:
 
 1.  The viewer applies all the settings defined for that level in `featuretable_aperture.txt`.
-2.  This will **override** many of your current manual adjustments in the APS tabs if those settings are managed by the feature table.
-3.  **Crucially, Post-Processing settings (from the "Post" tab) are generally NOT altered by these built-in graphics presets.** They are designed to be independent, allowing you to maintain your artistic look across different base rendering quality levels. The exception is that some very basic post-processing values are reset to neutral (e.g., contrast 0, saturation 1) by the "all" list if one were to select a hypothetical preset based directly on "all." However, the current 0-8 presets primarily focus on rendering features, not artistic post-fx.
+2.  This will **override** your current manual adjustments in the APS tabs for any settings managed by the feature table for that preset level.
+3.  **Crucially, selecting one of these built-in Graphics Presets (Levels 0-8) WILL reset all settings on the [Post-Processing (Post) Tab](APS-Post-Processing-Tab-(Post).md) to their default neutral values** (e.g., Contrast `0.0`, Saturation `1.0`, Highlights `0.0`, etc., as defined within each preset list in `featuretable_aperture.txt`). This ensures that each built-in graphics level provides a clean, predictable rendering baseline without carrying over prior artistic post-processing adjustments.
+
+> [!IMPORTANT]
+> If you have crafted a specific artistic look using the Post-Processing tab and wish to preserve it while changing base rendering quality, you should first save your entire setup as a **custom comprehensive preset** using the "Graphic Presets: Save" button at the bottom of the APS window. After selecting a new built-in graphics level all post process effect resent to default.
 
 ## Saving and Loading Your Own Comprehensive Presets
 
