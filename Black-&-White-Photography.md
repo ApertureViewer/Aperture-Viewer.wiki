@@ -1,5 +1,3 @@
-# Mastering Black & White Photography with Aperture Viewer's Post-Processing Tools
-
 Aperture Viewer revolutionizes black & white virtual photography by providing powerful, real-time conversion and tonal adjustment tools directly within its **Post-Processing Tab** in the Aperture Phototools Suite (APS). This guide will show you how to transform your color scenes into stunning monochrome images with unparalleled control, live in the viewer.
 
 > [!IMPORTANT]
