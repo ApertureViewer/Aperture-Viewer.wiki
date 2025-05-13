@@ -14,7 +14,7 @@ This release marks the first major milestone for Aperture Viewer, fulfilling the
     *   Includes dynamic atmospheric **twinkling/scintillation** (with color variation, scaled by airmass/intensity) and horizon **extinction** (dimming/reddening).
     *   Utilizes resolution-adaptive star sizing for consistent appearance across different resolutions and FOVs.
     *   > [!NOTE]
-    >   This is a complete rewrite with robust C++/GLSL foundations featuring numerous meticulously designed internal tunables, hinting at the ongoing evolution of Aperture's environmental rendering capabilities. (Commit: `c17a470c5d`)
+>   This is a complete rewrite with robust C++/GLSL foundations featuring numerous meticulously designed internal tunables, hinting at the ongoing evolution of Aperture's environmental rendering capabilities. (Commit: `c17a470c5d`)
 
 *   **New Star Wars Themed Skins `(Exclusive)`**
     *   Adds four brand-new UI themes to celebrate May the 4th: Vader, Yoda, X-wing, and Obiwan. Selectable via Preferences > Skins. (Commit: `41ab707cde`)
@@ -37,7 +37,7 @@ This release marks the first major milestone for Aperture Viewer, fulfilling the
         *   *Complete Color Grading Suite:* Vibrance, Saturation (with customizable Luminance Weights), and a powerful **3-Way Color Balance** tool (Shadows/Midtones/Highlights) with optional Luminance Preservation.
         *   *Cinematic & Creative Effects:* Adjustable, high-quality **Film Grain** (Amount, Roughness) and realistic **Chromatic Aberration** (R/C, G/M, B/Y shifts with Softness control).
     *   > [!NOTE]
-    >   Represents a deeply tuned and robust shader implementation.
+>   Represents a deeply tuned and robust shader implementation.
     *   (Foundation: `a44d886b06`, Settings: `b58d175c9e`, Preset Inclusion: `118011fc7e`, UI Integration: `6597c665d6`)
 
 *   **Integrated Environment Editing (in APS Evn Tab)**
@@ -75,7 +75,7 @@ This release marks the first major milestone for Aperture Viewer, fulfilling the
     *   Saved Position values use **global coordinates** for accurate recall across sim visits. All 24 slots saved per-account.
     *   (Implementation: `6597c665d6`, Settings: `ff92de471e`, Roll Angle Methods: `f90293294e`)
     *   > [!NOTE]
-    >   A fix for ensuring Viewer Camera Roll saves correctly is pending for the next hotfix. Flycam roll accuracy remains under review.
+>   A fix for ensuring Viewer Camera Roll saves correctly is pending for the next hotfix. Flycam roll accuracy remains under review.
 
 *   **Poser and Teleport History Buttons Added to Main Toolbar**
     *   Provides convenient one-click access. (Commit: `edee978a66`)
@@ -127,8 +127,8 @@ This release marks the first major milestone for Aperture Viewer, fulfilling the
     *   Updated translations (JP, FR, DE, CN, PL).
     *   Various stability fixes.
 
-    > [!NOTE]
-    > This is a summary; upstream merges include hundreds of changes. Refer to Firestorm changelogs for full details.
+> [!NOTE]
+> This is a summary; upstream merges include hundreds of changes. Refer to Firestorm changelogs for full details.
 
 ---
 
