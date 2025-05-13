@@ -1,5 +1,3 @@
-# Credits & Acknowledgements
-
 We want to express our sincere gratitude and acknowledge the individuals and projects that have made Aperture Viewer possible. This project is built upon the foundation of open-source software and the dedicated efforts of many within the virtual world community.
 
 ## The Aperture Viewer Team (v1.0.0)
