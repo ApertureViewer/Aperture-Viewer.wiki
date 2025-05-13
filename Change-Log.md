@@ -1,5 +1,3 @@
-# Aperture Viewer – Change Log
-
 ## Version 1.0.0 – The Vision Realized: Groundbreaking Visual Tools
 
 **Release Date:** 2025-05-04
