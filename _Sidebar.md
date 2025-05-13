@@ -30,7 +30,7 @@
     *   [Env Tab: Environment Settings](https://github.com/williamweaver/Aperture-Viewer/wiki/Env-Tab-‐-Environment-Settings)
     *   [Shd Tab: Shadows Settings](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Shd-Tab-%E2%80%90-Shadows-Settings)
     *   [Refl Tab: Reflection Settings](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Refl-Tab-%E2%80%90-Reflection-Settings)
-    *   [VFX Tab: Visual Effects](https://github.com/williamweaver/Aperture-Viewer/wiki/VFX-Tab-‐-Visual-Effects)
+    *   [Lens Tab: Lens Settings](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Lens-Tab-%E2%80%90-Lens-Settings)
     *   [Gen Tab: General Rendering](https://github.com/williamweaver/Aperture-Viewer/wiki/Gen-Tab-‐-General-Rendering)
     *   [Aids Tab: Interface Aids](https://github.com/williamweaver/Aperture-Viewer/wiki/Aids-Tab-‐-Interface-Aids)
     *   [Cam Tab: Camera Controls](https://github.com/williamweaver/Aperture-Viewer/wiki/Cam-Tab-‐-Camera-Controls)
