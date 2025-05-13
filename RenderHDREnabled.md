@@ -1,4 +1,4 @@
-# Technical Deep Drive: RenderHDREnabled
+## Technical Deep Drive: RenderHDREnabled
 
 ## 1. Setting Definition
 
