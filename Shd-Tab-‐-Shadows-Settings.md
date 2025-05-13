@@ -1,7 +1,5 @@
 The Shadow Tab (labeled "Shd") in the Aperture Phototools Suite (APS) provides comprehensive controls for managing scene illumination, focusing on point lighting, shadow rendering, and Screen Space Ambient Occlusion (SSAO).
 
-**Access:** Click the "Shd" tab within the APS window.
-
 ## Lights & Shadows Settings
 
 This section covers the primary settings for how lights are rendered and how shadows are cast in the scene.
