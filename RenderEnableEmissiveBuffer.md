@@ -1,4 +1,4 @@
-# Technical Deep Dive: RenderEnableEmissiveBuffer
+## Technical Deep Dive: RenderEnableEmissiveBuffer
 
 ## 1. Setting Definition
 
