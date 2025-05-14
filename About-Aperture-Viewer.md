@@ -1,4 +1,6 @@
-Aperture Viewer is more than just software; it's a commitment to artistic possibility within virtual worlds. This page outlines the core principles and strategic direction guiding the project's development.
+# About Aperture Viewer
+
+Aperture Viewer is more than just software; it's a commitment to artistic possibility within virtual worlds. This page outlines the core principles, values, and strategic direction guiding the project's development.
 
 ## Our Ethos
 
@@ -19,12 +21,22 @@ Our day-to-day purpose is to serve the creative community by building and refini
 
 We aspire for Aperture Viewer to become the definitive standard, the go-to platform recognized for its leadership in visual quality and creative empowerment.
 
+## Our Community Values & Guiding Spirit
+
+Beyond the technical goals and strategic plans, Aperture Viewer is rooted in a deep belief in the power of community, kindness, and shared growth.
+
+> We believe in leading with an open ear and a genuine desire to be gentle and understanding. We recognize that for many, life's journey can be challenging, sometimes lonely, and even painful. This project finds its home in virtual worlds like Second Life – platforms that, at their best, offer a space for hope, warmth, connection, and positivity shared between us all.
+>
+> Through Aperture Viewer, our interactions on GitHub, and within our Discord community, we strive to embody these values. We aim to be kind, to teach what we know, to learn from others, and to grow together.
+>
+> So, whether you choose to use our work or simply observe from afar, please know that we are trying, in our own way, to contribute positively to this shared virtual experience. We invite you to join us in fostering this spirit.
+
 ## Development Goals
 
 Our development efforts are focused on achieving the following key goals:
 
 1.  **Pioneer Visual Fidelity:** Continuously research, implement, and refine cutting-edge rendering techniques (lighting, shadows, shaders, post-processing) to achieve the highest possible visual quality.
-2.  **Advance the Phototools Suite:** Expand and enhance the integrated **Aperture Phototools** to be the most comprehensive and intuitive control center for environment, lighting, camera, and rendering adjustments.
+2.  **Advance the Phototools Suite:** Expand and enhance the integrated **Aperture Phototools Suite (APS)** to be the most comprehensive and intuitive control center for environment, lighting, camera, and rendering adjustments.
 3.  **Optimize User Experience (UX):** Refine the user interface for professionalism, intuitiveness, and efficiency, focusing on clean design, sensible defaults, customization (themes), and minimizing distractions for creative workflows.
 4.  **Maximize Performance:** Improve viewer startup speed, rendering efficiency, and resource management to ensure a smooth experience even with advanced features enabled.
 5.  **Enhance User Control & Freedom:** Identify and remove unnecessary limitations, providing users with maximum control over viewer settings and creative parameters.
@@ -44,4 +56,4 @@ We pursue our mission and goals through the following strategic approach:
 
 ---
 
-Aperture Viewer is driven by these principles to provide the ultimate tool for visual creators in Second Life and OpenSim.
+Aperture Viewer is driven by these principles to provide the ultimate tool for visual creators in Second Life and OpenSim, always striving to embody a spirit of kindness and shared positive experience.
