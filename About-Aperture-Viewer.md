@@ -1,5 +1,3 @@
-# About Aperture Viewer
-
 Aperture Viewer is more than just software; it's a commitment to artistic possibility within virtual worlds. This page outlines the core principles, values, and strategic direction guiding the project's development.
 
 ## Our Ethos
