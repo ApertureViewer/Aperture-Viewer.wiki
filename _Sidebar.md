@@ -37,9 +37,7 @@
     *   [Cameratools Floater (Standalone)](Cameratools-Floater)
 
 *   **Image Making How-To Guides**
-    *   [How-To Guides Overview](How‐To-Guides) <!-- Make sure this page exists and lists guides -->
     *   [Black & White Photography in APS](Black-&-White-Photography)
-    *   <!-- Add other updated How-To guides here -->
 
 *   **Technical Deep Dives: Graphics Systems & Settings**
     *   [Analysis: Second Life Lighting System](Second-Life-Lighting-System)
