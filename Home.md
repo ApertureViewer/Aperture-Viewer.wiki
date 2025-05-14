@@ -63,6 +63,9 @@ See the visual quality Aperture Viewer delivers by exploring the creative work o
 
 ---
 
+![Snapshot_021 - Copy](https://github.com/user-attachments/assets/5de7f1b5-e073-481c-8523-0cadbd47616e)
+
+
 ## Aperture Viewer 1.0.0: Key Features & Enhancements
 
 Aperture Viewer is engineered to provide sophisticated tools and unparalleled control. Version 1.0.0 introduces a suite of groundbreaking features:
