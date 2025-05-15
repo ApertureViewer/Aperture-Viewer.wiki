@@ -17,7 +17,7 @@ The primary goals of APS are to:
 
 To open the Aperture Phototools Suite, simply press:
 
-**`Ctrl + Shift + P`**
+**`Alt + P`**
 
 ## Main Tabs Overview
 
