@@ -16,7 +16,7 @@ Depth of Field (DOF) simulates the photographic effect where only a certain rang
     *   Function: A toggle button (icon resembling a target) that shows or hides an on-screen crosshair indicating the current DOF focus point.
     *   **Visual Feedback:** The crosshair is typically yellow when the focus is free-floating (e.g., following the pointer) and turns red when the focus point has been locked.
 > [!NOTE]
-> Focus can be locked using a keystroke (customizable in Preferences -> Keys & Movement -> Camera). Improving the intuitiveness of locking focus is an area for future development, potentially with right-click context menu options or a dedicated UI button for locking/unlocking the current focus distance.
+> Focus can be locked using a keystroke (Alt + Shift + X).
 *   **Keep DoF enabled in Edit Mode**:
     *   Function: When checked, DOF effects will remain active even when you enter Edit mode for building or manipulating objects. By default, DOF is often disabled in Edit mode.
 
