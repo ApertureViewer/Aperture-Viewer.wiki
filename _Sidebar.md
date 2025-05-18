@@ -51,6 +51,7 @@
     *   [Deep Dive: RenderVolumeLODFactor (Object Detail)](RenderVolumeLODFactor)
     *   [Deep Dive: Screen Space Ambient Occlusion (SSAO)](Screen-Space-Ambient-Occlusion)
     *   [Deep Dive: Screen Space Reflections (SSR)](Screen-Space-Reflections)
+    *   [Deep Dive: HDR Rendering & Legacy Sky Adjustments](HDR-Rendering-&-Legacy-Sky-Adjustments)
     *   [Technical Note: Enhancing Tone Mapping Fidelity](Enhancing‐Tone‐Mapping‐Fidelity) <!-- Using the one with the typographic hyphen -->
     *   [Technical Note: Fixing Shadow Updates (RenderShadowResolutionScale)](RenderShadowResolutionScale-Fixing-Shadow-Updates-After-Graphics-Setting-Changes)
     *   [Understanding Cache Settings](Cache-Settings)
