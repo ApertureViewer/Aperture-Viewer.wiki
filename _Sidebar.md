@@ -19,7 +19,6 @@
     *   [Viewer Features Overview](Viewer-Features)
     *   [Credits & Acknowledgements](Credits-&-Acknowledgements)
     *   [Contact & Support](Contact-&-Support)
-    *   [Our Approach to Open-Source, Licensing, and Collaboration](Our-Approach-to-Open-Source,-Licensing,-and-Collaboration)
 
 *   **Aperture Phototools Suite (APS)**
     *   [APS - Overview](Aperture-Phototools-Suite)
@@ -66,3 +65,4 @@
 *   **Policies & Legal**
     *   [Privacy Policy](Privacy-Policy)
     *   [Terms of Service](Terms-of-Service)
+    *   [Our Approach to Open-Source, Licensing, and Collaboration](Our-Approach-to-Open-Source,-Licensing,-and-Collaboration)
