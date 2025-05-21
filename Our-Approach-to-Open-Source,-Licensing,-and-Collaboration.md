@@ -9,7 +9,7 @@ This document outlines Aperture Viewer's principled approach to open-source soft
 *   **Addressing Legitimate Concerns:** We will promptly investigate any valid concerns regarding the inadvertent use of genuinely private, non-publicly licensed code.
 *   **Call for Principled Collaboration:** We advocate for a TPV community that operates with mutual respect, transparency, and steadfast adherence to open-source legal and ethical frameworks.
 
-This policy details the legal and philosophical rationale behind these principles. For specific questions or concerns, please contact us at `aperture.viewer@gmail.com`.
+This policy details the legal and philosophical rationale behind these principles.
 
 ---
 
