@@ -71,6 +71,7 @@ Inspired by that upstream generosity, Aperture Viewer pledges to:
 
 In short, we pay forward the remarkable foundation on which we build—ensuring the open-source flame burns brighter for the next generation. 🔥
 
+
 ---
 
 ## 5 · Our Approach to Collaboration 🤝
@@ -86,18 +87,15 @@ We honour upstream work through commit history, license headers, release notes, 
 Multiple visions and approaches keep the ecosystem vibrant and dynamic. When project goals or design philosophies differ, we believe projects are free to follow separate paths while maintaining a spirit of mutual respect. Each path can advance the art in its own way, and this diversity is a strength.
 
 ### 5.3 Upholding Open Source Principles: Our LGPL 2.1 Stance 📜
-
-A core principle of our collaboration is unwavering adherence to the freedoms granted by the LGPL 2.1 license. This includes:
-*   🟢 **No Embargoes on Public Code:** If code is publicly available under LGPL 2.1, anyone may incorporate it immediately. Informal embargoes—timing delays, private approvals, or extra conditions—conflict with §10 (“No Further Restrictions”) and are therefore politely declined.
-*   🗝️ **Full LGPL 2.1 Freedoms:** We operate with, and expect partners to respect, the full scope of LGPL 2.1 freedoms – including no extra restrictions on use, modification, or **redistribution** of our LGPL code. Any distributed modifications must remain under LGPL 2.1 with corresponding source availability.
+*   🗝️ **Full LGPL 2.1 Freedoms:** We operate with, and expect our partners to respect, the full scope of LGPL 2.1 freedoms. This fundamentally includes the immediate right for anyone to use, study, modify, and redistribute publicly licensed LGPL code without additional conditions, approval processes, or timing restrictions (such as embargoes). Any distributed modifications of our LGPL code must, of course, remain under LGPL 2.1 with corresponding source availability.
 
 ### 5.4 Foundations for Fruitful Partnership 🌱🤝
 
 We thrive on deep collaboration with projects that align on fundamental values. For us, these essential cornerstones for a successful partnership are:
 
-1.  ⚖️ **Commitment to LGPL 2.1 Freedoms** (as detailed in 5.3).
+1.  💖 **Alignment with Community Values** – kindness, openness, and a genuine desire for shared growth.
 2.  🛡️ **Shared Privacy Commitment** – no hidden telemetry or data-harvesting beyond what the platform itself requires.
-3.  💖 **Alignment with Community Values** – kindness, openness, and a genuine desire for shared growth.
+3.  ⚖️ **Commitment to Full LGPL 2.1 Freedoms** (as detailed in 5.3).
 
 If a project's approach differs significantly from these foundational principles, we may choose to focus our direct collaborative efforts elsewhere. We’ll wish such teams well and respect their journey, remaining friendly neighbours in the wider community even when a deep partnership isn’t the most effective path forward. Our energy is best focused where these shared principles are fully embraced.
 
