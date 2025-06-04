@@ -1,5 +1,3 @@
-# Aperture Viewer – Collaboration, Values & Privacy Statement
-
 *Comprehensive overview – last updated June 2025* <!-- Reminder: Update this date! -->
 
 > [!IMPORTANT]
