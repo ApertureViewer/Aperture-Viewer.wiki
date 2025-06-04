@@ -107,7 +107,7 @@ If a project's approach differs significantly from these foundational principles
 *   📡 **No tracking infrastructure** – We do not run servers to receive or analyse any additional telemetry.
 *   🔍 **Open-source transparency** – The entire code-base can be audited by anyone, ensuring our practices are clear.
 
-Furthermore, upholding our commitment to user trust and our **absolute zero-telemetry principle** (beyond data handling essential for Second Life platform interaction as mandated by Linden Lab) is paramount. Aperture Viewer itself collects no additional user data. Should our open-source code be incorporated into a derivative project that **introduces any form of user telemetry or data collection beyond these essential platform requirements**, we reserve the right to publicly inform users of this. This action is to ensure complete transparency and enable users to make informed choices aligned with the strict privacy standards they expect from Aperture Viewer, regardless of whether such data collection by a derivative project is otherwise disclosed by them or compliant with laws or platform policies. Our commitment is to a user experience free from any additional data harvesting.
+We are deeply committed to user trust and a **zero-telemetry standard** for Aperture Viewer, beyond essential Linden Lab platform requirements. To maintain transparency, if derivative works using our code implement any additional data collection, **we may inform our community of such differences.** This allows users to make informed decisions consistent with the privacy they expect from Aperture Viewer, irrespective of other disclosures or policies.
 
 ---
 
@@ -116,7 +116,7 @@ Furthermore, upholding our commitment to user trust and our **absolute zero-tele
 *   **Mission:** Empower virtual photographers and videomakers with the most advanced, intuitive, and powerful open-source viewer.
 *   **Vision:** Become the indispensable benchmark for visual creators in virtual worlds, proving that *Nothing Is Not Possible*.
 
-While diverse project missions and visions enrich the wider ecosystem, **deep collaboration thrives when core ethics and values align.** If another project's fundamental approach to community, licensing, or user privacy significantly diverges from the principles outlined here, we may choose to focus our direct collaborative energies elsewhere.
+We recognize that diverse project missions and visions enrich the wider ecosystem. Our specific mission is best pursued through collaborations built upon the shared ethics, values, and principles detailed throughout this document, particularly our approach to partnership (Section 5.4).
 
 ---
 
