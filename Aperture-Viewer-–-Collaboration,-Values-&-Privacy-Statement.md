@@ -1,3 +1,4 @@
+# Aperture Viewer – Collaboration, Values & Privacy Statement
 
 *Comprehensive overview – last updated June 2025* <!-- Reminder: Update this date! -->
 
@@ -71,7 +72,6 @@ Inspired by that upstream generosity, Aperture Viewer pledges to:
 
 In short, we pay forward the remarkable foundation on which we build—ensuring the open-source flame burns brighter for the next generation. 🔥
 
-
 ---
 
 ## 5 · Our Approach to Collaboration 🤝
@@ -103,19 +103,20 @@ If a project's approach differs significantly from these foundational principles
 
 ## 6 · Privacy Commitment 🔒🛡️
 
-*   🚫 **No user-data collection** – Aperture Viewer does not harvest personal data, usage metrics, or system fingerprints.
-*   📡 **No tracking infrastructure** – we do not run servers to receive or analyse telemetry.
-*   🔍 **Open-source transparency** – the entire code-base can be audited. Any fork that adds telemetry without explicit informed consent will be publicly flagged, as it violates both our values and user trust.
+*   🚫 **No user-data collection** – Aperture Viewer does not harvest personal data, usage metrics, or system fingerprints, beyond data handling essential for Second Life platform interaction as mandated by Linden Lab.
+*   📡 **No tracking infrastructure** – We do not run servers to receive or analyse any additional telemetry.
+*   🔍 **Open-source transparency** – The entire code-base can be audited by anyone, ensuring our practices are clear.
+
+Furthermore, upholding our commitment to user trust and our **absolute zero-telemetry principle** (beyond data handling essential for Second Life platform interaction as mandated by Linden Lab) is paramount. Aperture Viewer itself collects no additional user data. Should our open-source code be incorporated into a derivative project that **introduces any form of user telemetry or data collection beyond these essential platform requirements**, we reserve the right to publicly inform users of this. This action is to ensure complete transparency and enable users to make informed choices aligned with the strict privacy standards they expect from Aperture Viewer, regardless of whether such data collection by a derivative project is otherwise disclosed by them or compliant with laws or platform policies. Our commitment is to a user experience free from any additional data harvesting.
 
 ---
 
 ## 7 · Mission & Vision Alignment 🚀🎯
 
-*   **Mission** – empower virtual photographers and videomakers with the most advanced, intuitive, and powerful open-source viewer.
-*   **Vision** – become the indispensable benchmark for visual creators in virtual worlds, proving that *Nothing Is Not Possible*.
+*   **Mission:** Empower virtual photographers and videomakers with the most advanced, intuitive, and powerful open-source viewer.
+*   **Vision:** Become the indispensable benchmark for visual creators in virtual worlds, proving that *Nothing Is Not Possible*.
 
-If another project does **not** share this mission or vision, that is perfectly acceptable – diverse goals enrich the ecosystem.
-However, if the **ethics, values, or privacy stance** outlined here are at odds with another project’s practices, we will not collaborate.
+While diverse project missions and visions enrich the wider ecosystem, **deep collaboration thrives when core ethics and values align.** If another project's fundamental approach to community, licensing, or user privacy significantly diverges from the principles outlined here, we may choose to focus our direct collaborative energies elsewhere.
 
 ---
 
@@ -139,4 +140,3 @@ We aim for timely, thoughtful responses.
 ---
 
 *(This document is distinct from, but complementary to, “Our Approach to Open Source, Licensing, and Collaboration”, which provides detailed legal commentary and citations.)*
-```
