@@ -18,6 +18,7 @@
     *   [Change Log](Change-Log)
     *   [Viewer Features Overview](Viewer-Features)
     *   [Credits & Acknowledgements](Credits-&-Acknowledgements)
+    *   [Collaboration, Values & Privacy Statement](Aperture-Viewer-–-Collaboration,-Values-&-Privacy-Statement)
     *   [Contact & Support](Contact-&-Support)
 
 *   **Aperture Phototools Suite (APS)**
