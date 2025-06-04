@@ -17,7 +17,7 @@
     *   [History and Development](History-and-Development)
     *   [Change Log](Change-Log)
     *   [Viewer Features Overview](Viewer-Features)
-    *   [Collaboration, Values & Privacy Statement](Aperture-Viewer-–-Collaboration,-Values-&-Privacy-Statement)
+    *   [Collaboration, Values & Privacy Statement](Collaboration,-Values-&-Privacy-Statement)
     *   [Credits & Acknowledgements](Credits-&-Acknowledgements)
     *   [Contact & Support](Contact-&-Support)
 
