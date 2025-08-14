@@ -1,46 +1,67 @@
-# Contact & Support
+## **Introduction**
 
-If you need help with Aperture Viewer, have questions, want to connect with the community, or need to report an issue, here's how to get in touch and find support resources.
+Aperture Viewer is a highly specialized, artist-driven research and development project, offered to the public for free. Its purpose is to serve as an advanced toolset for virtual cinematography and to push the boundaries of real-time rendering.
 
-## Primary Community & Support Channel: Discord
-
-**The best place for general help, community interaction, sharing your work, asking questions, and getting quick support is our official Discord server.**
-
-**Discord Server:** Aperture Viewer Official
-**Invite Link (Does Not Expire):** [https://discord.gg/rVmPcUgF7Z](https://discord.gg/rVmPcUgF7Z)
-
-**Why join our Discord?**
-*   **Real-time Community Support:** Get help from other users and the Aperture team in real-time.
-*   **Announcements & Updates:** Be the first to know about new releases, updates, and project news.
-*   **Showcase Your Creations:** Share your amazing photography and machinima made with Aperture.
-*   **Direct Interaction:** Engage directly with the developers and other community members.
-*   **Troubleshooting Help:** Often the quickest way to resolve common issues.
-
-## Bug Reports & Feature Requests: GitHub Issues
-
-**For detailed bug reports that require investigation and tracking, or specific feature requests that benefit from structured discussion and potential developer assignment, please use GitHub Issues.**
-
-[**Go to Aperture Viewer GitHub Issues**](https://github.com/williamweaver/Aperture-Viewer/issues)
-
-**Why use GitHub Issues for bugs/features?**
-*   **Persistent Tracking & Organization:** Provides a robust system to track reports and requests through their lifecycle, ensuring they are not lost and can be followed up on by the development team.
-*   **Searchable Knowledge Base:** Before creating a new issue, **please search existing issues** (both open and closed) to see if your question or problem has already been addressed. This helps avoid duplicates.
-*   **Ideal for Detailed Information:** Allows you to provide comprehensive details, logs, screenshots, and steps to reproduce, which is essential for diagnosing and resolving bugs or understanding complex feature ideas.
-*   **Focused Development Discussions:** Keeps conversations around specific bugs or features organized and accessible for contributors.
-
-**When creating a new issue on GitHub, please be as detailed as possible. See the [Troubleshooting & FAQ](https://github.com/williamweaver/Aperture-Viewer/wiki/Troubleshooting) page for guidance on what information to include in bug reports.**
-
-## Contact Email (For Specific Inquiries)
-
-For specific inquiries that are not suitable for public Discord channels or GitHub Issues (e.g., private matters, non-technical project discussions), you can contact us via email at:
-
-**[Aperture.Viewer@gmail.com](mailto:Aperture.Viewer@gmail.com)**
-
-**Please note:**
-*   **Discord/GitHub Preferred for General Support & Technical Issues:** For most support needs, general questions, bug reports, and feature requests, Discord and GitHub Issues are the preferred and most effective channels.
-*   **Limited Support:** Support for Aperture Viewer is primarily community-driven. We do our best to respond to inquiries, but we cannot guarantee immediate or comprehensive support for all issues.
-*   **Focus on Aperture Viewer Specific Issues:** Support is primarily focused on features and code *specific* to Aperture Viewer. We may not be able to provide support for general Second Life or OpenSim functionalities, or issues that are inherent to the base Firestorm Viewer codebase (unless they are directly related to Aperture Viewer modifications).
+To protect the project's primary mission of high-speed, innovative development, the support model is designed to be entirely self-serve. This is our "Ground Control" communications policy.
 
 ---
 
-**[<< Back to Home Page](https://github.com/williamweaver/Aperture-Viewer/wiki)**
+### **What This Means**
+
+Aperture Viewer does not offer direct, interactive, or guaranteed personal support. This project is not a commercial service and does not have customers. We do not provide:
+
+*   Live chat support (e.g., via Discord).
+*   Direct message (DM) or in-world IM support.
+*   Email-based technical support for individual issues.
+*   Guaranteed responses on any platform.
+
+The project's focus must remain entirely on the code and architectural work.
+
+### **Support Scope: Aperture-Exclusive Features Only**
+
+Support resources, including all documentation on the Wiki and YouTube, are provided **exclusively for features that are unique to Aperture Viewer**. For any feature that is also found in the official Linden Lab Viewer, Firestorm Viewer, or other similar software and is not explicitly listed as an "Aperture Exclusive" feature on our Wiki, we will not provide documentation or support.
+
+> [!NOTE]
+> Users seeking help with standard viewer functions should refer to the extensive resources provided by the respective upstream projects (Linden Lab and Firestorm).
+
+### **Official Support Resources & Learning Curve**
+
+We understand that Aperture Viewer is powerful software and will continue to develop in this respect. As with all such professional-grade tools, there is a significant learning curve.
+
+We are committed to maintaining the Wiki and YouTube channel as a comprehensive source of information, sufficient to allow users to understand and operate the software and its bespoke features.
+
+> [!TIP]
+> **Our documentation explains what a tool *does*, but not how to be creative *with it*.** Aperture Viewer is a creative tool; the creative act is ultimately up to you.
+
+These are the only recognized support channels for our exclusive features:
+
+1.  **The Aperture Viewer Wiki (Primary Resource)**
+    *   **URL:** [`https://github.com/ApertureViewer/Aperture-Viewer/wiki`](https://github.com/ApertureViewer/Aperture-Viewer/wiki)
+    *   This is the canonical user manual for Aperture-exclusive features. It is your first and primary source of information.
+
+2.  **The Aperture Viewer YouTube Channel (Visual Guides)**
+    *   **URL:** `https://www.youtube.com/@ApertureViewer`
+    *   This channel provides technology demonstrations for the viewer's most powerful unique features.
+
+### **Documentation Inquiries**
+
+If, after thoroughly reviewing our resources, you find that information on a specific **Aperture-exclusive feature** is missing or unclear, you may request it be added by contacting: `contact@apertureviewer.com`.
+
+> [!WARNING]
+> This is a channel for **documentation requests only**. It is not for individual technical or creative support. Inquiries for personal support will not receive a response.
+
+### **Bug Reports & Feature Requests**
+
+Aperture Viewer is **not accepting unsolicited bug reports or feature requests** at this time. The development roadmap is internally managed.
+
+The sole exception is for **critical security and safety issues**. If you discover a feature that you believe could compromise the safety or security of a user, their data, or their person, or that may violate the Linden Lab Third-Party Viewer Policy, please report it immediately to: `contact@apertureviewer.com`.
+
+---
+
+### **Our Commitment**
+
+Our commitment is to the code, to providing clear documentation for our unique features, and to the safety of our users.
+
+This policy is stated in compliance with the Linden Lab Third-Party Viewer Policy, Section 1.c.
+
+Thank you for your understanding and for your interest in Aperture Viewer.
