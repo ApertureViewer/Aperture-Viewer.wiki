@@ -1,7 +1,7 @@
-*Quick Links*
-*   [Join our Discord Community!](https://discord.gg/rVmPcUgF7Z)
-*   [Aperture Viewer GitHub Repository (Code)](https://github.com/williamweaver/Aperture-Viewer) <!-- Assuming this is the correct repo -->
-*   [Report an Issue / Suggest a Feature](https://github.com/williamweaver/Aperture-Viewer/issues) <!-- Assuming this is the correct repo -->
+<!-- *Quick Links* -->
+<!-- *   [Join our Discord Community](https://discord.gg/rVmPcUgF7Z) -->
+<!--  *   [Aperture Viewer GitHub Repository (Code)](https://github.com/williamweaver/Aperture-Viewer) Assuming this is the correct repo  -->
+<!--  *   [Report an Issue / Suggest a Feature](https://github.com/williamweaver/Aperture-Viewer/issues) Assuming this is the correct repo -->
 
 ---
 
