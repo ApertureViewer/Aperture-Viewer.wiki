@@ -1,6 +1,6 @@
 # Terms of Service for Aperture Viewer
 
-**Effective Date:** March 1, 2025
+**Effective Date:** August 23, 2025
 
 ---
 
@@ -32,32 +32,48 @@ f) Circumvent any security features of the Software or the Second Life service.
 
 The Software, including its object code, design, and the "Aperture Viewer" name, logos, and trademarks, are the exclusive property of the Aperture Viewer Project and its licensors, except for rights granted under the LGPL.
 
-### **5. DISCLAIMER OF WARRANTIES**
+### **5. Proprietary and Confidential Code**
+
+You acknowledge that the publicly available source code repository for the Software constitutes the entirety of the code licensed to you under the LGPL. Any and all code, algorithms, assets, binaries, or other intellectual property related to the Software that are **not** present in the public source code repository are considered the proprietary and confidential property of the Aperture Viewer Project ("Proprietary Code").
+
+You are expressly forbidden from accessing, using, copying, modifying, distributing, or reverse-engineering any Proprietary Code without the express prior written permission of the Aperture Viewer Project.
+
+Any unauthorized access to or use of Proprietary Code shall be considered a material breach of these Terms and will be treated as **willful copyright infringement** under applicable federal and international law.
+
+### **6. Distribution of Software**
+
+a) **Official Public Releases:** The sole, authorized source for the official public release of the Software is the "Releases" section of the official Aperture Viewer GitHub repository. While the LGPL license grants you the right to redistribute the Software, we strongly advise against obtaining it from any third-party source. **We disclaim all liability, warranty, and support for any version of the Software obtained from any source other than the official repository.** You use such third-party distributions entirely at your own risk.
+
+b) **Private Development Builds:** From time to time, the Project may grant specific individuals limited access to non-public, pre-release, or experimental versions of the Software (**"Development Builds"**). Your license to use a Development Build is strictly limited, personal, non-transferable, and **expressly forbids any form of redistribution** to any third party, in whole or in part.
+
+> Possession of a Development Build does not grant you any right, title, or interest in the source code of its proprietary features. The unauthorized distribution of any Development Build is a material breach of these Terms. Such a breach will result in the immediate and automatic termination of all licenses granted to you by the Project. Any subsequent copying or distribution will constitute **willful copyright infringement**, and we reserve the right to pursue all available legal and equitable remedies.
+
+### **7. DISCLAIMER OF WARRANTIES**
 
 > THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, WE EXPRESSLY DISCLAIM ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING BUT NOT LIMITED TO ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
 
-### **6. LIMITATION OF LIABILITY**
+### **8. LIMITATION OF LIABILITY**
 
 > TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE APERTURE VIEWER DEVELOPMENT TEAM BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF THE SOFTWARE.
 >
 > **OUR TOTAL AGGREGATE LIABILITY TO YOU FOR ANY AND ALL CLAIMS ARISING OUT OF OR RELATING TO THESE TERMS OR THE SOFTWARE IS LIMITED TO TEN U.S. DOLLARS ($10.00).**
 
-### **7. Indemnification**
+### **9. Indemnification**
 
 You agree to defend, indemnify, and hold harmless the Aperture Viewer Development Team from and against any claims, liabilities, damages, and expenses arising out of or in any way connected with your use of the Software or violation of these Terms.
 
-### **8. Termination**
+### **10. Termination**
 
 We may, in our sole discretion, suspend or terminate your license to use the Software at any time, for any reason, including for any breach of these Terms.
 
-### **9. Dispute Resolution and Governing Law**
+### **11. Dispute Resolution and Governing Law**
 
 These Terms are governed by the laws of the State of Delaware, USA. Any dispute not resolved through negotiation shall be resolved by final and binding arbitration administered by the American Arbitration Association (AAA) in Wilmington, Delaware.
 
-### **10. General Provisions**
+### **12. General Provisions**
 
 These Terms, along with our Privacy Policy, constitute the entire agreement between you and the Project regarding the Software.
 
-### **11. Contact Information**
+### **13. Contact Information**
 
 For questions about these Terms, please contact us at: `contact@apertureviewer.com`
