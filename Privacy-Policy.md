@@ -1,71 +1,59 @@
 # Privacy Policy for Aperture Viewer
 
-**Effective Date:** August 23, 2025
+**Effective Date:** August 30, 2025
 
 ---
 
-> **IMPORTANT NOTICE – PLEASE READ CAREFULLY**
->
-> This Privacy Policy (**"Policy"**) governs your use of Aperture Viewer (the **"Software"**). By using the Software, you agree to be bound by the terms set forth herein.
+### 1. Our Commitment to Privacy
 
-### **1. Introduction and Scope**
+The Aperture Viewer Project is fundamentally committed to user privacy. Our operational and engineering principles are designed to protect your data by not collecting it in the first place.
 
-Aperture Viewer is a third-party client for accessing virtual worlds. This Policy outlines our data handling practices. Your use of the Software constitutes your agreement to be bound by this Policy.
+### 2. Data Collection Practices
 
-### **2. Data Collection Practices**
+**Zero Telemetry:** The Software operates on a zero-telemetry basis. During standard operation, we do not intentionally collect, process, harvest, or transmit your personal or usage data. This includes, but is not limited to:
 
-**No Intentional Data Collection:** During standard operation, we do not intentionally collect, process, or transmit your personal or usage data. This includes usernames, passwords, IP addresses, system information, or communications. Any future crash reporting feature will require your explicit opt-in.
+*   Usernames or account identifiers
+*   Passwords
+*   IP addresses
+*   System hardware information or fingerprints
+*   In-world communications or activity logs
+*   Usage metrics or analytics
 
-### **3. Open Source Transparency**
+We do not operate any server infrastructure for the purpose of receiving or storing such user data. Any future optional crash reporting feature will require your explicit opt-in consent at the time of submission.
 
-The Software is based on open-source code available for review at our official GitHub repository. This is for transparency and does not constitute a warranty regarding data collection.
+### 3. Open Source Transparency
 
-### **4. Client-Side Operation**
+The Software is open source. The complete codebase is publicly available for review and audit at our official GitHub repository. This transparency allows for independent verification of our data handling practices and our adherence to this Policy.
 
-The Software is designed to operate on your device. We do not operate servers or maintain infrastructure for collecting user data.
+### 4. Client-Side Operation
 
-### **5. Necessary Network Communications**
+The Software is designed to operate on your local device. We do not operate servers or maintain infrastructure for collecting user data. All settings, preferences, and chat logs are stored locally on your computer under your control.
 
-To provide essential functionality, the Software makes limited, automated connections to our web infrastructure, which is hosted by GitHub Pages as an external service provider.
+### 5. Necessary Network Communications
 
-a) **Update Notification:** Upon startup, the Software performs a version check by anonymously requesting a single text file from our website. This process does not transmit any personally identifiable information from your computer.
+To provide essential functionality, the Software makes the following limited, automated connections to our web infrastructure, which is hosted by the external service provider GitHub Pages.
 
-b) **Login Screen:** The Software's embedded browser displays our official login page, hosted on our website. This process is functionally identical to visiting a webpage in a standard browser and involves a standard internet connection to GitHub's servers.
+*   **Update Notification:** Upon startup, the Software performs a version check by anonymously requesting a single, static text file from our website. This process is designed to be anonymous and does not transmit any personally identifiable information from your computer.
+*   **Login Screen:** The Software's embedded browser displays our official login page, which is a static webpage hosted on our website. This process is functionally identical to visiting a webpage in a standard browser.
 
-> The Aperture Viewer Development Team does not receive, have any access to at any time, process, or store any personal data, including IP addresses, from these or any other connections. For information on how GitHub handles data, please refer to the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
+> The Aperture Viewer Development Team does not receive, have access to, process, or store any personal data from these or any other network connections. For information on how GitHub handles data as a service provider, please refer to the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
 
-### **6. External Services and User Responsibility**
+### 6. External Services
 
-The Software facilitates access to external virtual worlds (e.g., Second Life) governed by their own privacy policies. We are not responsible for the data practices of these external entities.
+The Software is a client that facilitates access to external, third-party virtual world platforms (e.g., Second Life). Your interaction with these platforms is governed by their respective privacy policies. The Aperture Viewer Project is not responsible for the data collection practices of these external entities.
 
-### **7. Data Security and Limitation of Liability**
+### 7. International Users
 
-We implement "reasonable security measures" to protect the Software. Our aggregate liability for any claims arising out of or relating to the Software is limited to the maximum extent permitted by law.
+International users are advised to be aware of their local legal requirements regarding data privacy. The Software, by its design of not collecting personal data, aims for a high standard of privacy protection.
 
-### **8. Modifications and Redistribution**
+### 8. Policy Modifications
 
-This Policy applies to the Software in its original form. If you modify or redistribute the Software, you do so at your own risk.
+We reserve the right to modify this Policy at any time. Any changes will be made available on this page. Your continued use of the Software after any such changes constitutes your acceptance of the new Policy.
 
-### **9. Dispute Resolution**
+### 9. Contact Information
 
-This Policy is governed by the laws of the State of Delaware, USA. Any dispute not resolved through negotiation must be resolved through binding arbitration in Wilmington, Delaware.
+For questions specifically regarding this Privacy Policy, please refer to the appropriate channel listed in our official **[Contact & Support](https://github.com/ApertureViewer/Aperture-Viewer/wiki/Contact-&-Support)** document.
 
-### **10. Consent and Acknowledgment**
+### 10. Disclaimer
 
-By using the Software, you acknowledge and accept the inherent risks of third-party software and assume full responsibility for your use.
-
-### **11. International Considerations**
-
-International users are advised to review local legal requirements to ensure their use of the Software complies with all applicable laws.
-
-### **12. Policy Modifications and Updates**
-
-We reserve the right to modify this Policy at any time. Your continued use of the Software after changes constitutes acceptance.
-
-### **13. Contact Information**
-
-For questions regarding this Policy, please contact us at: `contact@apertureviewer.com`
-
-### **14. Disclaimer**
-
-> This Privacy Policy does not constitute legal advice. Please consult with a qualified legal professional.
+This Privacy Policy is provided for informational purposes and does not constitute legal advice. Please consult with a qualified legal professional for advice on specific legal issues.
